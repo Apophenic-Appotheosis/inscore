@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fieldnotes | Texas Adjuster Study</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="tx.css">
+  <meta name="description" content="A local study guide, flashcards, and practice questions for the Texas All Lines Adjuster outline.">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">f</span><div><h1 id="app-title">Fieldnotes</h1><small>Texas adjuster study desk</small></div></div>
+    <span class="local-badge">Progress stays on this device</span>
+    <button id="back-btn" class="btn btn-ghost hidden">← Back to decks</button>
+  </header>
+  <nav class="tx-nav" aria-label="Main navigation">
+    <button data-nav="overview" class="active">Study desk</button><button data-nav="guide">Study guide</button><button data-nav="practice">Flashcards & quizzes</button><button data-nav="cheat">Cheat sheet</button><button data-nav="content">Add content</button>
+  </nav>
+
+  <section class="tx-page" data-panel="overview" aria-label="Study desk">
+    <div class="hero"><div><div class="eyebrow">InsTX-ALAdj16 · All lines adjuster</div><h2>Know the policy.<br><em>Remember the details.</em></h2><p class="lede">Your compact desk for Texas insurance exam prep. Read the guide, recall the rules, then test what sticks.</p><div class="action-row"><button class="btn btn-primary" data-goto="guide">Open study guide →</button><button id="open-flashcards" class="btn btn-ghost">Study flashcards</button></div><p class="hero-note">Topic scope reviewed against a September 1, 2026 outline<br>Independent study material. Original prompts; not actual exam questions.</p></div>
+    <aside class="today-card"><div class="eyebrow">A focused study session</div><h3>A little, every day.</h3><div class="step"><span>1</span><p><strong>Read one section</strong><small>Understand the rule and its exceptions.</small></p></div><div class="step"><span>2</span><p><strong>Recall before you reveal</strong><small>Review due cards, then grade your recall.</small></p></div><div class="step"><span>3</span><p><strong>Put it into practice</strong><small>Review missed questions with explanations.</small></p></div></aside></div>
+    <div class="stats-strip"><div class="mini-stat"><strong id="tx-count">—</strong><span>Flashcards in your library</span></div><div class="mini-stat"><strong id="tx-reviewed">0</strong><span>Cards reviewed</span></div><div class="mini-stat"><strong id="tx-due">—</strong><span>Ready to review</span></div><div class="mini-stat"><strong id="tx-read">0</strong><span>Guide sections read</span></div><div class="mini-stat"><strong id="tx-score">—</strong><span>Last outline mix score</span></div></div>
+    <div class="section-heading"><div><h2>Your exam, in three parts.</h2><p>Give the largest domains most of your study time.</p></div><button data-goto="cheat" class="text-button">Quick reference ↗</button></div><div id="domain-overview" class="domain-grid"></div><p class="footnote">* Item counts are calculated from the outline's 40% / 40% / 20% weights and 150 scoreable questions. Subtopic counts are not specified.</p>
+    <div class="section-heading"><div><h2>Check your baseline.</h2><p>50 unique questions: 20 products, 20 concepts, 10 Texas law. A practice sample from a starter bank.</p></div></div><div class="action-row"><button id="start-mix" class="btn btn-primary">Start 50-question practice →</button><button id="start-timed" class="btn btn-ghost">Timed · 50 minutes</button></div><p class="footnote">Practice shows explanations after each answer. Timed mode shows feedback at the end. Timers continue while you browse other tabs in this app.</p><p id="mix-status" class="content-status" role="status"></p>
+    <div class="footer-bar"><span>READ → RECALL → PRACTICE → REPEAT</span><span>Outline source: provided handbook, PDF pages 39–41</span></div>
+  </section>
+
+  <section class="tx-page hidden" data-panel="guide" aria-label="Study guide">
+    <div class="page-head"><div><div class="eyebrow">Learn the reasoning</div><h2 class="page-title">The study guide.</h2><p class="lede">Coverage patterns, core concepts, and Texas rules. Open a section and explain each answer in your own words.</p></div><a class="btn btn-ghost" href="downloads/texas-adjuster-study-guide.pdf" download>↓ Download guide PDF</a></div>
+    <div class="tx-note">General policy descriptions use common forms as a study model. The actual policy, endorsements, and applicable law control. The starter guide does not replace a complete exam course.</div>
+    <div class="filters"><input id="guide-search" type="search" placeholder="Search a topic, term, or code reference…" aria-label="Search study guide"><select id="guide-domain" aria-label="Filter study domain"><option value="">All three domains</option value="products">Products & coverages</option><option value="concepts">Terms & concepts</option><option value="texas">Texas law & workers comp</option></select></div><div class="section-heading"><span id="guide-results" class="footnote"></span><div><button id="expand-guide" class="text-button">Expand all</button> · <button id="collapse-guide" class="text-button">Collapse all</button></div></div><div id="guide-body"></div>
+    <details class="content-box"><summary>Outline reference map & source notes</summary><p>The reference map records the topic scope and known citation ambiguities from a non-distributed outline. See the notes below.</p><div class="reference-scroll"><table class="reference-table"><thead><tr><th>Outline</th><th>Topic</th><th>Printed reference</th></tr></thead><tbody id="reference-body"></tbody></table></div><ul id="content-notes"></ul><h3>Sources</h3><ul class="source-list" id="source-list"></ul></details>
+  </section>
+
+  <section class="tx-page hidden" data-panel="cheat" aria-label="Cheat sheet">
+    <div class="page-head"><div><div class="eyebrow">Keep the essentials close</div><h2 class="page-title">The quick reference.</h2><p class="lede">Formulas, distinctions, and the clocks worth memorizing. A study aid for use before the exam.</p></div><a class="btn btn-ghost" href="downloads/texas-adjuster-cheat-sheet.pdf" download>↓ Download cheat sheet PDF</a></div><div id="cheat-body" class="cheat-grid"></div><p class="footnote">Based on a non-distributed outline reference and linked Texas sources, checked October 28, 2026. Policy terms and statutory exceptions apply. Sources and the full reference map are in the study guide.</p>
+  </section>
+
+  <section class="tx-page hidden" data-panel="content" aria-label="Add study content">
+    <div class="eyebrow">Grow your library</div><h2 class="page-title">Make room for more.</h2><p class="lede">Add your own questions, bring in a flashcard export, or edit cards as you study.</p>
+    <div class="content-grid"><div class="content-box"><h3>Import a question bank</h3><p>Use your question / options / correctIndex schema. Include <strong>domain</strong> (products, concepts, or texas) and a rule reference. Preview checks the whole file before adding anything.</p><input id="bank-file" type="file" accept=".json,application/json" aria-label="Select question bank JSON"><textarea id="bank-text" aria-label="Paste question bank JSON" placeholder='[{"id":"MY_RULE_01","domain":"texas","subtopic":"Claims","question":"…","options":["A","B","C","D"],"correctIndex":0,"explanation":"Why A is correct","ruleRef":"TIC …"}]' spellcheck="false"></textarea><div class="action-row"><button id="preview-bank" class="btn btn-ghost">Preview & validate</button><button id="apply-bank" class="btn btn-primary" disabled>Add to library</button></div><p id="bank-status" class="content-status" role="status" aria-live="polite"></p><a href="data/question-template.json" download>Download a question template</a></div>
+    <div><div class="content-box"><h3>Bring your flashcards</h3><p>In Flashcards & quizzes, use <strong>Import</strong> for JSON, CSV, or TSV. A two-column term / definition export works; a header of <strong>Front, Back, Category</strong> makes mapping clear.</p><p>Use exports you have permission to reuse. Keep the source and verify legal rules. Imported definitions become flashcards; they do not automatically become reliable multiple-choice questions.</p><button class="btn btn-ghost" data-goto="practice">Open your library →</button></div><div class="content-box"><h3>Keep a copy</h3><p>Your edits and progress live in this browser. Export a backup to move devices or recover after clearing browser data. Import the backup from the library.</p><button id="download-backup" class="btn btn-ghost">↓ Export library & progress</button><p><a href="data/question-bank.json" download>Starter question bank</a> · <a href="data/flashcards.tsv" download>Starter flashcards (TSV)</a></p></div><div class="content-box"><h3>Extend the guide</h3><p>The editable content is in <strong>build_content.py</strong>. Add a guide section and its cards there, then regenerate the exports. The included README explains the workflow and where each file belongs.</p></div></div></div>
+  </section>
+
+  <main id="main" data-panel="practice" class="hidden">
+    <div class="tx-note">Your flashcard and quiz library. Open a deck to study or edit cards. Open a practice test to review its questions or change its settings.</div>
+
+    <!-- ============ DECK LIST VIEW ============ -->
+    <section id="deck-view">
+      <div id="backup-hint" class="backup-hint hidden">
+        <span id="backup-hint-text"></span>
+        <div class="backup-hint-actions">
+          <button id="backup-now-btn" class="btn btn-primary btn-small">⬇ Export now</button>
+          <button id="backup-later-btn" class="btn btn-ghost btn-small">Later</button>
+        </div>
+      </div>
+
+      <div id="progress-summary" class="progress-summary">
+        <div class="progress-stat">
+          <span class="progress-label">🔥 Current Streak</span>
+          <strong id="current-streak">0 days</strong>
+        </div>
+        <div class="progress-stat">
+          <span class="progress-label">🏆 Best Streak</span>
+          <strong id="best-streak">0 days</strong>
+        </div>
+        <div class="progress-stat">
+          <span class="progress-label">Last Study Date</span>
+          <strong id="last-study-date">Not yet</strong>
+        </div>
+      </div>
+
+      <div id="recent-activity" class="activity-panel">
+        <h3>Recent Activity</h3>
+        <ul id="recent-activity-list" class="activity-list"></ul>
+        <p id="no-activity-msg" class="empty-msg">No study activity yet.</p>
+      </div>
+
+      <div class="toolbar">
+        <h2>My Decks</h2>
+        <div class="toolbar-actions">
+          <button id="import-btn" class="btn btn-ghost">⬆ Import</button>
+          <button id="csv-help-btn" class="btn btn-ghost">❓ CSV Help</button>
+          <button id="export-all-btn" class="btn btn-ghost">⬇ Export All</button>
+          <button id="new-deck-btn" class="btn btn-primary">+ New Deck</button>
+        </div>
+      </div>
+      <input type="file" id="import-file" accept=".json,application/json,.csv,text/csv,.tsv" class="hidden">
+
+      <form id="new-deck-form" class="inline-form hidden">
+        <input type="text" id="new-deck-name" placeholder="Deck name (e.g. Spanish Vocabulary)" maxlength="60" required>
+        <button type="submit" class="btn btn-primary">Create</button>
+        <button type="button" id="cancel-deck-btn" class="btn btn-ghost">Cancel</button>
+      </form>
+
+      <div id="deck-list" class="deck-grid"></div>
+      <p id="no-decks-msg" class="empty-msg hidden">No decks yet. Create your first deck to get started!</p>
+
+      <div class="toolbar section-toolbar">
+        <h2>My Practice Tests</h2>
+        <button id="new-test-btn" class="btn btn-primary">+ New Test</button>
+      </div>
+
+      <form id="new-test-form" class="inline-form hidden">
+        <input type="text" id="new-test-name" placeholder="Test name (e.g. Biology Midterm)" maxlength="60" required>
+        <button type="submit" class="btn btn-primary">Create</button>
+        <button type="button" id="cancel-test-btn" class="btn btn-ghost">Cancel</button>
+      </form>
+
+      <div id="test-list" class="deck-grid"></div>
+      <p id="no-tests-msg" class="empty-msg hidden">No practice tests yet. Create one to quiz yourself!</p>
+    </section>
+
+    <!-- ============ DECK DETAIL / CARD EDITOR VIEW ============ -->
+    <section id="cards-view" class="hidden">
+      <div class="toolbar">
+        <h2 id="deck-title"></h2>
+        <div class="toolbar-actions">
+          <button id="study-btn" class="btn btn-primary">▶ Study</button>
+          <button id="study-starred-btn" class="btn btn-ghost hidden">★ Study Starred</button>
+          <button id="review-due-btn" class="btn btn-ghost">Review Due (0)</button>
+          <button id="deck-to-test-btn" class="btn btn-ghost">⚡ Make Test</button>
+          <button id="append-csv-btn" class="btn btn-ghost">Append CSV</button>
+          <button id="export-deck-btn" class="btn btn-ghost">⬇ Export</button>
+          <button id="export-deck-csv-btn" class="btn btn-ghost">⬇ CSV</button>
+          <button id="rename-deck-btn" class="btn btn-ghost">Rename</button>
+          <button id="delete-deck-btn" class="btn btn-danger">Delete Deck</button>
+        </div>
+      </div>
+      <input type="file" id="append-csv-file" accept=".csv,text/csv,.tsv" class="hidden">
+
+      <div id="deck-stats" class="stats-row deck-stats">
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-total">0</span>
+          <span class="stat-label">Cards</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-due">0</span>
+          <span class="stat-label">Due</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-reviewed">0</span>
+          <span class="stat-label">Reviewed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-never">0</span>
+          <span class="stat-label">Never Reviewed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-avg">0</span>
+          <span class="stat-label">Avg Reviews/Card</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-recent">Never</span>
+          <span class="stat-label">Most Recent Review</span>
+        </div>
+      </div>
+
+      <div class="deck-color-panel">
+        <span class="deck-color-label">Deck color</span>
+        <div class="deck-color-controls">
+          <div id="deck-color-swatches" class="color-swatch-row"></div>
+          <form id="deck-hex-form" class="deck-hex-form" autocomplete="off">
+            <input type="text" id="deck-hex-input" class="hex-color-input" placeholder="#6366f1" maxlength="7" pattern="#?[0-9a-fA-F]{6}" aria-label="Deck color hex code">
+            <button type="submit" class="btn btn-ghost btn-small">Apply Hex</button>
+          </form>
+        </div>
+      </div>
+
+      <form id="card-form" class="card-form">
+        <h3 id="card-form-title">Add a card</h3>
+        <div class="card-form-fields">
+          <textarea id="card-front" placeholder="Front (question / term)" rows="3" required></textarea>
+          <textarea id="card-back" placeholder="Back (answer / definition)" rows="3" required></textarea>
+        </div>
+        <div class="card-form-extra">
+          <input type="text" id="card-category" list="category-list" placeholder="🏷 Category (optional, e.g. Verbs, Chapter 3)" maxlength="40">
+          <datalist id="category-list"></datalist>
+        </div>
+        <div class="card-form-actions">
+          <button type="submit" class="btn btn-primary" id="card-save-btn">Add Card</button>
+          <button type="button" class="btn btn-ghost hidden" id="card-cancel-btn">Cancel Edit</button>
+        </div>
+      </form>
+
+      <div class="search-row">
+        <input type="search" id="card-search" class="search-input" placeholder="🔍 Search cards — front or back text…">
+        <select id="category-filter" class="category-select hidden"></select>
+        <label class="toggle-inline star-filter">
+          <input type="checkbox" id="star-filter">
+          ★ only
+        </label>
+      </div>
+
+      <h3 id="card-count"></h3>
+      <ul id="card-list" class="card-list"></ul>
+      <p id="no-cards-msg" class="empty-msg hidden">This deck has no cards yet. Add one above!</p>
+    </section>
+
+    <!-- ============ STUDY VIEW ============ -->
+    <section id="study-view" class="hidden">
+      <div class="toolbar">
+        <h2 id="study-deck-title"></h2>
+        <div class="toolbar-actions">
+          <button id="study-star-btn" class="btn btn-ghost">☆ Star</button>
+          <button id="shuffle-btn" class="btn btn-ghost">🔀 Shuffle</button>
+          <button id="exit-study-btn" class="btn btn-ghost">✕ Exit</button>
+        </div>
+      </div>
+
+      <div class="pomodoro-row">
+        <label class="toggle-inline">
+          <input type="checkbox" id="pomodoro-toggle">
+          🍅 Pomodoro
+        </label>
+        <span id="pomodoro-config" class="timer-config hidden">
+          <input type="number" id="pomo-focus-min" min="1" max="120" step="1" value="25"> min focus /
+          <input type="number" id="pomo-break-min" min="1" max="60" step="1" value="5"> min break
+        </span>
+        <span id="pomodoro-status" class="quiz-timer hidden"></span>
+      </div>
+
+      <p id="study-progress" class="study-progress"></p>
+      <p id="study-srs-info" class="srs-info"></p>
+
+      <div id="break-overlay" class="break-overlay hidden">
+        <p class="break-emoji">☕</p>
+        <p id="break-remaining" class="quiz-score-line"></p>
+        <p class="break-sub">Break time — stand up, stretch, rest your eyes.</p>
+        <button id="skip-break-btn" class="btn btn-primary">Skip Break</button>
+      </div>
+
+      <div class="flashcard-container">
+        <div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="Flip card">
+          <div class="flashcard-inner">
+            <div class="flashcard-face flashcard-front">
+              <span class="face-label">FRONT</span>
+              <p id="study-front"></p>
+            </div>
+            <div class="flashcard-face flashcard-back">
+              <span class="face-label">BACK</span>
+              <p id="study-back"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="hint">Click the card or press <kbd>Space</kbd> to flip · <kbd>←</kbd> <kbd>→</kbd> to navigate</p>
+
+      <div id="srs-grade-row" class="srs-grade-row hidden" aria-label="Grade your recall">
+        <button type="button" class="btn btn-danger" data-srs-grade="again">Again</button>
+        <button type="button" class="btn btn-ghost" data-srs-grade="hard">Hard</button>
+        <button type="button" class="btn btn-primary" data-srs-grade="good">Good</button>
+        <button type="button" class="btn btn-ghost" data-srs-grade="easy">Easy</button>
+      </div>
+
+      <div class="study-nav">
+        <button id="prev-card-btn" class="btn btn-ghost">← Previous</button>
+        <button id="flip-btn" class="btn btn-primary">Flip</button>
+        <button id="next-card-btn" class="btn btn-ghost">Next →</button>
+      </div>
+    </section>
+
+    <!-- ============ TEST EDITOR VIEW ============ -->
+    <section id="test-view" class="hidden">
+      <div class="toolbar">
+        <h2 id="test-title"></h2>
+        <div class="toolbar-actions">
+          <button id="take-test-btn" class="btn btn-primary">▶ Take Test</button>
+          <button id="export-test-btn" class="btn btn-ghost">⬇ Export</button>
+          <button id="rename-test-btn" class="btn btn-ghost">Rename</button>
+          <button id="delete-test-btn" class="btn btn-danger">Delete Test</button>
+        </div>
+      </div>
+
+      <div class="test-color-panel">
+        <span class="test-color-label">Test color</span>
+        <div class="test-color-controls">
+          <div id="test-color-swatches" class="color-swatch-row"></div>
+          <form id="test-hex-form" class="test-hex-form" autocomplete="off">
+            <input type="text" id="test-hex-input" class="hex-color-input" placeholder="#6366f1" maxlength="7" pattern="#?[0-9a-fA-F]{6}" aria-label="Test color hex code">
+            <button type="submit" class="btn btn-ghost btn-small">Apply Hex</button>
+          </form>
+        </div>
+      </div>
+
+      <div id="test-stats" class="stats-row hidden">
+        <div class="stat">
+          <span class="stat-value" id="stat-attempts"></span>
+          <span class="stat-label">Attempts</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-best"></span>
+          <span class="stat-label">Best</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-average"></span>
+          <span class="stat-label">Average Attempt</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-accuracy"></span>
+          <span class="stat-label">True Accuracy</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-questions-answered"></span>
+          <span class="stat-label">Questions Answered</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-last"></span>
+          <span class="stat-label">Last</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-last-taken"></span>
+          <span class="stat-label">Last taken</span>
+        </div>
+      </div>
+
+      <label class="toggle-row">
+        <input type="checkbox" id="shuffle-questions-toggle">
+        Shuffle question order each attempt
+      </label>
+
+      <label class="toggle-row">
+        <input type="checkbox" id="exam-toggle">
+        Exam mode — answers are revealed only after finishing
+      </label>
+
+      <div class="toggle-row timer-row">
+        <label class="toggle-inline">
+          <input type="checkbox" id="timer-toggle">
+          Timed test
+        </label>
+        <span id="timer-config" class="timer-config hidden">
+          <input type="number" id="timer-minutes" min="1" max="180" step="1" value="5">
+          minute time limit — unanswered questions count as wrong
+        </span>
+      </div>
+
+      <div class="toggle-row timer-row">
+        <label class="toggle-inline">
+          <input type="checkbox" id="limit-toggle">
+          Random subset per attempt
+        </label>
+        <span id="limit-config" class="timer-config hidden">
+          <input type="number" id="limit-count" min="1" step="1" value="25">
+          <span id="limit-pool-note"></span>
+        </span>
+      </div>
+
+      <form id="question-form" class="card-form">
+        <h3 id="question-form-title">Add a question</h3>
+        <textarea id="question-prompt" placeholder="Question (e.g. Which planet is closest to the sun?)" rows="2" required></textarea>
+        <div class="choice-rows">
+          <label class="choice-edit-row">
+            <input type="radio" name="correct-choice" value="0" checked>
+            <input type="text" class="choice-input" placeholder="Choice 1">
+          </label>
+          <label class="choice-edit-row">
+            <input type="radio" name="correct-choice" value="1">
+            <input type="text" class="choice-input" placeholder="Choice 2">
+          </label>
+          <label class="choice-edit-row">
+            <input type="radio" name="correct-choice" value="2">
+            <input type="text" class="choice-input" placeholder="Choice 3 (optional)">
+          </label>
+          <label class="choice-edit-row">
+            <input type="radio" name="correct-choice" value="3">
+            <input type="text" class="choice-input" placeholder="Choice 4 (optional)">
+          </label>
+        </div>
+        <p class="form-hint">Fill in at least 2 choices and select the radio button next to the correct answer.</p>
+        <div class="card-form-actions">
+          <button type="submit" class="btn btn-primary" id="question-save-btn">Add Question</button>
+          <button type="button" class="btn btn-ghost hidden" id="question-cancel-btn">Cancel Edit</button>
+        </div>
+      </form>
+
+      <input type="search" id="question-search" class="search-input" placeholder="🔍 Search questions — prompt or choices…">
+
+      <h3 id="question-count"></h3>
+      <ul id="question-list" class="card-list"></ul>
+      <p id="no-questions-msg" class="empty-msg hidden">No questions yet. Add one above!</p>
+    </section>
+
+    <!-- ============ QUIZ (TAKE TEST) VIEW ============ -->
+    <section id="quiz-view" class="hidden">
+      <div class="toolbar">
+        <h2 id="quiz-title"></h2>
+        <div class="toolbar-actions">
+          <span id="quiz-timer" class="quiz-timer hidden">0:00</span>
+          <button id="exit-quiz-btn" class="btn btn-ghost">✕ Exit</button>
+        </div>
+      </div>
+
+      <div id="quiz-question-area">
+        <p id="quiz-progress" class="study-progress"></p>
+        <div class="quiz-card">
+          <p id="quiz-prompt"></p>
+        </div>
+        <div id="quiz-choices" class="quiz-choices"></div>
+        <div id="quiz-explanation" class="quiz-explanation hidden" aria-live="polite"></div>
+        <div class="study-nav">
+          <button id="quiz-next-btn" class="btn btn-primary hidden">Next →</button>
+        </div>
+        <p class="hint">Press <kbd>1</kbd>–<kbd>4</kbd> to answer · <kbd>Enter</kbd> for next</p>
+      </div>
+
+      <div id="quiz-results" class="quiz-results hidden">
+        <div class="quiz-card">
+          <p id="quiz-score-line" class="quiz-score-line"></p>
+          <p id="quiz-score-detail" class="quiz-score-detail"></p>
+          <p id="quiz-stats-line" class="quiz-stats-line"></p>
+        </div>
+
+        <div id="missed-review" class="missed-review hidden">
+          <h3 id="missed-review-title"></h3>
+          <ul id="missed-list"></ul>
+        </div>
+
+        <div class="study-nav">
+          <button id="retake-quiz-btn" class="btn btn-primary">↻ Retake Test</button>
+          <button id="retake-missed-btn" class="btn btn-ghost hidden">↻ Retake Missed</button>
+          <button id="quiz-done-btn" class="btn btn-ghost">Done</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CSV HELP VIEW ============ -->
+    <section id="csv-help-view" class="hidden">
+      <div class="toolbar">
+        <h2>CSV Import Guide</h2>
+        <button id="csv-help-back-btn" class="btn btn-ghost">← Back</button>
+      </div>
+
+      <div class="help-actions">
+        <button id="download-basic-template-btn" class="btn btn-primary">Download Basic Template</button>
+        <button id="download-category-template-btn" class="btn btn-ghost">Download Category Template</button>
+      </div>
+
+      <article class="help-guide">
+        <section class="help-section">
+          <h3>Basic Format</h3>
+          <pre><code>Front,Back
+Hello,Hola
+Goodbye,Adiós</code></pre>
+          <p>The first row is the header row. <strong>Front</strong> is the question or term. <strong>Back</strong> is the answer or definition.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Categories</h3>
+          <pre><code>Front,Back,Category
+Hello,Hola,Greetings
+Water,Agua,Food
+Mother,Madre,Family</code></pre>
+          <p>The <strong>Category</strong> column is optional. Categories are created automatically, and cards can be filtered and studied by category.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Questions or Answers That Contain Commas</h3>
+          <p class="example-label">Bad</p>
+          <pre><code>Front,Back
+What is DNS?,Domain Name System, translates names to IPs</code></pre>
+          <p class="example-label">Good</p>
+          <pre><code>Front,Back
+"What is DNS?","Domain Name System, translates names to IPs"</code></pre>
+          <p>Fields containing commas must be wrapped in double quotes.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Quotes Inside Text</h3>
+          <pre><code>Front,Back
+"What did he say?","He said ""Hello"""</code></pre>
+          <p>Imports as:</p>
+          <pre><code>What did he say?
+He said "Hello"</code></pre>
+          <p>CSV escapes quotes by doubling them.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Multi-Line Cards</h3>
+          <pre><code>Front,Back
+"What is DHCP?","Dynamic Host Configuration Protocol
+
+Automatically assigns IP addresses."</code></pre>
+          <p>Quoted fields may contain line breaks.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Duplicate Detection</h3>
+          <p>Duplicate cards are skipped automatically. FlashCards compares the <strong>Front</strong> and <strong>Back</strong> text, ignoring whitespace and capitalization differences.</p>
+          <pre><code>Hello / Hola
+hello / hola</code></pre>
+          <p>These are treated as duplicates.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Append CSV</h3>
+          <p><strong>Import</strong> creates a new deck. <strong>Append CSV</strong> adds cards to the currently open deck. Existing cards are not duplicated.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Using Excel</h3>
+          <ol>
+            <li>Column A = Front</li>
+            <li>Column B = Back</li>
+            <li>Column C = Category (optional)</li>
+            <li>Save As → CSV</li>
+          </ol>
+        </section>
+
+        <section class="help-section">
+          <h3>Using Google Sheets</h3>
+          <ol>
+            <li>Create columns for Front, Back, and optional Category.</li>
+            <li>Fill in one card per row.</li>
+            <li>File → Download → CSV</li>
+          </ol>
+        </section>
+
+        <section class="help-section">
+          <div class="help-section-heading">
+            <h3>Generate FlashCards CSV with AI</h3>
+            <button id="copy-ai-prompt-btn" class="btn btn-ghost btn-small">Copy Prompt</button>
+          </div>
+          <pre><code id="ai-csv-prompt">Generate a CSV for FlashCards using the format:
+
+Front,Back,Category
+
+Requirements:
+- Use valid CSV
+- Quote fields when necessary
+- Include category names
+- Output only CSV
+
+Example:
+
+Front,Back,Category
+Hello,Hola,Greetings</code></pre>
+        </section>
+      </article>
+    </section>
+
+  </main>
+
+  <div id="undo-toast" class="undo-toast hidden" role="status" aria-live="polite" aria-atomic="true">
+    <span id="undo-toast-msg"></span>
+    <button id="undo-toast-btn" class="btn btn-primary btn-small">Undo</button>
+  </div>
+
+  <div id="import-preview-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="import-preview-title">
+    <div class="modal-panel">
+      <h2 id="import-preview-title">Import Preview</h2>
+      <div class="preview-stats">
+        <div>
+          <span class="preview-label">Rows Found</span>
+          <strong id="preview-rows">0</strong>
+        </div>
+        <div>
+          <span class="preview-label">New Cards</span>
+          <strong id="preview-new-cards">0</strong>
+        </div>
+        <div>
+          <span class="preview-label">Duplicates</span>
+          <strong id="preview-duplicates">0</strong>
+        </div>
+      </div>
+      <div id="preview-categories-wrap" class="preview-categories hidden">
+        <h3>Categories Detected</h3>
+        <ul id="preview-categories"></ul>
+      </div>
+      <p id="preview-note" class="preview-note"></p>
+      <div class="modal-actions">
+        <button id="confirm-import-btn" class="btn btn-primary">Import</button>
+        <button id="cancel-import-btn" class="btn btn-ghost">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="bank.js"></script>
+  <script src="tx-core.js"></script>
+  <script src="app.js"></script>
+  <script src="tx.js"></script>
+</body>
+</html>

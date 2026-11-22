@@ -1,0 +1,15 @@
+[
+  {
+    "id": "MY_TX_542_056_01",
+    "domain": "texas",
+    "category": "Texas law & workers comp",
+    "subtopic": "Prompt payment of claims",
+    "question": "Under TIC 542.056(a), which ordinary decision deadline follows receipt of all required claim items?",
+    "options": ["15 business days", "15 calendar days", "5 calendar days", "45 business days"],
+    "correctIndex": 0,
+    "explanation": "The ordinary acceptance/rejection notice is due by the 15th business day after the insurer receives the required items. Statutory exceptions apply.",
+    "ruleRef": "TIC 542.056(a)",
+    "sourceUrl": "https://statutes.capitol.texas.gov/?code=IN&chapter=IN.542",
+    "reviewedAt": "2026-10-28"
+  }
+]

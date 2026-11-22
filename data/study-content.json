@@ -1,0 +1,4168 @@
+{
+  "version": 1,
+  "title": "Texas All Lines Adjuster",
+  "examCode": "InsTX-ALAdj16",
+  "effectiveDate": "2026-09-01",
+  "checkedAt": "2026-10-28",
+  "domains": [
+    {
+      "id": "products",
+      "name": "Products & coverages",
+      "official": "General property and casualty insurance product knowledge pertinent to adjusters",
+      "weight": 40,
+      "items": 60,
+      "color": "#28776b"
+    },
+    {
+      "id": "concepts",
+      "name": "Terms & concepts",
+      "official": "Insurance terms and related concepts",
+      "weight": 40,
+      "items": 60,
+      "color": "#a77539"
+    },
+    {
+      "id": "texas",
+      "name": "Texas law & workers comp",
+      "official": "Texas statutes and rules pertinent to property and casualty adjusting",
+      "weight": 20,
+      "items": 30,
+      "color": "#5b6f97"
+    }
+  ],
+  "sources": {
+    "outline": {
+      "title": "Texas All Lines Adjuster exam outline (not distributed)",
+      "url": "",
+      "note": "The exam outline informed topic scope, but the third-party source file is intentionally excluded from this repository. Verify current requirements through Pearson VUE and the Texas Department of Insurance."
+    },
+    "home": {
+      "title": "TDI: Home insurance guide",
+      "url": "https://www.tdi.texas.gov/pubs/consumer/cb025.html"
+    },
+    "auto": {
+      "title": "OPIC: Auto insurance basics",
+      "url": "https://www.opic.texas.gov/auto-insurance/basics/"
+    },
+    "commercial": {
+      "title": "TDI: Commercial property insurance guide",
+      "url": "https://www.tdi.texas.gov/pubs/consumer/cb021.html"
+    },
+    "business": {
+      "title": "TDI: Business interruption insurance",
+      "url": "https://www.tdi.texas.gov/general/business-insurance.html"
+    },
+    "542": {
+      "title": "Texas Insurance Code Chapter 542",
+      "url": "https://statutes.capitol.texas.gov/?code=IN&chapter=IN.542"
+    },
+    "541": {
+      "title": "Texas Insurance Code Chapter 541",
+      "url": "https://statutes.capitol.texas.gov/?code=IN&chapter=IN.541"
+    },
+    "4101": {
+      "title": "Texas Insurance Code Chapter 4101",
+      "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.4101.htm"
+    },
+    "4102": {
+      "title": "Texas Insurance Code Chapter 4102",
+      "url": "https://statutes.capitol.texas.gov/?code=IN&chapter=IN.4102"
+    },
+    "ce": {
+      "title": "TDI: Continuing education information",
+      "url": "https://www.tdi.texas.gov/agent/agcehome.html"
+    },
+    "licensing": {
+      "title": "TDI: All lines adjuster licensing",
+      "url": "https://www.tdi.texas.gov/agent/adjuster-all-lines-apply.html"
+    },
+    "wc": {
+      "title": "TDI: Workers compensation benefits",
+      "url": "https://www.tdi.texas.gov/wc/employee/benefits.html"
+    },
+    "tibs": {
+      "title": "TDI: Temporary income benefits",
+      "url": "https://tdi.texas.gov/wc/employee/tempben.html"
+    },
+    "408": {
+      "title": "Texas Labor Code Chapter 408",
+      "url": "https://tcss.legis.texas.gov/resources/LA/htm/LA.408.htm"
+    }
+  },
+  "sections": [
+    {
+      "id": "I.A",
+      "domain": "products",
+      "title": "Fire policies & loss duties",
+      "intro": "Read the insuring agreement, covered property, causes of loss, exclusions, conditions, and endorsements in that order. A loss is not covered merely because it is sudden. The named form and its wording control.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "cardIds": [
+        "I.A_01",
+        "I.A_02",
+        "I.A_03",
+        "I.A_04",
+        "I.A_05",
+        "I.A_06"
+      ]
+    },
+    {
+      "id": "I.B",
+      "domain": "products",
+      "title": "Personal & commercial auto",
+      "intro": "Separate injury or damage you cause to others from physical damage to the insured auto. In commercial auto, covered-auto symbols and who qualifies as an insured matter. A business use is not a guarantee that a personal auto form will respond.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "cardIds": [
+        "I.B_01",
+        "I.B_02",
+        "I.B_03",
+        "I.B_04",
+        "I.B_05",
+        "I.B_06"
+      ]
+    },
+    {
+      "id": "I.C",
+      "domain": "products",
+      "title": "Homeowners forms & coverages",
+      "intro": "Use standard ISO forms as a study model. HO-2 is broad named-perils; HO-3 ordinarily uses open perils on the dwelling and named perils on contents; HO-5 commonly broadens contents to open perils. Endorsements and Texas insurer forms can change that pattern.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "cardIds": [
+        "I.C_01",
+        "I.C_02",
+        "I.C_03",
+        "I.C_04",
+        "I.C_05",
+        "I.C_06",
+        "I.C_07",
+        "I.C_08",
+        "I.C_09",
+        "I.C_10",
+        "I.C_11"
+      ]
+    },
+    {
+      "id": "I.D",
+      "domain": "products",
+      "title": "Commercial property, packages & crime",
+      "intro": "Distinguish the property coverage form from the cause-of-loss form. A package combines coverage parts; the businessowners policy bundles eligible business risks. Equipment breakdown addresses covered equipment events that ordinary property coverage may exclude.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "cardIds": [
+        "I.D_01",
+        "I.D_02",
+        "I.D_03",
+        "I.D_04",
+        "I.D_05",
+        "I.D_06"
+      ]
+    },
+    {
+      "id": "I.E",
+      "domain": "products",
+      "title": "Inland marine & floaters",
+      "intro": "Inland marine is useful for movable property and specialized transit or installation exposures. Match the property, location, valuation basis, covered causes, and limits instead of assuming a floater follows property everywhere.",
+      "ruleRef": "Outline I.E; general inland marine forms",
+      "source": "outline",
+      "cardIds": [
+        "I.E_01",
+        "I.E_02",
+        "I.E_03"
+      ]
+    },
+    {
+      "id": "I.F",
+      "domain": "products",
+      "title": "Ocean marine",
+      "intro": "Separate physical damage to a vessel (hull), physical damage to goods (cargo), and covered maritime liability (P&I). Average in marine insurance refers to loss, not an arithmetic average of claim payments.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "cardIds": [
+        "I.F_01",
+        "I.F_02",
+        "I.F_03",
+        "I.F_04",
+        "I.F_05"
+      ]
+    },
+    {
+      "id": "I.G",
+      "domain": "products",
+      "title": "Extra coverages & exclusions",
+      "intro": "Do not treat a coverage name as a complete contract. Check the trigger, waiting period, exclusions, limits, and restoration period. A direct physical loss requirement may be central to business income coverage.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "cardIds": [
+        "I.G_01",
+        "I.G_02",
+        "I.G_03",
+        "I.G_04",
+        "I.G_05",
+        "I.G_06",
+        "I.G_07"
+      ]
+    },
+    {
+      "id": "I.H",
+      "domain": "products",
+      "title": "Bonds, E&O & liability distinctions",
+      "intro": "A surety bond involves a principal, obligee, and surety. Professional liability addresses covered professional mistakes. CGL is useful background for distinguishing premises and operations liability from professional and auto exposures; the supplied All Lines outline gives no separate CGL count.",
+      "ruleRef": "Outline I.H; CGL comparison is supplemental",
+      "source": "outline",
+      "cardIds": [
+        "I.H_01",
+        "I.H_02",
+        "I.H_03"
+      ]
+    },
+    {
+      "id": "II.A",
+      "domain": "concepts",
+      "title": "Risk, causes & legal responsibility",
+      "intro": "For each scenario identify the cause of loss (peril), a condition increasing its chance or severity (hazard), and the resulting loss. For negligence use duty, breach, causation, and damages. A coverage question still requires the actual policy.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "cardIds": [
+        "II.A_01",
+        "II.A_02",
+        "II.A_03",
+        "II.A_04",
+        "II.A_05",
+        "II.A_06",
+        "II.A_07",
+        "II.A_08"
+      ]
+    },
+    {
+      "id": "II.B",
+      "domain": "concepts",
+      "title": "Valuation, limits & formulas",
+      "intro": "Work in this order: covered property and loss, applicable valuation basis, limit or sublimit, coinsurance if applicable, then deductible as the form directs. Market value, replacement cost, and actual cash value are different ideas. The following arithmetic examples state their assumptions.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "cardIds": [
+        "II.B_01",
+        "II.B_02",
+        "II.B_03",
+        "II.B_04",
+        "II.B_05",
+        "II.B_06",
+        "II.B_07",
+        "II.B_08",
+        "II.B_09",
+        "II.B_10",
+        "II.B_11",
+        "II.B_12"
+      ]
+    },
+    {
+      "id": "II.C",
+      "domain": "concepts",
+      "title": "Claim rights & dispute tools",
+      "intro": "Do not confuse loss amount with coverage. Appraisal commonly addresses valuation; arbitration depends on the agreement. Reservation of rights lets an insurer investigate or defend while preserving specified coverage positions, subject to law.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "cardIds": [
+        "II.C_01",
+        "II.C_02",
+        "II.C_03",
+        "II.C_04",
+        "II.C_05",
+        "II.C_06",
+        "II.C_07",
+        "II.C_08"
+      ]
+    },
+    {
+      "id": "II.D",
+      "domain": "concepts",
+      "title": "Policy structure & contract law",
+      "intro": "Declarations identify the insured risk. The insuring agreement grants coverage. Conditions impose duties. Exclusions remove coverage, and endorsements modify wording. Always read definitions and the entire form together.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "cardIds": [
+        "II.D_01",
+        "II.D_02",
+        "II.D_03",
+        "II.D_04",
+        "II.D_05",
+        "II.D_06",
+        "II.D_07",
+        "II.D_08",
+        "II.D_09",
+        "II.D_10"
+      ]
+    },
+    {
+      "id": "II.E",
+      "domain": "concepts",
+      "title": "Loss distinctions & policy status",
+      "intro": "Cancellation ends coverage before expiration; nonrenewal concerns the next term. Vacancy differs from merely being temporarily unoccupied. Use the form definitions and stated time periods instead of memorizing one universal vacancy rule.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "cardIds": [
+        "II.E_01",
+        "II.E_02",
+        "II.E_03",
+        "II.E_04",
+        "II.E_05",
+        "II.E_06",
+        "II.E_07"
+      ]
+    },
+    {
+      "id": "III.A",
+      "domain": "texas",
+      "title": "Adjuster licensing & oversight",
+      "intro": "Keep insurer adjusters under Chapter 4101 separate from public adjusters under Chapter 4102. Read the exceptions before deciding a person needs a license. Study commissioner powers, record examination, hearings, sanctions, and cease-and-desist authority from the outline reference map.",
+      "ruleRef": "TIC 4101.001-.002, .051-.059, .061, .101, .202-.203; 28 TAC 19.601-.602, 19.1001-.1018",
+      "source": "licensing",
+      "cardIds": [
+        "III.A_01",
+        "III.A_02",
+        "III.A_03",
+        "III.A_04",
+        "III.A_05",
+        "III.A_06",
+        "III.A_07",
+        "III.A_08"
+      ]
+    },
+    {
+      "id": "III.B",
+      "domain": "texas",
+      "title": "Texas claim handling deadlines",
+      "intro": "Prompt payment rules here concern applicable first-party claims under TIC Chapter 542, Subchapter B. Match the trigger and day type. Do not apply this timeline indiscriminately to liability claims or workers compensation. Specific exceptions and catastrophe extensions can change it.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "cardIds": [
+        "III.B_01",
+        "III.B_02",
+        "III.B_03",
+        "III.B_04",
+        "III.B_05",
+        "III.B_06",
+        "III.B_07",
+        "III.B_08",
+        "III.B_09",
+        "III.B_10",
+        "III.B_11"
+      ]
+    },
+    {
+      "id": "III.C",
+      "domain": "texas",
+      "title": "Conduct & prohibited practices",
+      "intro": "Study unfair claim settlement practices, misrepresentation, defamation, and role conflicts. An adjuster should document facts and policy grounds, investigate fairly, and keep insureds informed. A public adjuster represents the insured; that role differs from an insurer adjuster.",
+      "ruleRef": "TIC 541.053; 542.001-.014, .151-.154; 4102.163; 28 TAC 21.4, 21.201-.205",
+      "source": "4102",
+      "cardIds": [
+        "III.C_01",
+        "III.C_02",
+        "III.C_03"
+      ]
+    },
+    {
+      "id": "III.D",
+      "domain": "texas",
+      "title": "Workers compensation essentials",
+      "intro": "Keep Texas Labor Code references separate from the Insurance Code. Workers compensation concerns covered work-related injury or illness, medical benefits, and qualifying income or death benefits. Disability is a wage-earning concept; impairment and maximum medical improvement are different concepts.",
+      "ruleRef": "Texas Labor Code 401.011-.013; 403.007; 406.003, .032, .091; 408.041-.047, .082, .101-.105, .150, .181-.187; 409.021-.024",
+      "source": "tibs",
+      "cardIds": [
+        "III.D_01",
+        "III.D_02",
+        "III.D_03",
+        "III.D_04",
+        "III.D_05",
+        "III.D_06",
+        "III.D_07",
+        "III.D_08",
+        "III.D_09",
+        "III.D_10"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "I.A_01",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "front": "What does a named-perils property form cover?",
+      "back": "Loss caused by a peril specifically listed, subject to the rest of the policy.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "outlineTopic": "I.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Loss caused by a peril specifically listed, subject to the rest of the policy.",
+        "Every loss unless excluded",
+        "Every accidental event without conditions",
+        "Only liability losses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loss caused by a peril specifically listed, subject to the rest of the policy."
+    },
+    {
+      "id": "I.A_02",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "front": "What does an open-perils property form cover?",
+      "back": "Direct physical loss unless excluded or limited by the policy.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "outlineTopic": "I.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Direct physical loss unless excluded or limited by the policy.",
+        "Only fire and lightning",
+        "Every loss without exceptions",
+        "Only perils listed by name"
+      ],
+      "correctIndex": 0,
+      "explanation": "Direct physical loss unless excluded or limited by the policy."
+    },
+    {
+      "id": "I.A_03",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "front": "What is the purpose of a proof of loss?",
+      "back": "A formal statement of claim facts and the amount sought, as the policy requires.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "outlineTopic": "I.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "A formal statement of claim facts and the amount sought, as the policy requires.",
+        "A guarantee of automatic payment",
+        "A substitute for buying coverage",
+        "A release of all insurer defenses"
+      ],
+      "correctIndex": 0,
+      "explanation": "A formal statement of claim facts and the amount sought, as the policy requires."
+    },
+    {
+      "id": "I.A_04",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "front": "What should an insured do to protect property after a covered loss?",
+      "back": "Take reasonable steps to prevent further damage and keep records of expenses.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "outlineTopic": "I.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Take reasonable steps to prevent further damage and keep records of expenses.",
+        "Discard all evidence immediately",
+        "Wait for a coverage decision before any protection",
+        "Make avoidable damage worse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Take reasonable steps to prevent further damage and keep records of expenses."
+    },
+    {
+      "id": "I.A_05",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "front": "What does a property appraisal provision ordinarily resolve?",
+      "back": "A disagreement over the amount of loss, subject to the policy and applicable law.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "outlineTopic": "I.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "A disagreement over the amount of loss, subject to the policy and applicable law.",
+        "Every legal coverage issue automatically",
+        "The insured's criminal liability",
+        "The insurer's licensing status"
+      ],
+      "correctIndex": 0,
+      "explanation": "A disagreement over the amount of loss, subject to the policy and applicable law."
+    },
+    {
+      "id": "I.A_06",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "front": "What belongs in a loss inventory?",
+      "back": "A record of damaged property, quantities, values, and available supporting documents.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "outlineTopic": "I.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.B_01",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "front": "Auto liability primarily covers what?",
+      "back": "The insured's legal responsibility for covered injury or property damage to others.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "outlineTopic": "I.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "The insured's legal responsibility for covered injury or property damage to others.",
+        "Routine maintenance of the insured auto",
+        "Mechanical breakdown of the insured auto",
+        "Every loss of the insured's own wages"
+      ],
+      "correctIndex": 0,
+      "explanation": "The insured's legal responsibility for covered injury or property damage to others."
+    },
+    {
+      "id": "I.B_02",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "front": "Which auto coverage usually applies when the insured vehicle hits a pole?",
+      "back": "Collision coverage, subject to its deductible and terms.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "outlineTopic": "I.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Collision coverage, subject to its deductible and terms.",
+        "Comprehensive coverage in every case",
+        "Homeowners Coverage E",
+        "Workers compensation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Collision coverage, subject to its deductible and terms."
+    },
+    {
+      "id": "I.B_03",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "front": "Which auto coverage usually applies when hail damages the insured car?",
+      "back": "Comprehensive (other than collision), subject to its terms.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "outlineTopic": "I.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Comprehensive (other than collision), subject to its terms.",
+        "Collision coverage only",
+        "Bodily injury liability",
+        "Employers liability"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comprehensive (other than collision), subject to its terms."
+    },
+    {
+      "id": "I.B_04",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "front": "What do commercial auto covered-auto symbols identify?",
+      "back": "The types of autos insured for a particular coverage.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "outlineTopic": "I.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "The types of autos insured for a particular coverage.",
+        "A universal deductible for all autos",
+        "The driver's license class only",
+        "The insurer's credit rating"
+      ],
+      "correctIndex": 0,
+      "explanation": "The types of autos insured for a particular coverage."
+    },
+    {
+      "id": "I.B_05",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "front": "What is uninsured/underinsured motorist coverage designed for?",
+      "back": "Covered losses caused by a legally responsible driver with no insurance or insufficient insurance, subject to the policy.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "outlineTopic": "I.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.B_06",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "front": "How does liability differ from medical payments coverage?",
+      "back": "Liability depends on covered legal responsibility; medical payments has a separate grant for covered medical expenses.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "outlineTopic": "I.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.C_01",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "Which standard homeowners form is intended for a tenant?",
+      "back": "HO-4.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "HO-4.",
+        "HO-6",
+        "Commercial auto",
+        "Ocean marine hull"
+      ],
+      "correctIndex": 0,
+      "explanation": "HO-4."
+    },
+    {
+      "id": "I.C_02",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "Which standard homeowners form is designed for a condominium unit owner?",
+      "back": "HO-6.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "HO-6.",
+        "HO-4",
+        "Installation floater",
+        "Commercial crime"
+      ],
+      "correctIndex": 0,
+      "explanation": "HO-6."
+    },
+    {
+      "id": "I.C_03",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "Under the common ISO HO-3 pattern, how are dwelling and contents perils covered?",
+      "back": "Open perils on the dwelling and named perils on contents, subject to the form.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Open perils on the dwelling and named perils on contents, subject to the form.",
+        "Named perils on dwelling and open perils on contents",
+        "All risks without exclusions on both",
+        "Neither can be insured"
+      ],
+      "correctIndex": 0,
+      "explanation": "Open perils on the dwelling and named perils on contents, subject to the form."
+    },
+    {
+      "id": "I.C_04",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "Under common ISO forms, what is a key HO-5 distinction from HO-3?",
+      "back": "Broader open-perils treatment of personal property, subject to exclusions.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Broader open-perils treatment of personal property, subject to exclusions.",
+        "It is only a renters form",
+        "It covers only earthquake",
+        "It eliminates every deductible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Broader open-perils treatment of personal property, subject to exclusions."
+    },
+    {
+      "id": "I.C_05",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "In common ISO homeowners forms, what is Coverage A?",
+      "back": "The dwelling.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "The dwelling.",
+        "Personal liability",
+        "Medical payments to others",
+        "Personal property only"
+      ],
+      "correctIndex": 0,
+      "explanation": "The dwelling."
+    },
+    {
+      "id": "I.C_06",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "In common ISO homeowners forms, what is Coverage B?",
+      "back": "Other structures.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Other structures.",
+        "The insured's legal liability",
+        "Living expenses only",
+        "Personal autos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Other structures."
+    },
+    {
+      "id": "I.C_07",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "In common ISO homeowners forms, what is Coverage C?",
+      "back": "Personal property.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Personal property.",
+        "The land's market value",
+        "Personal liability only",
+        "Workers compensation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Personal property."
+    },
+    {
+      "id": "I.C_08",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "In common ISO homeowners forms, what is Coverage D?",
+      "back": "Loss of use, including covered additional living expenses under the form.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Loss of use, including covered additional living expenses under the form.",
+        "Scheduled auto liability",
+        "Every business loss",
+        "The dwelling foundation only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loss of use, including covered additional living expenses under the form."
+    },
+    {
+      "id": "I.C_09",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "What are common ISO homeowners Coverages E and F?",
+      "back": "Personal liability and medical payments to others, respectively.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.C_10",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "Why check special limits of liability?",
+      "back": "Some property categories have sublimits that can be lower than the overall contents limit.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.C_11",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "front": "Does an open-perils homeowners form automatically cover flood?",
+      "back": "No. Flood is commonly excluded and requires separate coverage or a specific coverage grant.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "outlineTopic": "I.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.D_01",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "front": "What is a Commercial Package Policy (CPP)?",
+      "back": "A policy combining two or more eligible commercial coverage parts.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "outlineTopic": "I.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "A policy combining two or more eligible commercial coverage parts.",
+        "A personal auto endorsement only",
+        "A mandatory federal flood policy",
+        "A life policy"
+      ],
+      "correctIndex": 0,
+      "explanation": "A policy combining two or more eligible commercial coverage parts."
+    },
+    {
+      "id": "I.D_02",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "front": "What is a businessowners policy (BOP)?",
+      "back": "A package for eligible businesses commonly combining property and liability coverages.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "outlineTopic": "I.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "A package for eligible businesses commonly combining property and liability coverages.",
+        "A guarantee against every business loss",
+        "A workers compensation policy only",
+        "An ocean marine hull form"
+      ],
+      "correctIndex": 0,
+      "explanation": "A package for eligible businesses commonly combining property and liability coverages."
+    },
+    {
+      "id": "I.D_03",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "front": "Equipment breakdown coverage primarily concerns what?",
+      "back": "Covered sudden equipment breakdown events under its form.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "outlineTopic": "I.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Covered sudden equipment breakdown events under its form.",
+        "Normal wear automatically in every case",
+        "Every market decline",
+        "Employee bodily injury only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered sudden equipment breakdown events under its form."
+    },
+    {
+      "id": "I.D_04",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "front": "Commercial crime coverage is designed for what kind of exposure?",
+      "back": "Specified crime losses such as covered employee theft, subject to the chosen insuring agreements.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "outlineTopic": "I.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Specified crime losses such as covered employee theft, subject to the chosen insuring agreements.",
+        "Every business dispute",
+        "Every liability lawsuit",
+        "Ordinary wear of machinery"
+      ],
+      "correctIndex": 0,
+      "explanation": "Specified crime losses such as covered employee theft, subject to the chosen insuring agreements."
+    },
+    {
+      "id": "I.D_05",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "front": "What does commercial property coverage primarily insure?",
+      "back": "Covered damage to the building or business property described in the policy.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "outlineTopic": "I.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.D_06",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "front": "Why read the causes-of-loss form separately?",
+      "back": "It states which causes of damage are insured or excluded; the property form alone is not the whole coverage analysis.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "outlineTopic": "I.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.E_01",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Inland marine & floaters",
+      "front": "What is a common purpose of a personal articles floater?",
+      "back": "Specialized coverage for scheduled valuable personal property, subject to its terms.",
+      "ruleRef": "Outline I.E; general inland marine forms",
+      "source": "outline",
+      "outlineTopic": "I.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Specialized coverage for scheduled valuable personal property, subject to its terms.",
+        "Insuring a ship's crew liability only",
+        "Replacing workers compensation",
+        "Guaranteeing investment returns"
+      ],
+      "correctIndex": 0,
+      "explanation": "Specialized coverage for scheduled valuable personal property, subject to its terms."
+    },
+    {
+      "id": "I.E_02",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Inland marine & floaters",
+      "front": "What exposure does an installation floater commonly cover?",
+      "back": "Covered property or materials being installed, subject to the form's transit and installation terms.",
+      "ruleRef": "Outline I.E; general inland marine forms",
+      "source": "outline",
+      "outlineTopic": "I.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Covered property or materials being installed, subject to the form's transit and installation terms.",
+        "Every liability arising from an auto",
+        "Only the completed building after all work",
+        "Disability income unrelated to work"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered property or materials being installed, subject to the form's transit and installation terms."
+    },
+    {
+      "id": "I.E_03",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Inland marine & floaters",
+      "front": "What is a typical inland marine exposure?",
+      "back": "Movable equipment or property in transit on land.",
+      "ruleRef": "Outline I.E; general inland marine forms",
+      "source": "outline",
+      "outlineTopic": "I.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.F_01",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Ocean marine",
+      "front": "What does ocean marine hull insurance primarily cover?",
+      "back": "Covered physical loss of or damage to the vessel.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "outlineTopic": "I.F",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Covered physical loss of or damage to the vessel.",
+        "Workers compensation for every employee",
+        "All inland buildings",
+        "Only customer credit risk"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered physical loss of or damage to the vessel."
+    },
+    {
+      "id": "I.F_02",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Ocean marine",
+      "front": "What is protection and indemnity (P&I) generally associated with?",
+      "back": "Specified maritime liabilities of the shipowner.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "outlineTopic": "I.F",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Specified maritime liabilities of the shipowner.",
+        "A tenant's household contents",
+        "Crop yields",
+        "Auto collision only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Specified maritime liabilities of the shipowner."
+    },
+    {
+      "id": "I.F_03",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Ocean marine",
+      "front": "What is general average?",
+      "back": "An extraordinary voluntary sacrifice or expense for common maritime safety, shared by benefiting interests under applicable rules.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "outlineTopic": "I.F",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "An extraordinary voluntary sacrifice or expense for common maritime safety, shared by benefiting interests under applicable rules.",
+        "Any partial loss paid only by one cargo owner",
+        "The mean of all repair estimates",
+        "A deductible on a homeowners policy"
+      ],
+      "correctIndex": 0,
+      "explanation": "An extraordinary voluntary sacrifice or expense for common maritime safety, shared by benefiting interests under applicable rules."
+    },
+    {
+      "id": "I.F_04",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Ocean marine",
+      "front": "What is particular average?",
+      "back": "A partial loss borne by the particular affected interest, rather than a shared general-average sacrifice.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "outlineTopic": "I.F",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.F_05",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Ocean marine",
+      "front": "What does the running-down clause concern?",
+      "back": "Collision liability under the applicable marine hull wording; the extent of coverage depends on that wording.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "outlineTopic": "I.F",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.G_01",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "front": "What does business income (interruption) insurance generally address?",
+      "back": "Covered income loss during interruption caused by qualifying physical loss or damage.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "outlineTopic": "I.G",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Covered income loss during interruption caused by qualifying physical loss or damage.",
+        "Every drop in sales without a covered trigger",
+        "Wear and tear repairs only",
+        "Every employee's retirement benefits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered income loss during interruption caused by qualifying physical loss or damage."
+    },
+    {
+      "id": "I.G_02",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "front": "What does extra expense coverage generally address?",
+      "back": "Qualifying extra costs to continue operations or reduce a covered interruption.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "outlineTopic": "I.G",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Qualifying extra costs to continue operations or reduce a covered interruption.",
+        "Every routine operating expense forever",
+        "Criminal fines in every case",
+        "An unrelated home mortgage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qualifying extra costs to continue operations or reduce a covered interruption."
+    },
+    {
+      "id": "I.G_03",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "front": "What is the purpose of ordinance or law coverage?",
+      "back": "Addressing specified increased costs or loss caused by enforcement of building laws after a covered event.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "outlineTopic": "I.G",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Addressing specified increased costs or loss caused by enforcement of building laws after a covered event.",
+        "Covering all government penalties",
+        "Insuring all intentional code violations",
+        "Replacing commercial auto insurance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Addressing specified increased costs or loss caused by enforcement of building laws after a covered event."
+    },
+    {
+      "id": "I.G_04",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "front": "What does garagekeepers coverage commonly concern?",
+      "back": "Covered damage to customers' autos in the insured's care, custody, or control under the selected form.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "outlineTopic": "I.G",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Covered damage to customers' autos in the insured's care, custody, or control under the selected form.",
+        "Only the garage owner's health",
+        "Every road liability of any driver",
+        "All household contents"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered damage to customers' autos in the insured's care, custody, or control under the selected form."
+    },
+    {
+      "id": "I.G_05",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "front": "What should be checked before treating an umbrella policy as available?",
+      "back": "The covered claim, required underlying insurance, limits, exclusions, and any retained limit.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "outlineTopic": "I.G",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.G_06",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "front": "Why insure valuable papers and records separately?",
+      "back": "Recovery or reconstruction costs may need specialized coverage and may be subject to special limits.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "outlineTopic": "I.G",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.G_07",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "front": "What must you check for yacht, boatowners, and aviation losses?",
+      "back": "The insured craft, permitted uses and operators, navigation or territory limits, exclusions, and applicable endorsements.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "outlineTopic": "I.G",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "I.H_01",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Bonds, E&O & liability distinctions",
+      "front": "Who are the three parties to a surety bond?",
+      "back": "Principal, obligee, and surety.",
+      "ruleRef": "Outline I.H; CGL comparison is supplemental",
+      "source": "outline",
+      "outlineTopic": "I.H",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Principal, obligee, and surety.",
+        "Insured, beneficiary, and doctor",
+        "Appraiser, umpire, and claimant",
+        "Driver, passenger, and pedestrian"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal, obligee, and surety."
+    },
+    {
+      "id": "I.H_02",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Bonds, E&O & liability distinctions",
+      "front": "Errors and omissions insurance chiefly concerns what?",
+      "back": "Covered liability from professional errors or omissions.",
+      "ruleRef": "Outline I.H; CGL comparison is supplemental",
+      "source": "outline",
+      "outlineTopic": "I.H",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Covered liability from professional errors or omissions.",
+        "Physical damage to every owned building",
+        "Every intentional dishonest act",
+        "Normal auto maintenance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered liability from professional errors or omissions."
+    },
+    {
+      "id": "I.H_03",
+      "domain": "products",
+      "category": "Products & coverages",
+      "subtopic": "Bonds, E&O & liability distinctions",
+      "front": "How does CGL differ from commercial property?",
+      "back": "CGL addresses covered third-party liability; property coverage addresses covered damage to insured property.",
+      "ruleRef": "Outline I.H; CGL comparison is supplemental",
+      "source": "outline",
+      "outlineTopic": "I.H",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.A_01",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "front": "What is a peril?",
+      "back": "A cause of loss, such as fire.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "outlineTopic": "II.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "A cause of loss, such as fire.",
+        "A condition increasing loss likelihood",
+        "The amount of a deductible",
+        "A promise to pay all losses"
+      ],
+      "correctIndex": 0,
+      "explanation": "A cause of loss, such as fire."
+    },
+    {
+      "id": "II.A_02",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "front": "What is a hazard?",
+      "back": "A condition that increases the chance or severity of loss.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "outlineTopic": "II.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "A condition that increases the chance or severity of loss.",
+        "The actual cause of loss only",
+        "A policy limit",
+        "An appraisal award"
+      ],
+      "correctIndex": 0,
+      "explanation": "A condition that increases the chance or severity of loss."
+    },
+    {
+      "id": "II.A_03",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "front": "What is pure risk?",
+      "back": "The possibility of loss or no loss, without a gain outcome.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "outlineTopic": "II.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "The possibility of loss or no loss, without a gain outcome.",
+        "A guaranteed profit",
+        "Only a chance of gain",
+        "An insured's premium payment"
+      ],
+      "correctIndex": 0,
+      "explanation": "The possibility of loss or no loss, without a gain outcome."
+    },
+    {
+      "id": "II.A_04",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "front": "What four elements are commonly needed for negligence?",
+      "back": "Duty, breach, causation, and damages.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "outlineTopic": "II.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Duty, breach, causation, and damages.",
+        "Premium, binder, deductible, and limit",
+        "Offer, salvage, coinsurance, and renewal",
+        "Fire, flood, wind, and theft"
+      ],
+      "correctIndex": 0,
+      "explanation": "Duty, breach, causation, and damages."
+    },
+    {
+      "id": "II.A_05",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "front": "What is vicarious liability?",
+      "back": "Legal responsibility for another person's acts under a recognized relationship.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "outlineTopic": "II.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Legal responsibility for another person's acts under a recognized relationship.",
+        "Liability only for your own deliberate acts",
+        "The elimination of all employer liability",
+        "A property valuation method"
+      ],
+      "correctIndex": 0,
+      "explanation": "Legal responsibility for another person's acts under a recognized relationship."
+    },
+    {
+      "id": "II.A_06",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "front": "What does strict liability mean?",
+      "back": "Liability that may be imposed without proving negligence, where the law provides.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "outlineTopic": "II.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Liability that may be imposed without proving negligence, where the law provides.",
+        "Automatic coverage for every act",
+        "Liability only after a criminal conviction",
+        "A higher property deductible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liability that may be imposed without proving negligence, where the law provides."
+    },
+    {
+      "id": "II.A_07",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "front": "What is proximate cause?",
+      "back": "A legally sufficient causal connection between conduct or an event and the resulting injury or loss.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "outlineTopic": "II.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.A_08",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "front": "What is an occurrence under many liability forms?",
+      "back": "An accident, including continuous or repeated exposure to substantially the same general harmful conditions, as defined by the policy.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "outlineTopic": "II.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.B_01",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "In the common depreciation method, what is actual cash value (ACV)?",
+      "back": "Replacement cost minus depreciation, subject to the policy's valuation wording.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Replacement cost minus depreciation, subject to the policy's valuation wording.",
+        "Replacement cost plus depreciation",
+        "Market value plus deductible",
+        "Purchase price plus interest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Replacement cost minus depreciation, subject to the policy's valuation wording."
+    },
+    {
+      "id": "II.B_02",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "An item has RCV of $10,000 and $2,000 depreciation. What is ACV before any deductible?",
+      "back": "$8,000.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "$8,000.",
+        "$12,000",
+        "$10,000",
+        "$2,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "$8,000."
+    },
+    {
+      "id": "II.B_03",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "A covered ACV loss is $8,000 with a $1,000 deductible and sufficient limits. What is the payment, assuming no other adjustments?",
+      "back": "$7,000.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "$7,000.",
+        "$9,000",
+        "$8,000",
+        "$1,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "$7,000."
+    },
+    {
+      "id": "II.B_04",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "What does replacement cost valuation ordinarily omit?",
+      "back": "Deduction for depreciation, subject to the policy's settlement conditions.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Deduction for depreciation, subject to the policy's settlement conditions.",
+        "All policy limits",
+        "Every deductible",
+        "All coverage exclusions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deduction for depreciation, subject to the policy's settlement conditions."
+    },
+    {
+      "id": "II.B_05",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "What is a deductible?",
+      "back": "The portion of a covered loss retained by the insured under the policy.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "The portion of a covered loss retained by the insured under the policy.",
+        "The maximum the insurer ever pays",
+        "A premium refund",
+        "An appraiser's fee only"
+      ],
+      "correctIndex": 0,
+      "explanation": "The portion of a covered loss retained by the insured under the policy."
+    },
+    {
+      "id": "II.B_06",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "What is the usual property coinsurance calculation, before deductible and limits?",
+      "back": "Insurance carried divided by insurance required, multiplied by the covered loss.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Insurance carried divided by insurance required, multiplied by the covered loss.",
+        "Required divided by carried times premium",
+        "Covered loss plus depreciation",
+        "Policy limit multiplied by deductible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Insurance carried divided by insurance required, multiplied by the covered loss."
+    },
+    {
+      "id": "II.B_07",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "A building is worth $500,000 with 80% coinsurance. How much insurance is required to satisfy that percentage?",
+      "back": "$400,000.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "$400,000.",
+        "$500,000",
+        "$100,000",
+        "$625,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "$400,000."
+    },
+    {
+      "id": "II.B_08",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "Required insurance is $400,000; carried is $300,000; covered loss is $100,000. What is the coinsurance result before deductible and limits?",
+      "back": "$75,000.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "$75,000.",
+        "$100,000",
+        "$25,000",
+        "$133,333"
+      ],
+      "correctIndex": 0,
+      "explanation": "$75,000."
+    },
+    {
+      "id": "II.B_09",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "What is indemnity?",
+      "back": "Restoring the insured financially after a covered loss within the contract, rather than creating a profit.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.B_10",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "What is a valued policy?",
+      "back": "A policy with an agreed valuation used for qualifying losses as its terms and applicable law provide.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.B_11",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "What is an agreed value provision?",
+      "back": "An agreement about value whose effect, including any suspension of coinsurance, depends on its specific wording.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.B_12",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "front": "How does fair market value differ from replacement cost?",
+      "back": "Market value concerns exchange price; replacement cost concerns the current cost to replace with comparable property.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "outlineTopic": "II.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.C_01",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "front": "What is subrogation?",
+      "back": "The insurer's right, after payment, to pursue a responsible third party to the extent permitted.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "outlineTopic": "II.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "The insurer's right, after payment, to pursue a responsible third party to the extent permitted.",
+        "A right to collect two full recoveries for one loss",
+        "A waiver of every deductible",
+        "A change in the insured property"
+      ],
+      "correctIndex": 0,
+      "explanation": "The insurer's right, after payment, to pursue a responsible third party to the extent permitted."
+    },
+    {
+      "id": "II.C_02",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "front": "What is salvage?",
+      "back": "Remaining property value after a loss, with rights determined by the policy and settlement.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "outlineTopic": "II.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Remaining property value after a loss, with rights determined by the policy and settlement.",
+        "The total annual premium",
+        "A criminal penalty",
+        "The automatic replacement cost of all property"
+      ],
+      "correctIndex": 0,
+      "explanation": "Remaining property value after a loss, with rights determined by the policy and settlement."
+    },
+    {
+      "id": "II.C_03",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "front": "What is a reservation of rights?",
+      "back": "Notice preserving specified coverage defenses while the insurer handles a claim, subject to law.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "outlineTopic": "II.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Notice preserving specified coverage defenses while the insurer handles a claim, subject to law.",
+        "An unconditional admission that every loss is covered",
+        "A policy cancellation in every case",
+        "A proof of loss signed by an appraiser"
+      ],
+      "correctIndex": 0,
+      "explanation": "Notice preserving specified coverage defenses while the insurer handles a claim, subject to law."
+    },
+    {
+      "id": "II.C_04",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "front": "What is waiver?",
+      "back": "Intentional relinquishment of a known right.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "outlineTopic": "II.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Intentional relinquishment of a known right.",
+        "A loss valuation formula",
+        "A written premium invoice",
+        "An automatic renewal provision"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intentional relinquishment of a known right."
+    },
+    {
+      "id": "II.C_05",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "front": "What is estoppel?",
+      "back": "A legal bar to a position in appropriate circumstances because of conduct and another party's reasonable detrimental reliance.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "outlineTopic": "II.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "A legal bar to a position in appropriate circumstances because of conduct and another party's reasonable detrimental reliance.",
+        "A coinsurance percentage",
+        "Any ordinary deductible",
+        "A synonym for burglary"
+      ],
+      "correctIndex": 0,
+      "explanation": "A legal bar to a position in appropriate circumstances because of conduct and another party's reasonable detrimental reliance."
+    },
+    {
+      "id": "II.C_06",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "front": "How does arbitration differ from appraisal?",
+      "back": "Arbitration resolves disputes within the agreement's scope; appraisal ordinarily values loss under the policy.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "outlineTopic": "II.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.C_07",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "front": "What does a non-waiver agreement aim to do?",
+      "back": "Preserve parties' rights during claim investigation; its effectiveness depends on its wording and applicable law.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "outlineTopic": "II.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.C_08",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "front": "What does other insurance wording determine?",
+      "back": "How applicable policies share or prioritize a covered loss, including primary, excess, or pro rata treatment.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "outlineTopic": "II.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.D_01",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "Which policy part normally identifies the named insured, limits, and policy period?",
+      "back": "Declarations.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Declarations.",
+        "Exclusions only",
+        "An appraisal award",
+        "A salvage receipt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Declarations."
+    },
+    {
+      "id": "II.D_02",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "Which policy part states the basic coverage promise?",
+      "back": "The insuring agreement.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "The insuring agreement.",
+        "A repair invoice",
+        "A cancellation request",
+        "The insured's inventory"
+      ],
+      "correctIndex": 0,
+      "explanation": "The insuring agreement."
+    },
+    {
+      "id": "II.D_03",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "Which policy part states obligations such as notice and cooperation?",
+      "back": "Conditions.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Conditions.",
+        "A market valuation report",
+        "The insurer's advertising",
+        "An unrelated endorsement title"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conditions."
+    },
+    {
+      "id": "II.D_04",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "What is an endorsement?",
+      "back": "A policy amendment that can add, restrict, or otherwise change coverage.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "A policy amendment that can add, restrict, or otherwise change coverage.",
+        "A guarantee that every claim is payable",
+        "An automatic proof of loss",
+        "A premium tax"
+      ],
+      "correctIndex": 0,
+      "explanation": "A policy amendment that can add, restrict, or otherwise change coverage."
+    },
+    {
+      "id": "II.D_05",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "What is a binder?",
+      "back": "Temporary evidence of insurance pending issuance of the policy, subject to its terms.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Temporary evidence of insurance pending issuance of the policy, subject to its terms.",
+        "A permanent promise of unlimited insurance",
+        "A proof of depreciation",
+        "A court's negligence finding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Temporary evidence of insurance pending issuance of the policy, subject to its terms."
+    },
+    {
+      "id": "II.D_06",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "What is insurable interest in property?",
+      "back": "A financial or other legally recognized interest that would be harmed by its loss; relevant timing depends on law.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.D_07",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "What is a representation?",
+      "back": "A statement of fact used in insurance formation; consequences of inaccuracy depend on materiality, wording, and law.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.D_08",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "What is a warranty in insurance?",
+      "back": "A statement or promise given the significance assigned by the contract and governing law; do not assume every breach always voids coverage.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.D_09",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "What is a liberalization clause intended to do?",
+      "back": "Extend certain broadened coverage to existing policies when its stated conditions are met.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.D_10",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "front": "Why do mortgagee provisions matter?",
+      "back": "A mortgagee may have separate protection and notice rights under the policy and law.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "outlineTopic": "II.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.E_01",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "front": "How does cancellation differ from nonrenewal?",
+      "back": "Cancellation ends a policy before normal expiration; nonrenewal declines the next term.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "outlineTopic": "II.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Cancellation ends a policy before normal expiration; nonrenewal declines the next term.",
+        "Both always mean a loss is excluded",
+        "Cancellation always creates a new term",
+        "Nonrenewal is an appraisal process"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cancellation ends a policy before normal expiration; nonrenewal declines the next term."
+    },
+    {
+      "id": "II.E_02",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "front": "How does robbery commonly differ from burglary?",
+      "back": "Robbery involves force or threat against a person; burglary commonly involves unlawful entry as the form defines it.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "outlineTopic": "II.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Robbery involves force or threat against a person; burglary commonly involves unlawful entry as the form defines it.",
+        "Robbery is only accidental loss",
+        "Burglary requires an auto crash",
+        "They always have identical definitions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Robbery involves force or threat against a person; burglary commonly involves unlawful entry as the form defines it."
+    },
+    {
+      "id": "II.E_03",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "front": "What is theft?",
+      "back": "A broader concept of unlawful taking, subject to the policy definition and exclusions.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "outlineTopic": "II.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.E_04",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "front": "What is constructive total loss?",
+      "back": "A loss treated as total under the governing contract or law although some property remains; the economic test depends on context.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "outlineTopic": "II.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.E_05",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "front": "What does admitted insurer mean?",
+      "back": "An insurer authorized or licensed to transact the relevant business in the state.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "outlineTopic": "II.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.E_06",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "front": "Does nonadmitted automatically mean illegal?",
+      "back": "No. Eligible surplus lines placements can be lawful under specific requirements.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "outlineTopic": "II.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "II.E_07",
+      "domain": "concepts",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "front": "What are compensatory damages?",
+      "back": "Damages intended to compensate for actual loss; punitive or exemplary damages serve a different purpose and have separate coverage issues.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "outlineTopic": "II.E",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.A_01",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "front": "Which Texas Insurance Code chapter governs insurance adjuster licensing?",
+      "back": "Chapter 4101.",
+      "ruleRef": "TIC 4101.001-.002, .051-.059, .061, .101, .202-.203; 28 TAC 19.601-.602, 19.1001-.1018",
+      "source": "licensing",
+      "outlineTopic": "III.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Chapter 4101.",
+        "Chapter 542 only",
+        "Chapter 541 only",
+        "Labor Code Chapter 408"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chapter 4101."
+    },
+    {
+      "id": "III.A_02",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "front": "Which Texas Insurance Code chapter governs public insurance adjusters?",
+      "back": "Chapter 4102.",
+      "ruleRef": "TIC Chapter 4102",
+      "source": "4102",
+      "outlineTopic": "III.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Chapter 4102.",
+        "Chapter 4004 only",
+        "Labor Code Chapter 406",
+        "Chapter 542 only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chapter 4102."
+    },
+    {
+      "id": "III.A_03",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "front": "What is the general CE requirement for a Texas all lines adjuster subject to CE?",
+      "back": "24 hours per two-year license period, including 3 hours of ethics, subject to exemptions.",
+      "ruleRef": "TIC 4101.059; 4004.053-.054; 28 TAC 19.1003",
+      "source": "ce",
+      "outlineTopic": "III.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "24 hours per two-year license period, including 3 hours of ethics, subject to exemptions.",
+        "24 hours every month",
+        "3 hours total every two years",
+        "12 hours once for a lifetime"
+      ],
+      "correctIndex": 0,
+      "explanation": "24 hours per two-year license period, including 3 hours of ethics, subject to exemptions."
+    },
+    {
+      "id": "III.A_04",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "front": "Which designation is one recognized route to an exam exemption?",
+      "back": "Associate in Claims (AIC), subject to the applicable licensing requirements.",
+      "ruleRef": "28 TAC 19.602; TDI all lines exam exemptions",
+      "source": "licensing",
+      "outlineTopic": "III.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "Associate in Claims (AIC), subject to the applicable licensing requirements.",
+        "Any employer badge",
+        "Any college attendance",
+        "A driver's license"
+      ],
+      "correctIndex": 0,
+      "explanation": "Associate in Claims (AIC), subject to the applicable licensing requirements."
+    },
+    {
+      "id": "III.A_05",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "front": "How long is the all lines emergency adjuster license described by TDI?",
+      "back": "90 days.",
+      "ruleRef": "TIC 4101.101; TDI emergency adjuster license",
+      "source": "licensing",
+      "outlineTopic": "III.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "90 days.",
+        "10 days",
+        "Five years",
+        "Permanent without renewal"
+      ],
+      "correctIndex": 0,
+      "explanation": "90 days."
+    },
+    {
+      "id": "III.A_06",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "front": "Does passing the exam alone authorize a person to act as a licensed adjuster?",
+      "back": "No. The applicant must complete licensing requirements and obtain the required license.",
+      "ruleRef": "TIC 4101.001-.002, .051-.059, .061, .101, .202-.203; 28 TAC 19.601-.602, 19.1001-.1018",
+      "source": "licensing",
+      "outlineTopic": "III.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.A_07",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "front": "What is a designated home state adjuster concept?",
+      "back": "A qualifying nonresident uses a designated licensing state when the person's home state does not license adjusters, under applicable rules.",
+      "ruleRef": "TIC 4101.001-.002, .051-.059, .061, .101, .202-.203; 28 TAC 19.601-.602, 19.1001-.1018",
+      "source": "licensing",
+      "outlineTopic": "III.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.A_08",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "front": "What does TDI say about temporary all lines adjuster licenses?",
+      "back": "A temporary license is not offered; distinguish the separate emergency license.",
+      "ruleRef": "TIC 4101.001-.002, .051-.059, .061, .101, .202-.203; 28 TAC 19.601-.602, 19.1001-.1018",
+      "source": "licensing",
+      "outlineTopic": "III.A",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.B_01",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "Under TIC 542.055, what is the ordinary deadline to acknowledge, begin investigation, and request needed items after notice of claim?",
+      "back": "By the 15th day after receipt of notice (calendar days), subject to applicable exceptions.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "By the 15th day after receipt of notice (calendar days), subject to applicable exceptions.",
+        "15 business days in every case",
+        "45 calendar days in every case",
+        "Five business days in every case"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 15th day after receipt of notice (calendar days), subject to applicable exceptions."
+    },
+    {
+      "id": "III.B_02",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "Under TIC 542.056(a), what is the ordinary deadline to accept or reject after receiving all required claim items?",
+      "back": "By the 15th business day after receipt, subject to statutory exceptions.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "By the 15th business day after receipt, subject to statutory exceptions.",
+        "15 calendar days without exceptions",
+        "30 business days in all cases",
+        "Five calendar days"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 15th business day after receipt, subject to statutory exceptions."
+    },
+    {
+      "id": "III.B_03",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "Under TIC 542.057(a), what is the ordinary payment deadline after notice that a claim will be paid?",
+      "back": "By the fifth business day after notice, subject to statutory exceptions.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "By the fifth business day after notice, subject to statutory exceptions.",
+        "15 calendar days in all cases",
+        "30 calendar days in all cases",
+        "45 business days"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the fifth business day after notice, subject to statutory exceptions."
+    },
+    {
+      "id": "III.B_04",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "If the insurer timely explains why it needs more time under TIC 542.056(d), when must it accept or reject?",
+      "back": "By the 45th day after that notice (calendar days).",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "By the 45th day after that notice (calendar days).",
+        "45 business days after the loss",
+        "60 business days after the policy starts",
+        "No further deadline exists"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 45th day after that notice (calendar days)."
+    },
+    {
+      "id": "III.B_05",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "For an eligible surplus lines insurer under TIC 542.055, what is the initial claim-handling deadline?",
+      "back": "By the 30th business day after notice.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "By the 30th business day after notice.",
+        "Five calendar days",
+        "15 calendar days in every case",
+        "90 calendar days"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 30th business day after notice."
+    },
+    {
+      "id": "III.B_06",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "Under TIC 542.057(c), what is the eligible surplus lines payment deadline after the relevant notice or claimant act?",
+      "back": "By the 20th business day.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "By the 20th business day.",
+        "By the fifth calendar day",
+        "One year later",
+        "No deadline applies"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 20th business day."
+    },
+    {
+      "id": "III.B_07",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "What should an insurer's written rejection under TIC 542.056 state?",
+      "back": "The reasons for rejecting the claim.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.B_08",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "What is the arson exception in TIC 542.056(b)?",
+      "back": "With a reasonable basis to believe the loss resulted from arson, the acceptance/rejection deadline is the 30th day after required items are received.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.B_09",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "What happens if payment is conditioned on the claimant performing an act?",
+      "back": "Under 542.057(b), the ordinary five-business-day payment clock runs after that act; surplus lines has its separate rule.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.B_10",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "How does TIC 542.051 define business day?",
+      "back": "A day other than Saturday, Sunday, or a holiday recognized by Texas.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.B_11",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "front": "What is an example of an unfair claim settlement practice?",
+      "back": "Failing to attempt a prompt, fair, equitable settlement when liability is reasonably clear, as described in TIC 542.003.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "outlineTopic": "III.B",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.C_01",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Conduct & prohibited practices",
+      "front": "Under TIC 4102.163, may a contractor act as a public adjuster for property where it provides or may provide contracting services?",
+      "back": "No, even if it holds a public adjuster license.",
+      "ruleRef": "TIC 541.053; 542.001-.014, .151-.154; 4102.163; 28 TAC 21.4, 21.201-.205",
+      "source": "4102",
+      "outlineTopic": "III.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "No, even if it holds a public adjuster license.",
+        "Yes if licensed as a public adjuster",
+        "Yes if the insured signs any waiver",
+        "Yes for every catastrophe claim"
+      ],
+      "correctIndex": 0,
+      "explanation": "No, even if it holds a public adjuster license."
+    },
+    {
+      "id": "III.C_02",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Conduct & prohibited practices",
+      "front": "What does TIC 541.053 address?",
+      "back": "Defamation involving false or maliciously critical statements about an insurer's financial condition, as the statute specifies.",
+      "ruleRef": "TIC 541.053",
+      "source": "541",
+      "outlineTopic": "III.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.C_03",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Conduct & prohibited practices",
+      "front": "What is the central role difference between an insurer adjuster and a public adjuster?",
+      "back": "An insurer adjuster works on the insurer side; a public adjuster is retained to represent the insured, subject to licensing law.",
+      "ruleRef": "TIC 541.053; 542.001-.014, .151-.154; 4102.163; 28 TAC 21.4, 21.201-.205",
+      "source": "4102",
+      "outlineTopic": "III.C",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.D_01",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "For Texas workers compensation income benefits, what is the general initial waiting period?",
+      "back": "The first seven days of disability; income benefits generally accrue beginning on day eight.",
+      "ruleRef": "Texas Labor Code 408.082",
+      "source": "408",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "The first seven days of disability; income benefits generally accrue beginning on day eight.",
+        "No waiting period for income benefits",
+        "30 calendar days",
+        "90 business days"
+      ],
+      "correctIndex": 0,
+      "explanation": "The first seven days of disability; income benefits generally accrue beginning on day eight."
+    },
+    {
+      "id": "III.D_02",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "When can Texas workers compensation income benefits include the initial waiting week?",
+      "back": "When disability continues for two weeks or longer.",
+      "ruleRef": "Texas Labor Code 408.082(c)",
+      "source": "408",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "options": [
+        "When disability continues for two weeks or longer.",
+        "Only after a full year",
+        "Never",
+        "After any one day of disability"
+      ],
+      "correctIndex": 0,
+      "explanation": "When disability continues for two weeks or longer."
+    },
+    {
+      "id": "III.D_03",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "Does the seven-day workers compensation income waiting period postpone necessary covered medical care?",
+      "back": "No. It concerns income benefits, not a seven-day delay of covered medical benefits.",
+      "ruleRef": "Texas Labor Code 408.082; TDI benefits guidance",
+      "source": "wc",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.D_04",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "What is disability in Texas workers compensation?",
+      "back": "Inability, because of a compensable injury, to obtain and retain employment at wages equivalent to preinjury wages.",
+      "ruleRef": "Texas Labor Code 401.011(16)",
+      "source": "wc",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.D_05",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "What does maximum medical improvement (MMI) mean?",
+      "back": "The earliest applicable statutory point: no further material recovery reasonably anticipated, or the statutory time limit, subject to exceptions.",
+      "ruleRef": "Texas Labor Code 401.011(30)",
+      "source": "wc",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.D_06",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "What is average weekly wage (AWW) used for?",
+      "back": "Calculating qualifying income and death benefits under statutory methods and limits.",
+      "ruleRef": "Texas Labor Code 408.041-.047",
+      "source": "408",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.D_07",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "What is a compensable injury?",
+      "back": "An injury arising out of and in the course and scope of employment for which compensation is payable under the workers compensation law.",
+      "ruleRef": "Texas Labor Code 401.011(10)",
+      "source": "wc",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.D_08",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "What is a key distinction between workers compensation and employers liability insurance?",
+      "back": "Workers compensation pays statutory benefits; employers liability addresses covered employer liability under that separate coverage part.",
+      "ruleRef": "Texas Labor Code 401.011-.013; 403.007; 406.003, .032, .091; 408.041-.047, .082, .101-.105, .150, .181-.187; 409.021-.024",
+      "source": "tibs",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.D_09",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "Which workers compensation benefit families should you distinguish?",
+      "back": "Medical, temporary income, impairment income, supplemental income, lifetime income, and death/burial benefits, with separate eligibility rules.",
+      "ruleRef": "Texas Labor Code 401.011-.013; 403.007; 406.003, .032, .091; 408.041-.047, .082, .101-.105, .150, .181-.187; 409.021-.024",
+      "source": "tibs",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    },
+    {
+      "id": "III.D_10",
+      "domain": "texas",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "front": "What is the Subsequent Injury Fund reference in the outline?",
+      "back": "Texas Labor Code 403.007; study the fund's statutory purpose and authorized payments rather than treating it as a standard policy coverage.",
+      "ruleRef": "Texas Labor Code 403.007",
+      "source": "outline",
+      "outlineTopic": "III.D",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied."
+    }
+  ],
+  "questions": [
+    {
+      "id": "I.A_01",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "domain": "products",
+      "outlineTopic": "I.A",
+      "options": [
+        "Loss caused by a peril specifically listed, subject to the rest of the policy.",
+        "Every loss unless excluded",
+        "Every accidental event without conditions",
+        "Only liability losses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loss caused by a peril specifically listed, subject to the rest of the policy.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does a named-perils property form cover?"
+    },
+    {
+      "id": "I.A_02",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "domain": "products",
+      "outlineTopic": "I.A",
+      "options": [
+        "Direct physical loss unless excluded or limited by the policy.",
+        "Only fire and lightning",
+        "Every loss without exceptions",
+        "Only perils listed by name"
+      ],
+      "correctIndex": 0,
+      "explanation": "Direct physical loss unless excluded or limited by the policy.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does an open-perils property form cover?"
+    },
+    {
+      "id": "I.A_03",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "domain": "products",
+      "outlineTopic": "I.A",
+      "options": [
+        "A formal statement of claim facts and the amount sought, as the policy requires.",
+        "A guarantee of automatic payment",
+        "A substitute for buying coverage",
+        "A release of all insurer defenses"
+      ],
+      "correctIndex": 0,
+      "explanation": "A formal statement of claim facts and the amount sought, as the policy requires.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is the purpose of a proof of loss?"
+    },
+    {
+      "id": "I.A_04",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "domain": "products",
+      "outlineTopic": "I.A",
+      "options": [
+        "Take reasonable steps to prevent further damage and keep records of expenses.",
+        "Discard all evidence immediately",
+        "Wait for a coverage decision before any protection",
+        "Make avoidable damage worse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Take reasonable steps to prevent further damage and keep records of expenses.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What should an insured do to protect property after a covered loss?"
+    },
+    {
+      "id": "I.A_05",
+      "category": "Products & coverages",
+      "subtopic": "Fire policies & loss duties",
+      "domain": "products",
+      "outlineTopic": "I.A",
+      "options": [
+        "A disagreement over the amount of loss, subject to the policy and applicable law.",
+        "Every legal coverage issue automatically",
+        "The insured's criminal liability",
+        "The insurer's licensing status"
+      ],
+      "correctIndex": 0,
+      "explanation": "A disagreement over the amount of loss, subject to the policy and applicable law.",
+      "ruleRef": "Outline I.A; general property forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does a property appraisal provision ordinarily resolve?"
+    },
+    {
+      "id": "I.B_01",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "domain": "products",
+      "outlineTopic": "I.B",
+      "options": [
+        "The insured's legal responsibility for covered injury or property damage to others.",
+        "Routine maintenance of the insured auto",
+        "Mechanical breakdown of the insured auto",
+        "Every loss of the insured's own wages"
+      ],
+      "correctIndex": 0,
+      "explanation": "The insured's legal responsibility for covered injury or property damage to others.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Auto liability primarily covers what?"
+    },
+    {
+      "id": "I.B_02",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "domain": "products",
+      "outlineTopic": "I.B",
+      "options": [
+        "Collision coverage, subject to its deductible and terms.",
+        "Comprehensive coverage in every case",
+        "Homeowners Coverage E",
+        "Workers compensation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Collision coverage, subject to its deductible and terms.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which auto coverage usually applies when the insured vehicle hits a pole?"
+    },
+    {
+      "id": "I.B_03",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "domain": "products",
+      "outlineTopic": "I.B",
+      "options": [
+        "Comprehensive (other than collision), subject to its terms.",
+        "Collision coverage only",
+        "Bodily injury liability",
+        "Employers liability"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comprehensive (other than collision), subject to its terms.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which auto coverage usually applies when hail damages the insured car?"
+    },
+    {
+      "id": "I.B_04",
+      "category": "Products & coverages",
+      "subtopic": "Personal & commercial auto",
+      "domain": "products",
+      "outlineTopic": "I.B",
+      "options": [
+        "The types of autos insured for a particular coverage.",
+        "A universal deductible for all autos",
+        "The driver's license class only",
+        "The insurer's credit rating"
+      ],
+      "correctIndex": 0,
+      "explanation": "The types of autos insured for a particular coverage.",
+      "ruleRef": "Outline I.B; auto policy coverage grants",
+      "source": "auto",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What do commercial auto covered-auto symbols identify?"
+    },
+    {
+      "id": "I.C_01",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "domain": "products",
+      "outlineTopic": "I.C",
+      "options": [
+        "HO-4.",
+        "HO-6",
+        "Commercial auto",
+        "Ocean marine hull"
+      ],
+      "correctIndex": 0,
+      "explanation": "HO-4.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which standard homeowners form is intended for a tenant?"
+    },
+    {
+      "id": "I.C_02",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "domain": "products",
+      "outlineTopic": "I.C",
+      "options": [
+        "HO-6.",
+        "HO-4",
+        "Installation floater",
+        "Commercial crime"
+      ],
+      "correctIndex": 0,
+      "explanation": "HO-6.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which standard homeowners form is designed for a condominium unit owner?"
+    },
+    {
+      "id": "I.C_03",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "domain": "products",
+      "outlineTopic": "I.C",
+      "options": [
+        "Open perils on the dwelling and named perils on contents, subject to the form.",
+        "Named perils on dwelling and open perils on contents",
+        "All risks without exclusions on both",
+        "Neither can be insured"
+      ],
+      "correctIndex": 0,
+      "explanation": "Open perils on the dwelling and named perils on contents, subject to the form.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Under the common ISO HO-3 pattern, how are dwelling and contents perils covered?"
+    },
+    {
+      "id": "I.C_04",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "domain": "products",
+      "outlineTopic": "I.C",
+      "options": [
+        "Broader open-perils treatment of personal property, subject to exclusions.",
+        "It is only a renters form",
+        "It covers only earthquake",
+        "It eliminates every deductible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Broader open-perils treatment of personal property, subject to exclusions.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Under common ISO forms, what is a key HO-5 distinction from HO-3?"
+    },
+    {
+      "id": "I.C_05",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "domain": "products",
+      "outlineTopic": "I.C",
+      "options": [
+        "The dwelling.",
+        "Personal liability",
+        "Medical payments to others",
+        "Personal property only"
+      ],
+      "correctIndex": 0,
+      "explanation": "The dwelling.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "In common ISO homeowners forms, what is Coverage A?"
+    },
+    {
+      "id": "I.C_06",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "domain": "products",
+      "outlineTopic": "I.C",
+      "options": [
+        "Other structures.",
+        "The insured's legal liability",
+        "Living expenses only",
+        "Personal autos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Other structures.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "In common ISO homeowners forms, what is Coverage B?"
+    },
+    {
+      "id": "I.C_07",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "domain": "products",
+      "outlineTopic": "I.C",
+      "options": [
+        "Personal property.",
+        "The land's market value",
+        "Personal liability only",
+        "Workers compensation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Personal property.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "In common ISO homeowners forms, what is Coverage C?"
+    },
+    {
+      "id": "I.C_08",
+      "category": "Products & coverages",
+      "subtopic": "Homeowners forms & coverages",
+      "domain": "products",
+      "outlineTopic": "I.C",
+      "options": [
+        "Loss of use, including covered additional living expenses under the form.",
+        "Scheduled auto liability",
+        "Every business loss",
+        "The dwelling foundation only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loss of use, including covered additional living expenses under the form.",
+      "ruleRef": "Outline I.C; standard ISO homeowners form concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "In common ISO homeowners forms, what is Coverage D?"
+    },
+    {
+      "id": "I.D_01",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "domain": "products",
+      "outlineTopic": "I.D",
+      "options": [
+        "A policy combining two or more eligible commercial coverage parts.",
+        "A personal auto endorsement only",
+        "A mandatory federal flood policy",
+        "A life policy"
+      ],
+      "correctIndex": 0,
+      "explanation": "A policy combining two or more eligible commercial coverage parts.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is a Commercial Package Policy (CPP)?"
+    },
+    {
+      "id": "I.D_02",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "domain": "products",
+      "outlineTopic": "I.D",
+      "options": [
+        "A package for eligible businesses commonly combining property and liability coverages.",
+        "A guarantee against every business loss",
+        "A workers compensation policy only",
+        "An ocean marine hull form"
+      ],
+      "correctIndex": 0,
+      "explanation": "A package for eligible businesses commonly combining property and liability coverages.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is a businessowners policy (BOP)?"
+    },
+    {
+      "id": "I.D_03",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "domain": "products",
+      "outlineTopic": "I.D",
+      "options": [
+        "Covered sudden equipment breakdown events under its form.",
+        "Normal wear automatically in every case",
+        "Every market decline",
+        "Employee bodily injury only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered sudden equipment breakdown events under its form.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Equipment breakdown coverage primarily concerns what?"
+    },
+    {
+      "id": "I.D_04",
+      "category": "Products & coverages",
+      "subtopic": "Commercial property, packages & crime",
+      "domain": "products",
+      "outlineTopic": "I.D",
+      "options": [
+        "Specified crime losses such as covered employee theft, subject to the chosen insuring agreements.",
+        "Every business dispute",
+        "Every liability lawsuit",
+        "Ordinary wear of machinery"
+      ],
+      "correctIndex": 0,
+      "explanation": "Specified crime losses such as covered employee theft, subject to the chosen insuring agreements.",
+      "ruleRef": "Outline I.D; commercial form concepts",
+      "source": "commercial",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Commercial crime coverage is designed for what kind of exposure?"
+    },
+    {
+      "id": "I.E_01",
+      "category": "Products & coverages",
+      "subtopic": "Inland marine & floaters",
+      "domain": "products",
+      "outlineTopic": "I.E",
+      "options": [
+        "Specialized coverage for scheduled valuable personal property, subject to its terms.",
+        "Insuring a ship's crew liability only",
+        "Replacing workers compensation",
+        "Guaranteeing investment returns"
+      ],
+      "correctIndex": 0,
+      "explanation": "Specialized coverage for scheduled valuable personal property, subject to its terms.",
+      "ruleRef": "Outline I.E; general inland marine forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is a common purpose of a personal articles floater?"
+    },
+    {
+      "id": "I.E_02",
+      "category": "Products & coverages",
+      "subtopic": "Inland marine & floaters",
+      "domain": "products",
+      "outlineTopic": "I.E",
+      "options": [
+        "Covered property or materials being installed, subject to the form's transit and installation terms.",
+        "Every liability arising from an auto",
+        "Only the completed building after all work",
+        "Disability income unrelated to work"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered property or materials being installed, subject to the form's transit and installation terms.",
+      "ruleRef": "Outline I.E; general inland marine forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What exposure does an installation floater commonly cover?"
+    },
+    {
+      "id": "I.F_01",
+      "category": "Products & coverages",
+      "subtopic": "Ocean marine",
+      "domain": "products",
+      "outlineTopic": "I.F",
+      "options": [
+        "Covered physical loss of or damage to the vessel.",
+        "Workers compensation for every employee",
+        "All inland buildings",
+        "Only customer credit risk"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered physical loss of or damage to the vessel.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does ocean marine hull insurance primarily cover?"
+    },
+    {
+      "id": "I.F_02",
+      "category": "Products & coverages",
+      "subtopic": "Ocean marine",
+      "domain": "products",
+      "outlineTopic": "I.F",
+      "options": [
+        "Specified maritime liabilities of the shipowner.",
+        "A tenant's household contents",
+        "Crop yields",
+        "Auto collision only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Specified maritime liabilities of the shipowner.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is protection and indemnity (P&I) generally associated with?"
+    },
+    {
+      "id": "I.F_03",
+      "category": "Products & coverages",
+      "subtopic": "Ocean marine",
+      "domain": "products",
+      "outlineTopic": "I.F",
+      "options": [
+        "An extraordinary voluntary sacrifice or expense for common maritime safety, shared by benefiting interests under applicable rules.",
+        "Any partial loss paid only by one cargo owner",
+        "The mean of all repair estimates",
+        "A deductible on a homeowners policy"
+      ],
+      "correctIndex": 0,
+      "explanation": "An extraordinary voluntary sacrifice or expense for common maritime safety, shared by benefiting interests under applicable rules.",
+      "ruleRef": "Outline I.F; general ocean marine forms",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is general average?"
+    },
+    {
+      "id": "I.G_01",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "domain": "products",
+      "outlineTopic": "I.G",
+      "options": [
+        "Covered income loss during interruption caused by qualifying physical loss or damage.",
+        "Every drop in sales without a covered trigger",
+        "Wear and tear repairs only",
+        "Every employee's retirement benefits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered income loss during interruption caused by qualifying physical loss or damage.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does business income (interruption) insurance generally address?"
+    },
+    {
+      "id": "I.G_02",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "domain": "products",
+      "outlineTopic": "I.G",
+      "options": [
+        "Qualifying extra costs to continue operations or reduce a covered interruption.",
+        "Every routine operating expense forever",
+        "Criminal fines in every case",
+        "An unrelated home mortgage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qualifying extra costs to continue operations or reduce a covered interruption.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does extra expense coverage generally address?"
+    },
+    {
+      "id": "I.G_03",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "domain": "products",
+      "outlineTopic": "I.G",
+      "options": [
+        "Addressing specified increased costs or loss caused by enforcement of building laws after a covered event.",
+        "Covering all government penalties",
+        "Insuring all intentional code violations",
+        "Replacing commercial auto insurance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Addressing specified increased costs or loss caused by enforcement of building laws after a covered event.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is the purpose of ordinance or law coverage?"
+    },
+    {
+      "id": "I.G_04",
+      "category": "Products & coverages",
+      "subtopic": "Extra coverages & exclusions",
+      "domain": "products",
+      "outlineTopic": "I.G",
+      "options": [
+        "Covered damage to customers' autos in the insured's care, custody, or control under the selected form.",
+        "Only the garage owner's health",
+        "Every road liability of any driver",
+        "All household contents"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered damage to customers' autos in the insured's care, custody, or control under the selected form.",
+      "ruleRef": "Outline I.G; time-element and specialty coverages",
+      "source": "business",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does garagekeepers coverage commonly concern?"
+    },
+    {
+      "id": "I.H_01",
+      "category": "Products & coverages",
+      "subtopic": "Bonds, E&O & liability distinctions",
+      "domain": "products",
+      "outlineTopic": "I.H",
+      "options": [
+        "Principal, obligee, and surety.",
+        "Insured, beneficiary, and doctor",
+        "Appraiser, umpire, and claimant",
+        "Driver, passenger, and pedestrian"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principal, obligee, and surety.",
+      "ruleRef": "Outline I.H; CGL comparison is supplemental",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Who are the three parties to a surety bond?"
+    },
+    {
+      "id": "I.H_02",
+      "category": "Products & coverages",
+      "subtopic": "Bonds, E&O & liability distinctions",
+      "domain": "products",
+      "outlineTopic": "I.H",
+      "options": [
+        "Covered liability from professional errors or omissions.",
+        "Physical damage to every owned building",
+        "Every intentional dishonest act",
+        "Normal auto maintenance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Covered liability from professional errors or omissions.",
+      "ruleRef": "Outline I.H; CGL comparison is supplemental",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Errors and omissions insurance chiefly concerns what?"
+    },
+    {
+      "id": "II.A_01",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "domain": "concepts",
+      "outlineTopic": "II.A",
+      "options": [
+        "A cause of loss, such as fire.",
+        "A condition increasing loss likelihood",
+        "The amount of a deductible",
+        "A promise to pay all losses"
+      ],
+      "correctIndex": 0,
+      "explanation": "A cause of loss, such as fire.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is a peril?"
+    },
+    {
+      "id": "II.A_02",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "domain": "concepts",
+      "outlineTopic": "II.A",
+      "options": [
+        "A condition that increases the chance or severity of loss.",
+        "The actual cause of loss only",
+        "A policy limit",
+        "An appraisal award"
+      ],
+      "correctIndex": 0,
+      "explanation": "A condition that increases the chance or severity of loss.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is a hazard?"
+    },
+    {
+      "id": "II.A_03",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "domain": "concepts",
+      "outlineTopic": "II.A",
+      "options": [
+        "The possibility of loss or no loss, without a gain outcome.",
+        "A guaranteed profit",
+        "Only a chance of gain",
+        "An insured's premium payment"
+      ],
+      "correctIndex": 0,
+      "explanation": "The possibility of loss or no loss, without a gain outcome.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is pure risk?"
+    },
+    {
+      "id": "II.A_04",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "domain": "concepts",
+      "outlineTopic": "II.A",
+      "options": [
+        "Duty, breach, causation, and damages.",
+        "Premium, binder, deductible, and limit",
+        "Offer, salvage, coinsurance, and renewal",
+        "Fire, flood, wind, and theft"
+      ],
+      "correctIndex": 0,
+      "explanation": "Duty, breach, causation, and damages.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What four elements are commonly needed for negligence?"
+    },
+    {
+      "id": "II.A_05",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "domain": "concepts",
+      "outlineTopic": "II.A",
+      "options": [
+        "Legal responsibility for another person's acts under a recognized relationship.",
+        "Liability only for your own deliberate acts",
+        "The elimination of all employer liability",
+        "A property valuation method"
+      ],
+      "correctIndex": 0,
+      "explanation": "Legal responsibility for another person's acts under a recognized relationship.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is vicarious liability?"
+    },
+    {
+      "id": "II.A_06",
+      "category": "Terms & concepts",
+      "subtopic": "Risk, causes & legal responsibility",
+      "domain": "concepts",
+      "outlineTopic": "II.A",
+      "options": [
+        "Liability that may be imposed without proving negligence, where the law provides.",
+        "Automatic coverage for every act",
+        "Liability only after a criminal conviction",
+        "A higher property deductible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liability that may be imposed without proving negligence, where the law provides.",
+      "ruleRef": "Outline II.A, H, V, Y-Z, EE, GG, KK; general insurance concepts",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does strict liability mean?"
+    },
+    {
+      "id": "II.B_01",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "domain": "concepts",
+      "outlineTopic": "II.B",
+      "options": [
+        "Replacement cost minus depreciation, subject to the policy's valuation wording.",
+        "Replacement cost plus depreciation",
+        "Market value plus deductible",
+        "Purchase price plus interest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Replacement cost minus depreciation, subject to the policy's valuation wording.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "In the common depreciation method, what is actual cash value (ACV)?"
+    },
+    {
+      "id": "II.B_02",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "domain": "concepts",
+      "outlineTopic": "II.B",
+      "options": [
+        "$8,000.",
+        "$12,000",
+        "$10,000",
+        "$2,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "$8,000.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "An item has RCV of $10,000 and $2,000 depreciation. What is ACV before any deductible?"
+    },
+    {
+      "id": "II.B_03",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "domain": "concepts",
+      "outlineTopic": "II.B",
+      "options": [
+        "$7,000.",
+        "$9,000",
+        "$8,000",
+        "$1,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "$7,000.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "A covered ACV loss is $8,000 with a $1,000 deductible and sufficient limits. What is the payment, assuming no other adjustments?"
+    },
+    {
+      "id": "II.B_04",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "domain": "concepts",
+      "outlineTopic": "II.B",
+      "options": [
+        "Deduction for depreciation, subject to the policy's settlement conditions.",
+        "All policy limits",
+        "Every deductible",
+        "All coverage exclusions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deduction for depreciation, subject to the policy's settlement conditions.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What does replacement cost valuation ordinarily omit?"
+    },
+    {
+      "id": "II.B_05",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "domain": "concepts",
+      "outlineTopic": "II.B",
+      "options": [
+        "The portion of a covered loss retained by the insured under the policy.",
+        "The maximum the insurer ever pays",
+        "A premium refund",
+        "An appraiser's fee only"
+      ],
+      "correctIndex": 0,
+      "explanation": "The portion of a covered loss retained by the insured under the policy.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is a deductible?"
+    },
+    {
+      "id": "II.B_06",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "domain": "concepts",
+      "outlineTopic": "II.B",
+      "options": [
+        "Insurance carried divided by insurance required, multiplied by the covered loss.",
+        "Required divided by carried times premium",
+        "Covered loss plus depreciation",
+        "Policy limit multiplied by deductible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Insurance carried divided by insurance required, multiplied by the covered loss.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is the usual property coinsurance calculation, before deductible and limits?"
+    },
+    {
+      "id": "II.B_07",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "domain": "concepts",
+      "outlineTopic": "II.B",
+      "options": [
+        "$400,000.",
+        "$500,000",
+        "$100,000",
+        "$625,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "$400,000.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "A building is worth $500,000 with 80% coinsurance. How much insurance is required to satisfy that percentage?"
+    },
+    {
+      "id": "II.B_08",
+      "category": "Terms & concepts",
+      "subtopic": "Valuation, limits & formulas",
+      "domain": "concepts",
+      "outlineTopic": "II.B",
+      "options": [
+        "$75,000.",
+        "$100,000",
+        "$25,000",
+        "$133,333"
+      ],
+      "correctIndex": 0,
+      "explanation": "$75,000.",
+      "ruleRef": "Outline II.F-G, I, K, N-P, FF; general valuation concepts",
+      "source": "home",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Required insurance is $400,000; carried is $300,000; covered loss is $100,000. What is the coinsurance result before deductible and limits?"
+    },
+    {
+      "id": "II.C_01",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "domain": "concepts",
+      "outlineTopic": "II.C",
+      "options": [
+        "The insurer's right, after payment, to pursue a responsible third party to the extent permitted.",
+        "A right to collect two full recoveries for one loss",
+        "A waiver of every deductible",
+        "A change in the insured property"
+      ],
+      "correctIndex": 0,
+      "explanation": "The insurer's right, after payment, to pursue a responsible third party to the extent permitted.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is subrogation?"
+    },
+    {
+      "id": "II.C_02",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "domain": "concepts",
+      "outlineTopic": "II.C",
+      "options": [
+        "Remaining property value after a loss, with rights determined by the policy and settlement.",
+        "The total annual premium",
+        "A criminal penalty",
+        "The automatic replacement cost of all property"
+      ],
+      "correctIndex": 0,
+      "explanation": "Remaining property value after a loss, with rights determined by the policy and settlement.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is salvage?"
+    },
+    {
+      "id": "II.C_03",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "domain": "concepts",
+      "outlineTopic": "II.C",
+      "options": [
+        "Notice preserving specified coverage defenses while the insurer handles a claim, subject to law.",
+        "An unconditional admission that every loss is covered",
+        "A policy cancellation in every case",
+        "A proof of loss signed by an appraiser"
+      ],
+      "correctIndex": 0,
+      "explanation": "Notice preserving specified coverage defenses while the insurer handles a claim, subject to law.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is a reservation of rights?"
+    },
+    {
+      "id": "II.C_04",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "domain": "concepts",
+      "outlineTopic": "II.C",
+      "options": [
+        "Intentional relinquishment of a known right.",
+        "A loss valuation formula",
+        "A written premium invoice",
+        "An automatic renewal provision"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intentional relinquishment of a known right.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is waiver?"
+    },
+    {
+      "id": "II.C_05",
+      "category": "Terms & concepts",
+      "subtopic": "Claim rights & dispute tools",
+      "domain": "concepts",
+      "outlineTopic": "II.C",
+      "options": [
+        "A legal bar to a position in appropriate circumstances because of conduct and another party's reasonable detrimental reliance.",
+        "A coinsurance percentage",
+        "Any ordinary deductible",
+        "A synonym for burglary"
+      ],
+      "correctIndex": 0,
+      "explanation": "A legal bar to a position in appropriate circumstances because of conduct and another party's reasonable detrimental reliance.",
+      "ruleRef": "Outline II.B, D-E, J, R-T, X, CC",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is estoppel?"
+    },
+    {
+      "id": "II.D_01",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "domain": "concepts",
+      "outlineTopic": "II.D",
+      "options": [
+        "Declarations.",
+        "Exclusions only",
+        "An appraisal award",
+        "A salvage receipt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Declarations.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which policy part normally identifies the named insured, limits, and policy period?"
+    },
+    {
+      "id": "II.D_02",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "domain": "concepts",
+      "outlineTopic": "II.D",
+      "options": [
+        "The insuring agreement.",
+        "A repair invoice",
+        "A cancellation request",
+        "The insured's inventory"
+      ],
+      "correctIndex": 0,
+      "explanation": "The insuring agreement.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which policy part states the basic coverage promise?"
+    },
+    {
+      "id": "II.D_03",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "domain": "concepts",
+      "outlineTopic": "II.D",
+      "options": [
+        "Conditions.",
+        "A market valuation report",
+        "The insurer's advertising",
+        "An unrelated endorsement title"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conditions.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which policy part states obligations such as notice and cooperation?"
+    },
+    {
+      "id": "II.D_04",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "domain": "concepts",
+      "outlineTopic": "II.D",
+      "options": [
+        "A policy amendment that can add, restrict, or otherwise change coverage.",
+        "A guarantee that every claim is payable",
+        "An automatic proof of loss",
+        "A premium tax"
+      ],
+      "correctIndex": 0,
+      "explanation": "A policy amendment that can add, restrict, or otherwise change coverage.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is an endorsement?"
+    },
+    {
+      "id": "II.D_05",
+      "category": "Terms & concepts",
+      "subtopic": "Policy structure & contract law",
+      "domain": "concepts",
+      "outlineTopic": "II.D",
+      "options": [
+        "Temporary evidence of insurance pending issuance of the policy, subject to its terms.",
+        "A permanent promise of unlimited insurance",
+        "A proof of depreciation",
+        "A court's negligence finding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Temporary evidence of insurance pending issuance of the policy, subject to its terms.",
+      "ruleRef": "Outline II.C, W, AA-BB, DD, LL",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is a binder?"
+    },
+    {
+      "id": "II.E_01",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "domain": "concepts",
+      "outlineTopic": "II.E",
+      "options": [
+        "Cancellation ends a policy before normal expiration; nonrenewal declines the next term.",
+        "Both always mean a loss is excluded",
+        "Cancellation always creates a new term",
+        "Nonrenewal is an appraisal process"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cancellation ends a policy before normal expiration; nonrenewal declines the next term.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "How does cancellation differ from nonrenewal?"
+    },
+    {
+      "id": "II.E_02",
+      "category": "Terms & concepts",
+      "subtopic": "Loss distinctions & policy status",
+      "domain": "concepts",
+      "outlineTopic": "II.E",
+      "options": [
+        "Robbery involves force or threat against a person; burglary commonly involves unlawful entry as the form defines it.",
+        "Robbery is only accidental loss",
+        "Burglary requires an auto crash",
+        "They always have identical definitions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Robbery involves force or threat against a person; burglary commonly involves unlawful entry as the form defines it.",
+      "ruleRef": "Outline II.L-M, Q, U, HH-JJ, MM",
+      "source": "outline",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "How does robbery commonly differ from burglary?"
+    },
+    {
+      "id": "III.A_01",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "domain": "texas",
+      "outlineTopic": "III.A",
+      "options": [
+        "Chapter 4101.",
+        "Chapter 542 only",
+        "Chapter 541 only",
+        "Labor Code Chapter 408"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chapter 4101.",
+      "ruleRef": "TIC 4101.001-.002, .051-.059, .061, .101, .202-.203; 28 TAC 19.601-.602, 19.1001-.1018",
+      "source": "licensing",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which Texas Insurance Code chapter governs insurance adjuster licensing?"
+    },
+    {
+      "id": "III.A_02",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "domain": "texas",
+      "outlineTopic": "III.A",
+      "options": [
+        "Chapter 4102.",
+        "Chapter 4004 only",
+        "Labor Code Chapter 406",
+        "Chapter 542 only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chapter 4102.",
+      "ruleRef": "TIC Chapter 4102",
+      "source": "4102",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which Texas Insurance Code chapter governs public insurance adjusters?"
+    },
+    {
+      "id": "III.A_03",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "domain": "texas",
+      "outlineTopic": "III.A",
+      "options": [
+        "24 hours per two-year license period, including 3 hours of ethics, subject to exemptions.",
+        "24 hours every month",
+        "3 hours total every two years",
+        "12 hours once for a lifetime"
+      ],
+      "correctIndex": 0,
+      "explanation": "24 hours per two-year license period, including 3 hours of ethics, subject to exemptions.",
+      "ruleRef": "TIC 4101.059; 4004.053-.054; 28 TAC 19.1003",
+      "source": "ce",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "What is the general CE requirement for a Texas all lines adjuster subject to CE?"
+    },
+    {
+      "id": "III.A_04",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "domain": "texas",
+      "outlineTopic": "III.A",
+      "options": [
+        "Associate in Claims (AIC), subject to the applicable licensing requirements.",
+        "Any employer badge",
+        "Any college attendance",
+        "A driver's license"
+      ],
+      "correctIndex": 0,
+      "explanation": "Associate in Claims (AIC), subject to the applicable licensing requirements.",
+      "ruleRef": "28 TAC 19.602; TDI all lines exam exemptions",
+      "source": "licensing",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Which designation is one recognized route to an exam exemption?"
+    },
+    {
+      "id": "III.A_05",
+      "category": "Texas law & workers comp",
+      "subtopic": "Adjuster licensing & oversight",
+      "domain": "texas",
+      "outlineTopic": "III.A",
+      "options": [
+        "90 days.",
+        "10 days",
+        "Five years",
+        "Permanent without renewal"
+      ],
+      "correctIndex": 0,
+      "explanation": "90 days.",
+      "ruleRef": "TIC 4101.101; TDI emergency adjuster license",
+      "source": "licensing",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "How long is the all lines emergency adjuster license described by TDI?"
+    },
+    {
+      "id": "III.B_01",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "domain": "texas",
+      "outlineTopic": "III.B",
+      "options": [
+        "By the 15th day after receipt of notice (calendar days), subject to applicable exceptions.",
+        "15 business days in every case",
+        "45 calendar days in every case",
+        "Five business days in every case"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 15th day after receipt of notice (calendar days), subject to applicable exceptions.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Under TIC 542.055, what is the ordinary deadline to acknowledge, begin investigation, and request needed items after notice of claim?"
+    },
+    {
+      "id": "III.B_02",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "domain": "texas",
+      "outlineTopic": "III.B",
+      "options": [
+        "By the 15th business day after receipt, subject to statutory exceptions.",
+        "15 calendar days without exceptions",
+        "30 business days in all cases",
+        "Five calendar days"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 15th business day after receipt, subject to statutory exceptions.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Under TIC 542.056(a), what is the ordinary deadline to accept or reject after receiving all required claim items?"
+    },
+    {
+      "id": "III.B_03",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "domain": "texas",
+      "outlineTopic": "III.B",
+      "options": [
+        "By the fifth business day after notice, subject to statutory exceptions.",
+        "15 calendar days in all cases",
+        "30 calendar days in all cases",
+        "45 business days"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the fifth business day after notice, subject to statutory exceptions.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Under TIC 542.057(a), what is the ordinary payment deadline after notice that a claim will be paid?"
+    },
+    {
+      "id": "III.B_04",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "domain": "texas",
+      "outlineTopic": "III.B",
+      "options": [
+        "By the 45th day after that notice (calendar days).",
+        "45 business days after the loss",
+        "60 business days after the policy starts",
+        "No further deadline exists"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 45th day after that notice (calendar days).",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "If the insurer timely explains why it needs more time under TIC 542.056(d), when must it accept or reject?"
+    },
+    {
+      "id": "III.B_05",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "domain": "texas",
+      "outlineTopic": "III.B",
+      "options": [
+        "By the 30th business day after notice.",
+        "Five calendar days",
+        "15 calendar days in every case",
+        "90 calendar days"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 30th business day after notice.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "For an eligible surplus lines insurer under TIC 542.055, what is the initial claim-handling deadline?"
+    },
+    {
+      "id": "III.B_06",
+      "category": "Texas law & workers comp",
+      "subtopic": "Texas claim handling deadlines",
+      "domain": "texas",
+      "outlineTopic": "III.B",
+      "options": [
+        "By the 20th business day.",
+        "By the fifth calendar day",
+        "One year later",
+        "No deadline applies"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the 20th business day.",
+      "ruleRef": "TIC 542.051-.061; 542.003",
+      "source": "542",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Under TIC 542.057(c), what is the eligible surplus lines payment deadline after the relevant notice or claimant act?"
+    },
+    {
+      "id": "III.C_01",
+      "category": "Texas law & workers comp",
+      "subtopic": "Conduct & prohibited practices",
+      "domain": "texas",
+      "outlineTopic": "III.C",
+      "options": [
+        "No, even if it holds a public adjuster license.",
+        "Yes if licensed as a public adjuster",
+        "Yes if the insured signs any waiver",
+        "Yes for every catastrophe claim"
+      ],
+      "correctIndex": 0,
+      "explanation": "No, even if it holds a public adjuster license.",
+      "ruleRef": "TIC 541.053; 542.001-.014, .151-.154; 4102.163; 28 TAC 21.4, 21.201-.205",
+      "source": "4102",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "Under TIC 4102.163, may a contractor act as a public adjuster for property where it provides or may provide contracting services?"
+    },
+    {
+      "id": "III.D_01",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "domain": "texas",
+      "outlineTopic": "III.D",
+      "options": [
+        "The first seven days of disability; income benefits generally accrue beginning on day eight.",
+        "No waiting period for income benefits",
+        "30 calendar days",
+        "90 business days"
+      ],
+      "correctIndex": 0,
+      "explanation": "The first seven days of disability; income benefits generally accrue beginning on day eight.",
+      "ruleRef": "Texas Labor Code 408.082",
+      "source": "408",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "For Texas workers compensation income benefits, what is the general initial waiting period?"
+    },
+    {
+      "id": "III.D_02",
+      "category": "Texas law & workers comp",
+      "subtopic": "Workers compensation essentials",
+      "domain": "texas",
+      "outlineTopic": "III.D",
+      "options": [
+        "When disability continues for two weeks or longer.",
+        "Only after a full year",
+        "Never",
+        "After any one day of disability"
+      ],
+      "correctIndex": 0,
+      "explanation": "When disability continues for two weeks or longer.",
+      "ruleRef": "Texas Labor Code 408.082(c)",
+      "source": "408",
+      "reviewedAt": "2026-10-28",
+      "provenance": "Original study prompt; no commercial flashcard deck copied.",
+      "question": "When can Texas workers compensation income benefits include the initial waiting week?"
+    }
+  ],
+  "references": [
+    [
+      "III.A.1",
+      "Adjuster / designated home state",
+      "TIC 4101.001, .051-.054, .057, .101; 28 TAC 19.601-.602"
+    ],
+    [
+      "III.A.2",
+      "Exemptions",
+      "TIC 4101.002"
+    ],
+    [
+      "III.A.3",
+      "Continuing education",
+      "TIC 4101.059; 28 TAC 19.1001-.1018"
+    ],
+    [
+      "III.A.4-5",
+      "Denial, renewal, expiration, discipline",
+      "TIC 4101.061, .202-.203"
+    ],
+    [
+      "III.A.6",
+      "Notifications to TDI",
+      "TIC 4001.252; 28 TAC 1.502; TIC 4005.101-.102"
+    ],
+    [
+      "III.A.7.a",
+      "Commissioner powers and duties",
+      "TIC 31.001, .002, .021; 201.004; 404.051-.053; 481.001-.009; 491.051-.052; 521.003-.004; 4001.005; 86.001-.002"
+    ],
+    [
+      "III.A.7.b-e",
+      "Records, hearings, penalties, cease and desist",
+      "TIC 38.001; 401.051-.062; 82.001-.056; 4005.102; 546.151; 83.051-.054"
+    ],
+    [
+      "III.B",
+      "Marketing and claims practices",
+      "TIC 542.151-.154; 542.001-.014, .051-.061; 28 TAC 21.201-.205, 21.4; TIC 541.053"
+    ],
+    [
+      "III.C",
+      "Functions and prohibited conduct",
+      "TIC 4101.001-.002; 4102.163"
+    ],
+    [
+      "III.D.1",
+      "Workers comp definitions",
+      "Labor Code 401.011-.013"
+    ],
+    [
+      "III.D.2-4",
+      "Who is covered / employer coverage and election",
+      "Labor Code 406.091; 401.022; 406.003, .033 (406.003 also printed for employer election)"
+    ],
+    [
+      "III.D.5-7",
+      "AWW, waiting period, injuries",
+      "Labor Code 408.041-.047, .082; 401.011; 406.032; 408.181"
+    ],
+    [
+      "III.D.8",
+      "Benefits (reference map)",
+      "Labor Code 401.011; 409.021-.024; 408.004; 408.041-.047, 061-.064, .081-.08; 408.101-.105; 408.150; 408.181-.187"
+    ],
+    [
+      "III.D.9",
+      "Subsequent Injury Fund",
+      "Labor Code 403.007"
+    ]
+  ],
+  "cheat": [
+    {
+      "title": "The exam map",
+      "items": [
+        "150 scoreable questions. Products: 40% = 60; terms/concepts: 40% = 60; Texas law including workers comp: 20% = 30. Counts are calculated from the printed weights.",
+        "No separate official count is given for homeowners, PAP, CGL, or workers comp. Study across every listed topic."
+      ]
+    },
+    {
+      "title": "The 15 / 15 / 5 clock",
+      "items": [
+        "542.055: initial acknowledgement, investigation, and request by day 15 after notice - calendar days ordinarily.",
+        "542.056: decision by business day 15 after ALL required items. Rejection must give reasons.",
+        "542.057: pay by business day 5 after payment notice, or qualifying claimant act.",
+        "Eligible surplus lines: initial 30 business days; payment 20 business days. Arson: decision within 30 calendar days. Timely extra-time notice: decision within 45 calendar days after notice.",
+        "Applicable first-party claims only. Check statutory exceptions, including catastrophe provisions; do not substitute this clock for workers comp rules."
+      ]
+    },
+    {
+      "title": "Valuation math",
+      "items": [
+        "Common ACV method = RCV - depreciation. ACV $8,000 less $1,000 deductible = $7,000, assuming sufficient limits and no other adjustments.",
+        "Coinsurance required = value x percentage. Settlement before deductible/limits = (carried / required) x covered loss, subject to the form.",
+        "Example: $500,000 x 80% = $400,000 required. Carry $300,000 and sustain $100,000 covered loss: $75,000 before deductible/limits.",
+        "Replacement cost does not mean unlimited coverage or automatic payment before repair. Check settlement conditions."
+      ]
+    },
+    {
+      "title": "Homeowners & auto",
+      "items": [
+        "Common ISO forms: HO-2 broad named perils; HO-3 open dwelling / named contents; HO-4 tenant; HO-5 broader open-perils contents; HO-6 condo. Actual forms and endorsements control.",
+        "A dwelling; B other structures; C contents; D loss of use; E personal liability; F medical payments to others, under common ISO forms.",
+        "Auto: liability = covered damage/injury to others; collision = upset/impact; comprehensive = other than collision. Flood is commonly excluded by homeowners forms."
+      ]
+    },
+    {
+      "title": "Pairs to keep separate",
+      "items": [
+        "Peril = cause; hazard = condition increasing chance/severity; negligence = duty + breach + causation + damages.",
+        "Appraisal usually values loss; arbitration depends on the agreement. Subrogation recovers from responsible third parties; salvage is remaining property.",
+        "Declarations identify; agreement grants; conditions require; exclusions remove; endorsements change.",
+        "Cancellation ends the current term early; nonrenewal concerns the next term. Strict liability can exist without proof of negligence; vicarious liability is responsibility for another."
+      ]
+    },
+    {
+      "title": "Commercial & marine",
+      "items": [
+        "CPP combines coverage parts; BOP packages eligible business risks. Equipment breakdown and commercial crime have separate triggers.",
+        "Business income: qualifying interruption after covered damage; extra expense: qualifying costs to continue operations. Check restoration period.",
+        "Inland marine: movable property, transit, floaters. Ocean marine: hull, cargo, P&I. General average shares qualifying common-safety sacrifice; particular average falls on the affected interest.",
+        "Bonds: principal / obligee / surety. E&O: professional mistakes. Garagekeepers: customers autos in care, custody, or control under the form."
+      ]
+    },
+    {
+      "title": "Licensing & conduct",
+      "items": [
+        "4101 = insurance adjusters; 4102 = public adjusters; 541 = unfair/deceptive practices; 542 = claims handling.",
+        "General CE: 24 hours per two-year period including 3 ethics, subject to exemptions. Passing an exam is not itself a license.",
+        "4102.163: contractor cannot act as public adjuster on property where it provides or may provide contracting work, even with a license."
+      ]
+    },
+    {
+      "title": "Workers comp",
+      "items": [
+        "Income waiting period: 7 days; generally starts day 8; initial week becomes payable if disability lasts two weeks or longer. This is not a medical-care waiting period.",
+        "Disability concerns wage-earning capacity after compensable injury. MMI concerns recovery/statutory endpoint. AWW is a benefit calculation input.",
+        "Do not mix first-party Chapter 542 clocks with Labor Code claims and benefit procedures. Check benefit type, eligibility, limits, and injury-date rules."
+      ]
+    }
+  ],
+  "notes": [
+    "The third-party exam outline used for topic scope is not distributed with this project. Verify current requirements through Pearson VUE and the Texas Department of Insurance.",
+    "General form notes describe common insurance concepts, not universal coverage promises. Verify the form edition and endorsements.",
+    "Original learning prompts are a starter bank, not actual exam questions or a complete official preparation course. No public Quizlet/Brainscape exports were supplied or copied.",
+    "The outline reference map retains ambiguous workers compensation citations (including an incomplete 408.081-.08 range and 408.004 under Medical). Use current statutes for substantive rules."
+  ]
+}
