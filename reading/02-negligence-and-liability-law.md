@@ -1,156 +1,135 @@
 # 02. Negligence and liability law
 
-**31 cards.** One sitting.
+**31 questions.** One sitting. The 51 percent bar is the rule to leave with.
 
-Source decks: 17 from ch6-10.txt, 10 from card sharp qa.txt, 2 from review.txt, 2 from 100 questions.txt.
+These questions were written for this bank. They are not the old flashcard wording. Answer them from `data/questions.csv`. Where a question says an older figure is wrong, study the figure in the answer.
 
-These cards are the legal reason a casualty policy pays: tort, negligence and its four elements, the fault systems, damages, and the deadlines that sit next to them. Use the Texas statutes for the Texas rules. Cornell's Wex pages are general-concept background for the vocabulary.
+## Questions by topic
 
-Sourced answers are in [`data/final_answers.csv`](../data/final_answers.csv). The original key is [`data/answer_key.txt`](../data/answer_key.txt). Its header says the original answers are unverified. Where this file marks a key discrepancy, study the sourced answer.
+### liability def
 
-## Cards
+- `Q-02-001`
+### negligence
 
-### Tort, negligence, and fault systems
+- `Q-02-002`
+### tort
 
-- `CARD-0020` Liability
-- `CARD-0021` Negligence
-- `CARD-0022` Tort
-- `CARD-0024` Comparative Negligence
-- `CARD-0025` Contributory Negligence
-- `CARD-0026` Assumption of Risk
-- `CARD-0033` Attractive Nuisance
-- `CARD-0036` Bodily Injury
-- `CARD-0150` Tort
-- `CARD-0151` Negligence
-- `CARD-0152` Four Elements of Negligence
-- `CARD-0154` Proximate Cause
-- `CARD-0156` Assumption of Risk
-- `CARD-0157` Comparative Negligence — **key discrepancy**
-- `CARD-0158` Contributory Negligence
-- `CARD-0159` Intervening Causes
-- `CARD-0200` Define negligence
-- `CARD-0432` The failure to do what a reasonable prudent person would do under the circumstances
-- `CARD-0433` Proximate causes requires that
-- `CARD-0543` Which element of proximate cause asks whether a person of ordinary intelligence should have anticipated the danger?
-- `CARD-0576` Absolute (strict) liability
-- `CARD-0577` Vicarious Liability
+- `Q-02-003`
+### punitive
 
-### Damages
+- `Q-02-004`
+### comparative
 
-- `CARD-0023` -Punitive Damages
-- `CARD-0046` Damages
-- `CARD-0153` Actual Damages — **unsupported**
-- `CARD-0530` Which damages compensate a claimant for actual economic or pecuniary loss under Texas law?
-- `CARD-0572` Compensatory Damages
-- `CARD-0573` Special Damages
-- `CARD-0574` General Damages
-- `CARD-0575` Punitive Damages
+- `Q-02-005` — current-law answer
+### contributory
 
-### Deadlines that sit next to this material
+- `Q-02-006`
+### assumption
 
-- `CARD-0160` Statue of Limitations
+- `Q-02-007`
+### attractive
 
-## Assigned reading
+- `Q-02-008`
+### bi
 
-Texas sources come first. A national form is listed when the cards ask about that form. Anything marked general-concept only is background, not Texas law.
+- `Q-02-009`
+### neg elements
 
-### Texas sources
+- `Q-02-010`
+### proximate
 
-- **Texas Civil Practice and Remedies Code Section 41.001 – Definitions** (Texas). Supports 5 card(s) in this section: CARD-0023, CARD-0046, CARD-0153, CARD-0530, CARD-0575.
-  https://texas.public.law/statutes/tex._civ._practice_&_remedies_code_section_41.001
-  Read this section. The page mirrors the official text at statutes.capitol.texas.gov.
+- `Q-02-011`
+### intervening
 
-- **Texas Civil Practice and Remedies Code Section 33.001 – Proportionate Responsibility** (Texas). Supports 2 card(s) in this section: CARD-0024, CARD-0157.
-  https://texas.public.law/statutes/tex._civ._practice_&_remedies_code_section_33.001
-  Open this source for the card below. Matched phrases on the page: greater than 50 percent.
-  Read for: CARD-0024 (Comparative Negligence); CARD-0157 (Comparative Negligence).
+- `Q-02-012`
+### strict
 
-- **TDI Texas Dwelling Policy TDP-1** (Texas form). Supports 1 card(s) in this section: CARD-0160.
-  https://www.wellingtoninsgroup.com/insuredfiles/forms/TDP-1.pdf
-  Texas Dwelling Policy TDP-1. Read Coverage A (dwelling) and Coverage B (personal property), the 10% extensions, actual-cash-value settlement, and the suit clause (two years and one day).
-  Read for: CARD-0160 (Statue of Limitations).
+- `Q-02-013`
+### vicarious
 
-- **TDI Texas Homeowners Policy HO-B** (Texas form). Supports 1 card(s) in this section: CARD-0160.
-  https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/hob.pdf
-  Open this source for the card below. Matched phrases on the page: two years and one day.
-  Read for: CARD-0160 (Statue of Limitations).
+- `Q-02-014`
+### damages def
 
-- **Texas Civil Practice and Remedies Code Section 16.070 – Contractual Limitations Period** (Texas). Supports 1 card(s) in this section: CARD-0160.
-  https://texas.public.law/statutes/tex._civ._practice_&_remedies_code_section_16.070
-  Open this source for the card below. Matched phrases on the page: two years.
-  Read for: CARD-0160 (Statue of Limitations).
+- `Q-02-015`
+### actual damages
 
-### Glossary pages (general-concept only)
+- `Q-02-016` — current-law answer
+### special damages
 
-One page per term. IRMI is an industry glossary. Cornell Wex is a legal encyclopedia. Wikipedia is general background. None of them is Texas law.
+- `Q-02-017`
+### general damages
 
-- Cornell Wex: negligence | Wex | US Law | LII / Legal Information Institute — CARD-0021, CARD-0022, CARD-0151, CARD-0152, CARD-0200, CARD-0432. https://www.law.cornell.edu/wex/negligence
-- Cornell Wex: proximate cause | Wex | US Law | LII / Legal Information Institute — CARD-0154, CARD-0433, CARD-0543. https://www.law.cornell.edu/wex/proximate_cause
-- Cornell Wex: tort | Wex | US Law | LII / Legal Information Institute — CARD-0020, CARD-0022, CARD-0150. https://www.law.cornell.edu/wex/tort
-- Wikipedia: Proximate cause - Wikipedia — CARD-0152, CARD-0543. https://en.wikipedia.org/wiki/Proximate_cause
-- Cornell Wex: assumption of risk | Wex | US Law | LII / Legal Information Institute — CARD-0026, CARD-0156. https://www.law.cornell.edu/wex/assumption_of_risk
-- Cornell Wex: comparative negligence | Wex | US Law | LII / Legal Information Institute — CARD-0024, CARD-0157. https://www.law.cornell.edu/wex/comparative_negligence
-- Cornell Wex: compensatory damages | Wex | US Law | LII / Legal Information Institute — CARD-0153, CARD-0572. https://www.law.cornell.edu/wex/compensatory_damages
-- Cornell Wex: contributory negligence | Wex | US Law | LII / Legal Information Institute — CARD-0025, CARD-0158. https://www.law.cornell.edu/wex/contributory_negligence
-- Cornell Wex: punitive damages | Wex | US Law | LII / Legal Information Institute — CARD-0023, CARD-0575. https://www.law.cornell.edu/wex/punitive_damages
-- IRMI: assumption of risk — CARD-0026. https://www.irmi.com/term/insurance-definitions/assumption-of-risk
-- Cornell Wex: attractive nuisance doctrine | Wex | US Law | LII / Legal Information Institute — CARD-0033. https://www.law.cornell.edu/wex/attractive_nuisance_doctrine
-- IRMI: bodily injury (BI) — CARD-0036. https://www.irmi.com/term/insurance-definitions/bodily-injury
-- IRMI: contributory negligence — CARD-0025. https://www.irmi.com/term/insurance-definitions/contributory-negligence
-- IRMI: damages — CARD-0046. https://www.irmi.com/term/insurance-definitions/damages
-- Cornell Wex: general damages | Wex | US Law | LII / Legal Information Institute — CARD-0574. https://www.law.cornell.edu/wex/general_damages
-- Cornell Wex: intervening cause | Wex | US Law | LII / Legal Information Institute — CARD-0159. https://www.law.cornell.edu/wex/intervening_cause
-- IRMI: liability — CARD-0020. https://www.irmi.com/term/insurance-definitions/liability
-- IRMI: negligence — CARD-0021. https://www.irmi.com/term/insurance-definitions/negligence
-- IRMI: proximate cause — CARD-0154. https://www.irmi.com/term/insurance-definitions/proximate-cause
-- Cornell Wex: special damages | Wex | US Law | LII / Legal Information Institute — CARD-0573. https://www.law.cornell.edu/wex/special_damages
-- Cornell Wex: strict liability | Wex | US Law | LII / Legal Information Institute — CARD-0576. https://www.law.cornell.edu/wex/strict_liability
-- Cornell Wex: vicarious liability | Wex | US Law | LII / Legal Information Institute — CARD-0577. https://www.law.cornell.edu/wex/vicarious_liability
+- `Q-02-018`
+### suit limit
 
-## Citations removed for cards in this section
+- `Q-02-019`
+### gross negligence
 
-These were taken off the card. Do not study them as support for the cards named.
+- `Q-02-020` — added in place of a repeated topic
+### negligence
 
-- https://www.irmi.com/term/insurance-definitions/tort
-  Removed from CARD-0022. still accurate; swapped for a source that states the key's specific facts (or, for the TAIPA PAP PDF, an extractable copy of the same form)
-- https://texas.public.law/statutes/tex._civ._practice_&_remedies_code_section_16.003
-  Removed from CARD-0160. still accurate; swapped for a source that states the key's specific facts (or, for the TAIPA PAP PDF, an extractable copy of the same form)
-- https://www.law.cornell.edu/wex/statute_of_limitations
-  Removed from CARD-0160. still accurate; swapped for a source that states the key's specific facts (or, for the TAIPA PAP PDF, an extractable copy of the same form)
+- `Q-02-021`
+### tort
 
-## Key facts to watch
+- `Q-02-022`
+### punitive
 
-Discrepancies and unsupported cards are quoted from the research notes and the sourced answer. The note says what the key got wrong. The sourced answer is the version to learn.
+- `Q-02-023`
+### comparative
 
-### CARD-0157 — Key discrepancy
+- `Q-02-024` — current-law answer
+### contributory
 
-*Comparative Negligence*
+- `Q-02-025`
+### assumption
 
-Key says recovery allowed only if negligence is 49% or less; Tex. Civ. Prac. & Rem. Code §33.001 bars recovery only if claimant is MORE than 50% responsible (51% bar), so 50% still recovers.
+- `Q-02-026`
+### proximate
 
-Sourced answer: Damages apportioned by percentage of fault; Texas modified comparative (51% bar) — recovery reduced by own percentage, barred if over 50%.
+- `Q-02-027`
+### actual damages
 
-### CARD-0153 — Unsupported
+- `Q-02-028` — current-law answer
+### negligence
 
-*Actual Damages*
+- `Q-02-029`
+### proximate
 
-The deck's insurance-specific definition of 'actual damages' (reduction in value of property by an insured peril; amount claimed/paid): no authoritative source found; only the general legal meaning (compensatory/economic damages) is sourced.
+- `Q-02-030`
+### actual damages
 
-Sourced answer: In the deck's insurance sense: the actual reduction in value of the insured's property caused by an insured peril, i.e., the amount sought in a claim or paid on the insured's behalf. Legally, actual (compensatory) damages compensate the claimant's real economic loss.
+- `Q-02-031` — current-law answer
 
-### Other sourced Texas figures on cards graded correct
+## Reading
 
-These matched the key and a citation. They are here because they are easy to mis-memorize. The full wording is in `data/final_answers.csv`.
+Texas statutes, TDI pages, and Texas forms come first when a question cites them. A national form is cited when the question is about that form. Mike Russ, the California commercial guide, IRMI, Cornell, and Wikipedia are general-concept only unless the question says you are using them for a Texas rule.
 
-- `CARD-0024` Comparative Negligence — Negligence rule that apportions damages by each party's percentage of fault; plaintiff's recovery is reduced by his own share. Texas uses modified comparative (proportionate responsibility) — no recovery if claimant is more than 50% responsible.
-- `CARD-0160` Statue of Limitations — The deadline for filing suit. Texas residential policy forms require suit within two years and one day after the cause of action accrues (a contract can't shorten the limit to under two years, per CPRC §16.070); Texas personal-injury and property-damage torts also generally have...
+- https://texas.public.law/statutes/tex._civ._practice_&_remedies_code_section_16.070
+- https://texas.public.law/statutes/tex._civ._practice_&_remedies_code_section_33.001
+- https://texas.public.law/statutes/tex._civ._practice_&_remedies_code_section_41.001
+- https://www.wellingtoninsgroup.com/insuredfiles/forms/TDP-1.pdf
+- https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/hob.pdf
+- https://www.irmi.com/term/insurance-definitions/assumption-of-risk
+- https://www.irmi.com/term/insurance-definitions/bodily-injury
+- https://www.irmi.com/term/insurance-definitions/damages
+- https://www.irmi.com/term/insurance-definitions/liability
+- https://www.irmi.com/term/insurance-definitions/negligence
+- https://www.irmi.com/term/insurance-definitions/proximate-cause
+- https://www.law.cornell.edu/wex/assumption_of_risk
+- https://www.law.cornell.edu/wex/attractive_nuisance_doctrine
+- https://www.law.cornell.edu/wex/comparative_negligence
+- https://www.law.cornell.edu/wex/compensatory_damages
+- https://www.law.cornell.edu/wex/contributory_negligence
+- https://www.law.cornell.edu/wex/general_damages
+- https://www.law.cornell.edu/wex/intervening_cause
+- https://www.law.cornell.edu/wex/negligence
+- https://www.law.cornell.edu/wex/proximate_cause
+- https://www.law.cornell.edu/wex/punitive_damages
+- https://www.law.cornell.edu/wex/special_damages
+- https://www.law.cornell.edu/wex/strict_liability
+- https://www.law.cornell.edu/wex/tort
+- https://www.law.cornell.edu/wex/vicarious_liability
 
 ## Self-check
 
-Close the notes. Answer these out loud, then check `data/final_answers.csv`. On a key discrepancy, the sourced answer is the one that counts.
-
-Quiz these cards: `CARD-0157`, `CARD-0153`, `CARD-0020`, `CARD-0023`, `CARD-0160`, `CARD-0577`, `CARD-0575`.
-
-Learn the current rule before you move on: `CARD-0157`.
-
-Unsupported in the research, so do not invent a sharper fact than the note: `CARD-0153`.
+Close the notes and answer these, then check the CSV. `Q-02-005`, `Q-02-016`, `Q-02-020`, `Q-02-024`, `Q-02-028`, `Q-02-031`.
