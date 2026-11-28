@@ -1,42 +1,42 @@
 # 01. Insurance basics and contract law
 
-**179 questions.** Two sittings if you need them. Vocabulary first, then the contract and the Texas company and rate rules.
+**179 questions.** Two sittings if you need them. Vocabulary first, then the contract and the Texas company and [rate](../INDEX.md#n-21) rules.
 
 These questions were written for this bank. They are not the old flashcard wording. Answer them from `data/questions.csv`. Where a question says an older figure is wrong, study the figure in the answer.
 
 ## Questions by topic
 
-### lln
+### [lln](../INDEX.md#n-24)
 
 - `Q-01-001`
-### underwriting
+### [underwriting](../INDEX.md#n-25)
 
 - `Q-01-002`
-### peril
+### [peril](../INDEX.md#n-4)
 
 - `Q-01-003`
-### hazard def
+### [hazard def](../INDEX.md#n-5)
 
 - `Q-01-004`
-### hazard physical
+### [hazard physical](../INDEX.md#n-6)
 
 - `Q-01-005`
-### hazard moral
+### [hazard moral](../INDEX.md#n-7)
 
 - `Q-01-006`
-### hazard morale
+### [hazard morale](../INDEX.md#n-8)
 
 - `Q-01-007`
 ### hazard types
 
 - `Q-01-008`
-### direct loss
+### [direct loss](../INDEX.md#n-10)
 
 - `Q-01-009`
-### indirect loss
+### [indirect loss](../INDEX.md#n-11)
 
 - `Q-01-010`
-### indemnity
+### [indemnity](../INDEX.md#n-12)
 
 - `Q-01-011`
 ### property ins
@@ -51,10 +51,10 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### act of god
 
 - `Q-01-015`
-### adverse selection
+### [adverse selection](../INDEX.md#n-26)
 
 - `Q-01-016`
-### all risk
+### [all risk](../INDEX.md#n-35)
 
 - `Q-01-017`
 ### catastrophe
@@ -63,19 +63,19 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### concurrent cause
 
 - `Q-01-019`
-### exposure
+### [exposure](../INDEX.md#n-23)
 
 - `Q-01-020`
 ### personal lines
 
 - `Q-01-021`
-### risk def
+### [risk def](../INDEX.md#n-1)
 
 - `Q-01-022`
-### risk types
+### [risk types](../INDEX.md#n-2)
 
 - `Q-01-023`
-### loss def
+### [loss def](../INDEX.md#n-9)
 
 - `Q-01-024`
 ### loss types
@@ -84,13 +84,13 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### risk handling
 
 - `Q-01-026`
-### insurable risk
+### [insurable risk](../INDEX.md#n-116)
 
 - `Q-01-027`
 ### gov insurers
 
 - `Q-01-028`
-### named peril
+### [named peril](../INDEX.md#n-34)
 
 - `Q-01-029`
 ### what is ins
@@ -102,52 +102,52 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### valuation methods
 
 - `Q-01-032`
-### acv
+### [acv](../INDEX.md#n-13)
 
 - `Q-01-033`
-### rc
+### [rc](../INDEX.md#n-14)
 
 - `Q-01-034`
-### agreed value
+### [agreed value](../INDEX.md#n-16)
 
 - `Q-01-035`
-### market value
+### [market value](../INDEX.md#n-17)
 
 - `Q-01-036`
 ### betterment
 
 - `Q-01-037`
-### depreciation
+### [depreciation](../INDEX.md#n-15)
 
 - `Q-01-038`
 ### incurred
 
 - `Q-01-039`
-### pro rata
+### [pro rata](../INDEX.md#n-37)
 
 - `Q-01-040`
-### insuring ag
+### [insuring ag](../INDEX.md#n-30)
 
 - `Q-01-041`
-### deductible def
+### [deductible def](../INDEX.md#n-18)
 
 - `Q-01-042`
-### cancel def
+### [cancel def](../INDEX.md#n-39)
 
 - `Q-01-043`
-### limit
+### [limit](../INDEX.md#n-19)
 
 - `Q-01-044`
-### conditions
+### [conditions](../INDEX.md#n-31)
 
 - `Q-01-045`
-### declarations
+### [declarations](../INDEX.md#n-29)
 
 - `Q-01-046`
-### endorsement
+### [endorsement](../INDEX.md#n-33)
 
 - `Q-01-047`
-### exclusion
+### [exclusion](../INDEX.md#n-32)
 
 - `Q-01-048`
 ### expiration
@@ -162,7 +162,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### loss payee
 
 - `Q-01-052`
-### nonrenew def
+### [nonrenew def](../INDEX.md#n-40)
 
 - `Q-01-053`
 ### policy period
@@ -183,25 +183,25 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### add cov
 
 - `Q-01-059`
-### third party
+### [third party](../INDEX.md#n-120)
 
 - `Q-01-060`
 ### extensions
 
 - `Q-01-061`
-### short rate
+### [short rate](../INDEX.md#n-38)
 
 - `Q-01-062`
-### insurable interest
+### [insurable interest](../INDEX.md#n-27)
 
 - `Q-01-063`
-### concealment
+### [concealment](../INDEX.md#n-45)
 
 - `Q-01-064`
 ### fraud
 
 - `Q-01-065`
-### misrep
+### [misrep](../INDEX.md#n-43)
 
 - `Q-01-066`
 ### contract elements
@@ -219,13 +219,13 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### consideration
 
 - `Q-01-071`
-### unilateral
+### [unilateral](../INDEX.md#n-49)
 
 - `Q-01-072`
-### adhesion
+### [adhesion](../INDEX.md#n-47)
 
 - `Q-01-073`
-### aleatory
+### [aleatory](../INDEX.md#n-48)
 
 - `Q-01-074`
 ### valued contract
@@ -237,22 +237,22 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### conditional k
 
 - `Q-01-077`
-### good faith
+### [good faith](../INDEX.md#n-50)
 
 - `Q-01-078`
 ### reasonable exp
 
 - `Q-01-079`
-### warranty
+### [warranty](../INDEX.md#n-44)
 
 - `Q-01-080`
-### waiver
+### [waiver](../INDEX.md#n-41)
 
 - `Q-01-081`
-### estoppel
+### [estoppel](../INDEX.md#n-42)
 
 - `Q-01-082`
-### binder
+### [binder](../INDEX.md#n-28)
 
 - `Q-01-083` — current-law answer
 ### proposal
@@ -270,13 +270,13 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### monoline
 
 - `Q-01-088`
-### premium
+### [premium](../INDEX.md#n-20)
 
 - `Q-01-089`
 ### company depts
 
 - `Q-01-090`
-### reinsurance
+### [reinsurance](../INDEX.md#n-93)
 
 - `Q-01-091`
 ### stock co
@@ -291,10 +291,10 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### self insurer
 
 - `Q-01-095`
-### authorized
+### [authorized](../INDEX.md#n-88)
 
 - `Q-01-096`
-### loss ratio
+### [loss ratio](../INDEX.md#n-117)
 
 - `Q-01-097`
 ### rates
@@ -303,7 +303,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### rate filings
 
 - `Q-01-099`
-### surplus
+### [surplus](../INDEX.md#n-89)
 
 - `Q-01-100`
 ### stamping
@@ -312,7 +312,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### admitted
 
 - `Q-01-102`
-### loss costs
+### [loss costs](../INDEX.md#n-22)
 
 - `Q-01-103` — added in place of a repeated topic
 ### facultative
@@ -348,7 +348,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### identity theft rated
 
 - `Q-01-114` — added in place of a repeated topic
-### personal umbrella rated
+### [personal umbrella rated](../INDEX.md#n-75)
 
 - `Q-01-115` — added in place of a repeated topic
 ### rrg hazardous

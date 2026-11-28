@@ -9,7 +9,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### cgl what
 
 - `Q-06-001`
-### occurrence
+### [occurrence](../INDEX.md#n-68)
 
 - `Q-06-002`
 ### cgl exposures
@@ -24,7 +24,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### cgl c
 
 - `Q-06-006`
-### cgl supp
+### [cgl supp](../INDEX.md#n-72)
 
 - `Q-06-007` — current-law answer
 ### cgl named
@@ -33,7 +33,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### cgl other insd
 
 - `Q-06-009`
-### cgl limits
+### [cgl limits](../INDEX.md#n-73)
 
 - `Q-06-010`
 ### cgl duties
@@ -42,7 +42,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### cgl subro
 
 - `Q-06-012`
-### premium audit
+### [premium audit](../INDEX.md#n-87)
 
 - `Q-06-013` — current-law answer
 ### mobile eq
@@ -60,16 +60,16 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### aircraft excl
 
 - `Q-06-018`
-### umbrella
+### [umbrella](../INDEX.md#n-75)
 
 - `Q-06-019`
-### claims made
+### [claims made](../INDEX.md#n-69)
 
 - `Q-06-020`
-### retro
+### [retro](../INDEX.md#n-70)
 
 - `Q-06-021`
-### erp
+### [erp](../INDEX.md#n-71)
 
 - `Q-06-022`
 ### pollution
@@ -78,7 +78,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### eo
 
 - `Q-06-024`
-### sir
+### [sir](../INDEX.md#n-74)
 
 - `Q-06-025`
 ### cgl aggregate extension

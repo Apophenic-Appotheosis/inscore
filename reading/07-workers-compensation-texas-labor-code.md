@@ -21,7 +21,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### wc employee reject
 
 - `Q-07-005`
-### exclusive remedy
+### [exclusive remedy](../INDEX.md#n-103)
 
 - `Q-07-006`
 ### domestic wc
@@ -48,7 +48,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### wc beneficiary
 
 - `Q-07-014` — current-law answer
-### mmi
+### [mmi](../INDEX.md#n-102)
 
 - `Q-07-015`
 ### occ disease
@@ -60,7 +60,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### wc settlement
 
 - `Q-07-018`
-### sif
+### [sif](../INDEX.md#n-104)
 
 - `Q-07-019`
 ### wc wait
@@ -72,7 +72,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### wc medical
 
 - `Q-07-022`
-### aww
+### [aww](../INDEX.md#n-97)
 
 - `Q-07-023` — current-law answer
 ### wc no ben
@@ -84,13 +84,13 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### wc benefits
 
 - `Q-07-026`
-### iib
+### [iib](../INDEX.md#n-99)
 
 - `Q-07-027`
-### sib
+### [sib](../INDEX.md#n-100)
 
 - `Q-07-028`
-### lib
+### [lib](../INDEX.md#n-101)
 
 - `Q-07-029`
 ### min weekly

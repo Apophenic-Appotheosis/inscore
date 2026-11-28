@@ -63,31 +63,31 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### cease hearing
 
 - `Q-09-019`
-### guaranty
+### [guaranty](../INDEX.md#n-118)
 
 - `Q-09-020`
-### domestic
+### [domestic](../INDEX.md#n-90)
 
 - `Q-09-021`
-### foreign ins
+### [foreign ins](../INDEX.md#n-91)
 
 - `Q-09-022`
-### alien
+### [alien](../INDEX.md#n-92)
 
 - `Q-09-023`
-### admitted vs
+### [admitted vs](../INDEX.md#n-88)
 
 - `Q-09-024`
 ### cease
 
 - `Q-09-025`
-### twisting
+### [twisting](../INDEX.md#n-94)
 
 - `Q-09-026`
 ### treble
 
 - `Q-09-027`
-### rebating
+### [rebating](../INDEX.md#n-95)
 
 - `Q-09-028`
 ### defamation
