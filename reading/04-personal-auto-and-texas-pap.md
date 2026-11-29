@@ -15,19 +15,19 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### taipa
 
 - `Q-04-003`
-### split limits
+### [split limits](../INDEX.md#n-80)
 
 - `Q-04-004`
-### csl
+### [csl](../INDEX.md#n-81)
 
 - `Q-04-005`
-### pap dec
+### [pap dec](../INDEX.md#n-29)
 
 - `Q-04-006`
 ### pap defs
 
 - `Q-04-007`
-### named insured
+### [named insured](../INDEX.md#n-82)
 
 - `Q-04-008`
 ### family member
@@ -57,7 +57,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### pap excl
 
 - `Q-04-017`
-### pap supp
+### [pap supp](../INDEX.md#n-72)
 
 - `Q-04-018`
 ### out of state
@@ -72,22 +72,22 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### nonowner
 
 - `Q-04-022`
-### um
+### [um](../INDEX.md#n-77)
 
 - `Q-04-023`
 ### medpay auto
 
 - `Q-04-024`
-### pip
+### [pip](../INDEX.md#n-76)
 
 - `Q-04-025`
 ### reject writing
 
 - `Q-04-026`
-### collision
+### [collision](../INDEX.md#n-78)
 
 - `Q-04-027`
-### comp
+### [comp](../INDEX.md#n-79)
 
 - `Q-04-028`
 ### total loss
@@ -105,10 +105,10 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### rental dmg
 
 - `Q-04-033`
-### pap cancel
+### [pap cancel](../INDEX.md#n-39)
 
 - `Q-04-034`
-### pap nonrenew
+### [pap nonrenew](../INDEX.md#n-40)
 
 - `Q-04-035` — current-law answer
 ### bap endorsement
@@ -229,7 +229,7 @@ Texas statutes, TDI pages, and Texas forms come first when a question cites them
 - https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm
 - https://www.irmi.com/term/insurance-definitions/garagekeepers-coverage
 - https://www.irmi.com/term/insurance-definitions/split-limits
-- https://www.irmi.com/term/insurance-definitions/total-loss
+- https://www.irmi.com/term/insurance-definitions/total-[loss](../INDEX.md#n-9)
 - https://www.mwl-law.com/wp-content/uploads/2013/03/TX-AUTO-SUBRO-WEBINAR-HANDOUT.pdf
 
 ## Self-check

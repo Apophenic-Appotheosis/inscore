@@ -12,13 +12,13 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### sfp separate
 
 - `Q-03-002`
-### sfp peril
+### [sfp peril](../INDEX.md#n-4)
 
 - `Q-03-003`
 ### sfp suit
 
 - `Q-03-004`
-### sfp cancel
+### [sfp cancel](../INDEX.md#n-39)
 
 - `Q-03-005`
 ### sfp nonwaiver
@@ -30,10 +30,10 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### sfp payable
 
 - `Q-03-008`
-### friendly fire
+### [friendly fire](../INDEX.md#n-114)
 
 - `Q-03-009`
-### hostile fire
+### [hostile fire](../INDEX.md#n-115)
 
 - `Q-03-010`
 ### ec perils
@@ -81,7 +81,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### ensuing
 
 - `Q-03-025`
-### ale
+### [ale](../INDEX.md#n-83)
 
 - `Q-03-026`
 ### ho sections
@@ -90,7 +90,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### ho elig
 
 - `Q-03-028` — current-law answer
-### ho ded
+### [ho ded](../INDEX.md#n-18)
 
 - `Q-03-029`
 ### tenant ded
@@ -105,10 +105,10 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### ho3
 
 - `Q-03-033`
-### ho5
+### [ho5](../INDEX.md#n-35)
 
 - `Q-03-034`
-### ho2 perils
+### [ho2 perils](../INDEX.md#n-34)
 
 - `Q-03-035`
 ### ho4
@@ -135,7 +135,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### ho wind items
 
 - `Q-03-043`
-### ho vacancy
+### [ho vacancy](../INDEX.md#n-84)
 
 - `Q-03-044`
 ### ho offprem
@@ -144,7 +144,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### ho covb
 
 - `Q-03-046`
-### ho liab limit
+### [ho liab limit](../INDEX.md#n-19)
 
 - `Q-03-047`
 ### ho medpay time
@@ -159,7 +159,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### ho forms houses
 
 - `Q-03-051`
-### ho flood excl
+### [ho flood excl](../INDEX.md#n-113)
 
 - `Q-03-052`
 ### mobile home
@@ -295,7 +295,7 @@ Texas statutes, TDI pages, and Texas forms come first when a question cites them
 - https://www.tdi.texas.gov/orders/co-03-0110.html
 - https://www.tdi.texas.gov/pubs/consumer/cb025.html
 - https://www.texasfairplan.org/wp-content/uploads/TFPA-Underwriting-Manual.pdf
-- https://www.upcinsurance.com/docs/default-source/underwriting/forms/texas-ho-manual.pdf
+- https://www.upcinsurance.com/docs/default-source/[underwriting](../INDEX.md#n-25)/forms/texas-ho-manual.pdf
 - https://www.wellingtoninsgroup.com/insuredfiles/forms/TDP-1.pdf
 - https://1stchoicecertification.com/ebooks/manual.pdf
 - https://legislature.maine.gov/statutes/24-A/title24-Ach41.pdf
@@ -312,7 +312,7 @@ Texas statutes, TDI pages, and Texas forms come first when a question cites them
 - https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/ho0006.pdf
 - https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/ho0008.pdf
 - https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/hob.pdf
-- https://www.irmi.com/term/insurance-definitions/extended-coverage-endorsement
+- https://www.irmi.com/term/insurance-definitions/extended-coverage-[endorsement](../INDEX.md#n-33)
 - https://www.irmi.com/term/insurance-definitions/friendly-fire
 - https://www.irmi.com/term/insurance-definitions/hostile-fire
 - https://www.irmi.com/term/insurance-definitions/pro-rata-cancellation

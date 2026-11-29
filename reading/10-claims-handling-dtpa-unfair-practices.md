@@ -12,7 +12,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### fcra
 
 - `Q-10-002`
-### ror
+### [ror](../INDEX.md#n-96)
 
 - `Q-10-003`
 ### prompt pay
@@ -24,10 +24,10 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### unfair claim
 
 - `Q-10-006`
-### appraisal
+### [appraisal](../INDEX.md#n-53)
 
 - `Q-10-007`
-### claimant
+### [claimant](../INDEX.md#n-119)
 
 - `Q-10-008`
 ### notice loss
@@ -39,16 +39,16 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### reserves
 
 - `Q-10-011`
-### salvage
+### [salvage](../INDEX.md#n-52)
 
 - `Q-10-012`
-### subrogation
+### [subrogation](../INDEX.md#n-51)
 
 - `Q-10-013`
-### umpire
+### [umpire](../INDEX.md#n-54)
 
 - `Q-10-014`
-### proof loss
+### [proof loss](../INDEX.md#n-55)
 
 - `Q-10-015`
 ### no third party 541
@@ -81,7 +81,7 @@ Texas statutes, TDI pages, and Texas forms come first when a question cites them
 - https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/ho0003.pdf
 - https://www.irmi.com/term/insurance-definitions/appraisal
 - https://www.irmi.com/term/insurance-definitions/claimant
-- https://www.irmi.com/term/insurance-definitions/proof-of-loss
+- https://www.irmi.com/term/insurance-definitions/proof-of-[loss](../INDEX.md#n-9)
 - https://www.irmi.com/term/insurance-definitions/reserve
 - https://www.irmi.com/term/insurance-definitions/salvage
 - https://www.irmi.com/term/insurance-definitions/subrogation

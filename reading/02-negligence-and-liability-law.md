@@ -1,4 +1,4 @@
-# 02. Negligence and liability law
+# 02. [Negligence](../INDEX.md#n-56) and liability law
 
 **31 questions.** One sitting. The 51 percent bar is the rule to leave with.
 
@@ -12,31 +12,31 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### negligence
 
 - `Q-02-002`
-### tort
+### [tort](../INDEX.md#n-57)
 
 - `Q-02-003`
-### punitive
+### [punitive](../INDEX.md#n-66)
 
 - `Q-02-004`
-### comparative
+### [comparative](../INDEX.md#n-59)
 
 - `Q-02-005` — current-law answer
-### contributory
+### [contributory](../INDEX.md#n-60)
 
 - `Q-02-006`
-### assumption
+### [assumption](../INDEX.md#n-61)
 
 - `Q-02-007`
 ### attractive
 
 - `Q-02-008`
-### bi
+### [bi](../INDEX.md#n-67)
 
 - `Q-02-009`
 ### neg elements
 
 - `Q-02-010`
-### proximate
+### [proximate](../INDEX.md#n-58)
 
 - `Q-02-011`
 ### intervening
@@ -45,16 +45,16 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### strict
 
 - `Q-02-013`
-### vicarious
+### [vicarious](../INDEX.md#n-63)
 
 - `Q-02-014`
-### damages def
+### [damages def](../INDEX.md#n-64)
 
 - `Q-02-015`
 ### actual damages
 
 - `Q-02-016` — current-law answer
-### special damages
+### [special damages](../INDEX.md#n-65)
 
 - `Q-02-017`
 ### general damages
@@ -63,7 +63,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### suit limit
 
 - `Q-02-019`
-### gross negligence
+### [gross negligence](../INDEX.md#n-62)
 
 - `Q-02-020` — added in place of a repeated topic
 ### negligence
@@ -109,7 +109,7 @@ Texas statutes, TDI pages, and Texas forms come first when a question cites them
 - https://texas.public.law/statutes/tex._civ._practice_&_remedies_code_section_41.001
 - https://www.wellingtoninsgroup.com/insuredfiles/forms/TDP-1.pdf
 - https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/hob.pdf
-- https://www.irmi.com/term/insurance-definitions/assumption-of-risk
+- https://www.irmi.com/term/insurance-definitions/assumption-of-[risk](../INDEX.md#n-1)
 - https://www.irmi.com/term/insurance-definitions/bodily-injury
 - https://www.irmi.com/term/insurance-definitions/damages
 - https://www.irmi.com/term/insurance-definitions/liability

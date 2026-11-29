@@ -1,3 +1,5 @@
+Vocabulary and formulas: [INDEX.md](INDEX.md) entries 1–120, and [CALCULATORS.md](CALCULATORS.md) entries 121–140.
+
 # Study plan
 
 Ten sections, 597 original questions in `data/questions.csv`. The wording is new. Do not study from the old flashcard file. One section at a time. Split a long section across two sittings if the self-check is messy.
@@ -25,21 +27,21 @@ Each row has an id, a section, the question, choices when the item is multiple c
 
 These are the answers in this bank. They are tied to the question ids in each section file.
 
-- Proportionate responsibility bars recovery only above 50 percent. A claimant at 50 percent still recovers.
+- [Proportionate responsibility](INDEX.md#n-59) bars recovery only above 50 percent. A [claimant](INDEX.md#n-119) at 50 percent still recovers.
 - Minimum auto liability is 30/60/25. The cash deposit is $55,000. A self-insurer must have more than 25 registered vehicles.
-- Personal auto nonrenewal notice is due by the 60th day before expiration.
-- County mutuals, Lloyd's plans, and reciprocals are licensed Texas insurers, and the rate chapter applies to them for most property and casualty lines.
-- On the current TDI dwelling forms, Coverage A is the dwelling and Coverage B is personal property. TDP-1 and TDP-2 settle at actual cash value. TDP-3 uses replacement cost. Other structures are a 10 percent extension.
-- ISO HO-2 settles the dwelling at replacement cost when the insurance-to-value condition is met. It is not an actual-cash-value form as a blanket rule.
-- CGL loss-of-earnings supplementary payments are $250 a day on the current form.
-- A premium audit examines books and records. It is not a premises inspection.
-- Workers' compensation beneficiaries are not limited to a spouse and children. The waiting period is retroactive after two weeks, not four. Average weekly wage uses 13 weeks, not 12. Part One of the policy pays the benefits the statute requires, not medical care only.
+- Personal auto [nonrenewal](INDEX.md#n-40) notice is due by the 60th day before expiration.
+- County mutuals, Lloyd's plans, and reciprocals are licensed Texas insurers, and the [rate](INDEX.md#n-21) chapter applies to them for most property and casualty lines.
+- On the current TDI dwelling forms, Coverage A is the dwelling and Coverage B is personal property. TDP-1 and TDP-2 settle at [actual cash value](INDEX.md#n-13). TDP-3 uses [replacement cost](INDEX.md#n-14). Other structures are a 10 percent extension.
+- ISO HO-2 settles the dwelling at replacement cost when the insurance-to-value [condition](INDEX.md#n-31) is met. It is not an actual-cash-value form as a blanket rule.
+- CGL loss-of-earnings [supplementary payments](INDEX.md#n-72) are $250 a day on the current form.
+- A [premium audit](INDEX.md#n-87) examines books and records. It is not a premises inspection.
+- Workers' compensation beneficiaries are not limited to a spouse and children. The waiting period is retroactive after two weeks, not four. [Average weekly wage](INDEX.md#n-97) uses 13 weeks, not 12. Part One of the policy pays the benefits the statute requires, not medical care only.
 - Adjuster continuing education is 24 hours each two-year term, including 2 hours of ethics, with at least half in a classroom or equivalent setting.
 - A name or address change is reported within 30 days on TDI form FIN533.
 - A business consumer with $25 million or more in assets is outside the DTPA definition of consumer.
-- The current ISO commercial property and businessowners standard deductible is $500. Newly acquired property on CP 00 10 runs 180 days.
+- The current ISO commercial property and businessowners standard [deductible](INDEX.md#n-18) is $500. Newly acquired property on CP 00 10 runs 180 days.
 - Equipment breakdown repair or replacement on EB 00 20 is 24 months.
-- Do not memorize a binder duration of 30 days or 'rarely 60.' Do not memorize unverified homeowners eligibility bans, unverified businessowners extension caps, a $5,000 businessowners medical limit, or a rule that only one kind of agent may sign a policy. Those points were not verified.
+- Do not memorize a [binder](INDEX.md#n-28) duration of 30 days or 'rarely 60.' Do not memorize unverified homeowners eligibility bans, unverified businessowners extension caps, a $5,000 businessowners medical [limit](INDEX.md#n-19), or a rule that only one kind of agent may sign a policy. Those points were not verified.
 
 ## After the last section
 

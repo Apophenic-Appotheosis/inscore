@@ -1,15 +1,15 @@
 # 05. Commercial property, the package policy, and Texas BOP
 
-**46 questions.** One sitting. The $500 deductible and the 180-day newly acquired extension are the figures to keep.
+**46 questions.** One sitting. The $500 [deductible](../INDEX.md#n-18) and the 180-day newly acquired extension are the figures to keep.
 
 These questions were written for this bank. They are not the old flashcard wording. Answer them from `data/questions.csv`. Where a question says an older figure is wrong, study the figure in the answer.
 
 ## Questions by topic
 
-### coinsurance
+### [coinsurance](../INDEX.md#n-36)
 
 - `Q-05-001`
-### vacancy cp
+### [vacancy cp](../INDEX.md#n-84)
 
 - `Q-05-002`
 ### cpp
@@ -27,7 +27,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### cp theft form
 
 - `Q-05-007`
-### cp special
+### [cp special](../INDEX.md#n-35)
 
 - `Q-05-008`
 ### cp ext
@@ -39,13 +39,13 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### col basic
 
 - `Q-05-011`
-### cpp dec
+### [cpp dec](../INDEX.md#n-29)
 
 - `Q-05-012` — current-law answer
 ### extra exp
 
 - `Q-05-013`
-### bi trigger
+### [bi trigger](../INDEX.md#n-85)
 
 - `Q-05-014`
 ### rental value
@@ -69,7 +69,7 @@ These questions were written for this bank. They are not the old flashcard wordi
 ### tbop cov
 
 - `Q-05-021`
-### tbop excl
+### [tbop excl](../INDEX.md#n-32)
 
 - `Q-05-022`
 ### tbop addcov
