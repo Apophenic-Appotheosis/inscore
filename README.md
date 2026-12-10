@@ -67,3 +67,7 @@ Run `node test-study.cjs`. It checks 100 weighted samples, uniqueness and domain
 ## Files
 
 `app.js` and `styles.css` are the adapted upstream engine; `tx-core.js` contains import/weighting validation; `tx.js` integrates the guide and content; `tx.css` styles the study desk. No build dependencies are needed to run the app. The portable HTML embeds those assets; the PDF downloads and source excerpt remain adjacent files.
+
+## Additional study materials
+
+The study plan and sectioned reading files are in [STUDY_PLAN.md](STUDY_PLAN.md) and [reading/](reading/). The question bank is in `data/questions.csv`; its rewriting and source checks are documented in [reports/sanitization.md](reports/sanitization.md). The vocabulary and formulas are in [INDEX.md](INDEX.md) and [CALCULATORS.md](CALCULATORS.md), with the linked HTML vocabulary index in [term-index.html](term-index.html).
