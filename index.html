@@ -1,1195 +1,585 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Texas adjuster index</title>
-<style>
-  :root {
-    --ink: #1c1915;
-    --paper: #f6f1e7;
-    --link: #0b57d0;
-    --rule: #d9d0c1;
-    --box: #ece7df;
-  }
-  body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font: 18px/1.5 Georgia, "Iowan Old Style", serif;
-  }
-  main {
-    max-width: 44rem;
-    margin: 0 auto;
-    padding: 2rem 1.25rem 4rem;
-  }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; }
-  h2 { font-size: 1.35rem; margin: 2rem 0 0.5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
-  a { color: var(--link); }
-  p { margin: 0.4rem 0 0.8rem; }
-  .calc {
-    background: var(--box);
-    border: 1px solid #cfc6b8;
-    border-radius: 6px;
-    margin: 0.75rem 0 1rem;
-    position: relative;
-  }
-  .calc pre {
-    margin: 0;
-    padding: 0.9rem 0.9rem 2.2rem;
-    overflow-x: auto;
-    font: 14px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    white-space: pre-wrap;
-  }
-  .copy {
-    position: absolute;
-    right: 0.4rem;
-    bottom: 0.4rem;
-    background: #fff;
-    border: 1px solid #8d867c;
-    border-radius: 4px;
-    padding: 0.15rem 0.5rem;
-    font: 13px/1.2 system-ui, sans-serif;
-    color: var(--ink);
-    cursor: pointer;
-  }
-  .copy.done { border-color: var(--link); color: var(--link); }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fieldnotes | Texas Adjuster Study</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="tx.css">
+  <meta name="description" content="A local study guide, flashcards, and practice questions for the Texas All Lines Adjuster outline.">
 </head>
 <body>
-<main>
-<h1>Texas adjuster index</h1>
-<p>One numbering runs through both parts. Entries 1–120 are vocabulary. Entries 121–140 are the calculators in <a href="CALCULATORS.md">CALCULATORS.md</a>. The study files link the first use of a term in each section to the anchor here.</p>
-<p>Definitions are written for this index. They are not copied from a course deck. Each citation is a public statute, regulation, TDI page, policy form, or glossary.</p>
-<h2>Part A. Vocabulary</h2>
-<a id="n-1"></a>
-<h2>1. Risk</h2>
-<p><strong>Word.</strong> Risk</p>
-<p><strong>Definition.</strong> Uncertainty about whether a loss will happen. In insurance, the useful kind is a chance of loss with no chance of profit.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/pure-risk">IRMI, pure risk</a></p>
-<p><strong>Example.</strong> A homeowner cannot know whether a kitchen fire will happen this year. That uncertainty is the risk the policy is priced for.</p>
-<p><strong>Keywords.</strong> risk, uncertainty, chance of loss</p>
-<a id="n-2"></a>
-<h2>2. Pure risk</h2>
-<p><strong>Word.</strong> Pure risk</p>
-<p><strong>Definition.</strong> A risk with only two outcomes: loss, or no loss. There is no chance of gain. This is the risk insurance is built to take.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/pure-risk">IRMI, pure risk</a></p>
-<p><strong>Example.</strong> A hailstorm either damages the roof or it does not. The owner does not earn a profit if the storm misses.</p>
-<p><strong>Keywords.</strong> pure risk, insurable risk, no chance of gain</p>
-<a id="n-3"></a>
-<h2>3. Speculative risk</h2>
-<p><strong>Word.</strong> Speculative risk</p>
-<p><strong>Definition.</strong> A risk that can produce a gain or a loss, such as buying shares or betting on a price. Insurers do not write speculative risk.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/speculative-risk">IRMI, speculative risk</a></p>
-<p><strong>Example.</strong> A shop owner who buys a stock hoping the price rises is taking speculative risk. A fire policy does not cover that gamble.</p>
-<p><strong>Keywords.</strong> speculative risk, investment, gain or loss</p>
-<a id="n-4"></a>
-<h2>4. Peril</h2>
-<p><strong>Word.</strong> Peril</p>
-<p><strong>Definition.</strong> The cause of a loss. Fire, hail, theft, and collision are perils. A hazard is different: it only makes a peril more likely.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/peril">IRMI, peril</a></p>
-<p><strong>Example.</strong> Hail punches holes in a metal roof in Lubbock. Hail is the peril. The age of the roof is not.</p>
-<p><strong>Keywords.</strong> peril, cause of loss, fire, hail, theft</p>
-<a id="n-5"></a>
-<h2>5. Hazard</h2>
-<p><strong>Word.</strong> Hazard</p>
-<p><strong>Definition.</strong> A condition that raises the chance or the size of a loss from a peril. The usual groups are physical, moral, and morale.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/hazard">IRMI, hazard</a></p>
-<p><strong>Example.</strong> Oily rags sit beside a water heater. Nothing is burning. The rags are a hazard because they make a fire more likely.</p>
-<p><strong>Keywords.</strong> hazard, physical, moral, morale</p>
-<a id="n-6"></a>
-<h2>6. Physical hazard</h2>
-<p><strong>Word.</strong> Physical hazard</p>
-<p><strong>Definition.</strong> A tangible condition of the property or the person that raises the chance of loss, such as worn wiring or a building with no sprinklers.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/physical-hazard">IRMI, physical hazard</a></p>
-<p><strong>Example.</strong> An underwriter walks a warehouse with open wood framing and no sprinklers. That construction is a physical hazard.</p>
-<p><strong>Keywords.</strong> physical hazard, construction, sprinklers</p>
-<a id="n-7"></a>
-<h2>7. Moral hazard</h2>
-<p><strong>Word.</strong> Moral hazard</p>
-<p><strong>Definition.</strong> A dishonest tendency, such as an applicant who may exaggerate a loss or cause one to collect insurance.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/moral-hazard">IRMI, moral hazard</a></p>
-<p><strong>Example.</strong> An applicant hides two prior fire claims that investigators thought were padded. That concealment is moral hazard.</p>
-<p><strong>Keywords.</strong> moral hazard, dishonesty, fraud</p>
-<a id="n-8"></a>
-<h2>8. Morale hazard</h2>
-<p><strong>Word.</strong> Morale hazard</p>
-<p><strong>Definition.</strong> Carelessness that comes from having insurance, such as leaving a door unlocked because a policy will pay.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/morale-hazard">IRMI, morale hazard</a></p>
-<p><strong>Example.</strong> After buying theft coverage, a shop owner stops setting the alarm. The carelessness is morale hazard, not a planned theft.</p>
-<p><strong>Keywords.</strong> morale hazard, carelessness, indifference</p>
-<a id="n-9"></a>
-<h2>9. Loss</h2>
-<p><strong>Word.</strong> Loss</p>
-<p><strong>Definition.</strong> The drop in value, or the injury, that results when a peril actually happens.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/loss">IRMI, loss</a></p>
-<p><strong>Example.</strong> A covered fire leaves a building worth less than it was the day before. That reduction is the loss the claim measures.</p>
-<p><strong>Keywords.</strong> loss, damage, claim</p>
-<a id="n-10"></a>
-<h2>10. Direct loss</h2>
-<p><strong>Word.</strong> Direct loss</p>
-<p><strong>Definition.</strong> Physical damage to property caused by a peril, such as the stock a fire actually burns.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/direct-loss">IRMI, direct loss</a></p>
-<p><strong>Example.</strong> A fire chars the inventory on the shelves. The ruined inventory is the direct loss. The month of closed sales is not.</p>
-<p><strong>Keywords.</strong> direct loss, physical damage</p>
-<a id="n-11"></a>
-<h2>11. Indirect loss</h2>
-<p><strong>Word.</strong> Indirect loss</p>
-<p><strong>Definition.</strong> A consequence of a direct loss, such as lost income or extra living costs after a covered fire.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/direct-loss">IRMI, direct loss</a></p>
-<p><strong>Example.</strong> After the fire, the owner loses a month of sales and pays for a hotel. Those costs are indirect loss.</p>
-<p><strong>Keywords.</strong> indirect loss, consequential loss, loss of use</p>
-<a id="n-12"></a>
-<h2>12. Indemnity</h2>
-<p><strong>Word.</strong> Indemnity</p>
-<p><strong>Definition.</strong> Restoring the insured, as far as the policy allows, to about the same financial position as before the loss, and not paying more than the economic loss.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/indemnity">IRMI, indemnity</a></p>
-<p><strong>Example.</strong> A two-year-old laptop is stolen. The insurer pays its actual cash value, not the price of a better new model plus a bonus.</p>
-<p><strong>Keywords.</strong> indemnity, make whole, no profit</p>
-<a id="n-13"></a>
-<h2>13. Actual cash value</h2>
-<p><strong>Word.</strong> Actual cash value</p>
-<p><strong>Definition.</strong> Replacement cost reduced by depreciation for wear and age. TDI uses that meaning in its home-insurance glossary.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> A roof costs $12,000 to replace and has $4,500 of depreciation. The actual cash value is $7,500 before the deductible.</p>
-<p><strong>Keywords.</strong> actual cash value, ACV, depreciation, replacement cost</p>
-<a id="n-14"></a>
-<h2>14. Replacement cost</h2>
-<p><strong>Word.</strong> Replacement cost</p>
-<p><strong>Definition.</strong> The cost to repair or replace with new property of like kind and quality, without subtracting depreciation, subject to the limit and any insurance-to-value condition.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/pubs/consumer/cb025.html">TDI home insurance guide</a></p>
-<p><strong>Example.</strong> TDI&#x27;s guide uses a roof: replacement cost pays today&#x27;s price for a new roof. Actual cash value subtracts depreciation first.</p>
-<p><strong>Keywords.</strong> replacement cost, RCV, new for old</p>
-<a id="n-15"></a>
-<h2>15. Depreciation</h2>
-<p><strong>Word.</strong> Depreciation</p>
-<p><strong>Definition.</strong> The loss in value from wear and age. It is the amount subtracted from replacement cost to reach actual cash value.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> On an older roof, the insurer subtracts an amount for age before applying the deductible on an actual-cash-value claim.</p>
-<p><strong>Keywords.</strong> depreciation, wear, age, betterment</p>
-<a id="n-16"></a>
-<h2>16. Agreed value</h2>
-<p><strong>Word.</strong> Agreed value</p>
-<p><strong>Definition.</strong> A value the insurer and the insured set before a loss, often used for fine art and collector vehicles. It is not the same as leaving the value to be argued after the loss.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/valued-policy">IRMI, valued policy</a></p>
-<p><strong>Example.</strong> A classic car is scheduled at $40,000 before any accident. After a total loss, that scheduled amount is the starting point, not a fresh appraisal fight.</p>
-<p><strong>Keywords.</strong> agreed value, stated value, scheduled</p>
-<a id="n-17"></a>
-<h2>17. Market value</h2>
-<p><strong>Word.</strong> Market value</p>
-<p><strong>Definition.</strong> The price a willing buyer would pay a willing seller. It is not the same number as the cost to rebuild.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/market-value">IRMI, market value</a></p>
-<p><strong>Example.</strong> A house would sell for one price and would cost a different amount to rebuild from the foundation up.</p>
-<p><strong>Keywords.</strong> market value, sale price</p>
-<a id="n-18"></a>
-<h2>18. Deductible</h2>
-<p><strong>Word.</strong> Deductible</p>
-<p><strong>Definition.</strong> The part of a covered claim the insured pays. The insurer pays the rest, up to the limit. TDI describes it that way in the home glossary.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> A covered loss is $4,000 and the deductible is $1,000. The insurer pays $3,000 if the limit is high enough.</p>
-<p><strong>Keywords.</strong> deductible, retention, out of pocket</p>
-<a id="n-19"></a>
-<h2>19. Limit of liability</h2>
-<p><strong>Word.</strong> Limit of liability</p>
-<p><strong>Definition.</strong> The most the policy will pay, as stated in the declarations. A loss above that number is the insured&#x27;s.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> The declarations show a $50,000 cap. The covered loss is $60,000. The policy&#x27;s payment stops at $50,000.</p>
-<p><strong>Keywords.</strong> limit, limit of liability, cap</p>
-<a id="n-20"></a>
-<h2>20. Premium</h2>
-<p><strong>Word.</strong> Premium</p>
-<p><strong>Definition.</strong> The price the insured pays for the policy. A rate times an exposure produces the premium.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/premium">IRMI, premium</a></p>
-<p><strong>Example.</strong> An underwriter multiplies a rate by the number of vehicles and bills that product. The bill is the premium, not the deductible.</p>
-<p><strong>Keywords.</strong> premium, price, rate</p>
-<a id="n-21"></a>
-<h2>21. Rate</h2>
-<p><strong>Word.</strong> Rate</p>
-<p><strong>Definition.</strong> The price of insurance for one unit of exposure. IRMI says a rate, unlike a loss cost, includes losses, expenses, and profit.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/rate">IRMI, rate</a></p>
-<p><strong>Example.</strong> A filing that covers expected claims plus the company&#x27;s expenses and profit is a rate. A figure with only claim costs is not.</p>
-<p><strong>Keywords.</strong> rate, price per unit, loss cost</p>
-<a id="n-22"></a>
-<h2>22. Loss cost</h2>
-<p><strong>Word.</strong> Loss cost</p>
-<p><strong>Definition.</strong> The expected cost of indemnity payments and allocated loss-adjustment expense. It does not include overhead or profit. Insurers add those to make a rate.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/loss-costs">IRMI, loss costs</a></p>
-<p><strong>Example.</strong> A bureau publishes a pure loss number. The company adds its own expenses and profit before it files the price it will charge.</p>
-<p><strong>Keywords.</strong> loss cost, pure premium, rate</p>
-<a id="n-23"></a>
-<h2>23. Exposure</h2>
-<p><strong>Word.</strong> Exposure</p>
-<p><strong>Definition.</strong> The unit of risk the insurer is taking a chance on, such as one building, one car, or a payroll amount.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/exposure">IRMI, exposure</a></p>
-<p><strong>Example.</strong> A rating worksheet counts each vehicle and each location before a premium is calculated. Each of those is an exposure.</p>
-<p><strong>Keywords.</strong> exposure, unit of risk</p>
-<a id="n-24"></a>
-<h2>24. Law of large numbers</h2>
-<p><strong>Word.</strong> Law of large numbers</p>
-<p><strong>Definition.</strong> As the number of similar, independent exposures grows, actual losses tend to fall in line with the expected losses. That is what lets an insurer price a rate.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/law-of-large-numbers">IRMI, law of large numbers</a></p>
-<p><strong>Example.</strong> A new auto writer with 400 cars sees the loss ratio jump around. After tens of thousands of similar cars, the results settle near the prediction.</p>
-<p><strong>Keywords.</strong> law of large numbers, prediction, rate</p>
-<a id="n-25"></a>
-<h2>25. Underwriting</h2>
-<p><strong>Word.</strong> Underwriting</p>
-<p><strong>Definition.</strong> Selecting, classifying, and pricing applicants: whether to take the risk and on what terms.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/underwriting">IRMI, underwriting</a></p>
-<p><strong>Example.</strong> A carrier reviews a restaurant application, asks about the fryer hood, and quotes a higher premium because of the cooking exposure.</p>
-<p><strong>Keywords.</strong> underwriting, selection, pricing</p>
-<a id="n-26"></a>
-<h2>26. Adverse selection</h2>
-<p><strong>Word.</strong> Adverse selection</p>
-<p><strong>Definition.</strong> The tendency of people with a higher chance of loss to buy or keep insurance more readily than people with a lower chance.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/adverse-selection">IRMI, adverse selection</a></p>
-<p><strong>Example.</strong> Only drivers with recent at-fault crashes sign up for a new low-mileage program. Safer drivers stay out.</p>
-<p><strong>Keywords.</strong> adverse selection, anti-selection</p>
-<a id="n-27"></a>
-<h2>27. Insurable interest</h2>
-<p><strong>Word.</strong> Insurable interest</p>
-<p><strong>Definition.</strong> A lawful stake such that the person would lose money if the property were damaged. TDI uses that idea. Without it at the time of the loss, there is usually nothing to collect.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> Someone who sold a house last year, and no longer owns it or lends on it, cannot collect for a fire that happens after the sale.</p>
-<p><strong>Keywords.</strong> insurable interest, financial stake</p>
-<a id="n-28"></a>
-<h2>28. Binder</h2>
-<p><strong>Word.</strong> Binder</p>
-<p><strong>Definition.</strong> A temporary insurance contract that is proof of coverage until the policy is issued. TDI defines it that way. Do not treat 30 days, or &#x27;rarely 60,&#x27; as a Texas time limit. That duration was not found in a Texas source.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> A lender needs proof today so it can fund a closing. The company issues a short written contract and says the full policy will follow.</p>
-<p><strong>Keywords.</strong> binder, temporary coverage</p>
-<a id="n-29"></a>
-<h2>29. Declarations</h2>
-<p><strong>Word.</strong> Declarations</p>
-<p><strong>Definition.</strong> The page that personalizes the policy: who is insured, what is covered, the limits, the deductible, the premium, and the dates.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> An adjuster opens the packet and reads the page that names the insured, the address, and the limits before reading the form language.</p>
-<p><strong>Keywords.</strong> declarations, dec page</p>
-<a id="n-30"></a>
-<h2>30. Insuring agreement</h2>
-<p><strong>Word.</strong> Insuring agreement</p>
-<p><strong>Definition.</strong> The insurer&#x27;s promise: what it will pay, and for which losses, in exchange for the premium.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/insuring-agreement">IRMI, insuring agreement</a></p>
-<p><strong>Example.</strong> The reader looks for the sentence in which the company promises to pay covered losses, not the list of what is taken away.</p>
-<p><strong>Keywords.</strong> insuring agreement, promise to pay</p>
-<a id="n-31"></a>
-<h2>31. Condition</h2>
-<p><strong>Word.</strong> Condition</p>
-<p><strong>Definition.</strong> A duty or rule in the policy, such as giving notice or filing a proof of loss. Missing a condition can defeat an otherwise covered claim.</p>
-<p><strong>Cited source.</strong> <a href="https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/ho0003.pdf">ISO HO 00 03 specimen</a></p>
-<p><strong>Example.</strong> The form requires prompt notice. The insured waits many months with no reason. The condition, not the peril, is what the denial turns on.</p>
-<p><strong>Keywords.</strong> condition, duty, notice</p>
-<a id="n-32"></a>
-<h2>32. Exclusion</h2>
-<p><strong>Word.</strong> Exclusion</p>
-<p><strong>Definition.</strong> Wording that takes away coverage for a peril, a kind of property, or a person that the insuring agreement would otherwise reach.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/exclusion">IRMI, exclusion</a></p>
-<p><strong>Example.</strong> The promise to pay is broad, and a later section says flood and wear and tear are not covered. Those sentences are exclusions.</p>
-<p><strong>Keywords.</strong> exclusion, not covered</p>
-<a id="n-33"></a>
-<h2>33. Endorsement</h2>
-<p><strong>Word.</strong> Endorsement</p>
-<p><strong>Definition.</strong> A written change that adds, removes, or changes coverage. TDI describes it as an amendment. An oral side promise is not an endorsement.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> The company agrees to schedule a ring. The change is printed and attached. A phone note is not enough.</p>
-<p><strong>Keywords.</strong> endorsement, rider, amendment</p>
-<a id="n-34"></a>
-<h2>34. Named peril</h2>
-<p><strong>Word.</strong> Named peril</p>
-<p><strong>Definition.</strong> Coverage that pays only for the causes listed in the form. The insured has to show the loss was caused by one of those listed perils.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-shopping-guide.html">TDI, how to shop for home insurance</a></p>
-<p><strong>Example.</strong> A basic form lists fire and a few other causes. A theft occurs, and theft is not on the list, so the form does not pay.</p>
-<p><strong>Keywords.</strong> named peril, specified peril</p>
-<a id="n-35"></a>
-<h2>35. Open peril</h2>
-<p><strong>Word.</strong> Open peril</p>
-<p><strong>Definition.</strong> Coverage for direct physical loss from any cause the policy does not exclude. The insurer has to point to an exclusion. &#x27;All risk&#x27; is the older name.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-shopping-guide.html">TDI, how to shop for home insurance</a></p>
-<p><strong>Example.</strong> A special form lists exclusions instead of a list of covered causes. A loss occurs and no exclusion fits, so the form pays.</p>
-<p><strong>Keywords.</strong> open peril, all risk, special form</p>
-<a id="n-36"></a>
-<h2>36. Coinsurance</h2>
-<p><strong>Word.</strong> Coinsurance</p>
-<p><strong>Definition.</strong> A property clause that cuts the recovery if the limit is less than a stated percentage of the property&#x27;s value, commonly 80 percent. The unpaid part is the coinsurance penalty.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/coinsurance">IRMI, coinsurance provision</a></p>
-<p><strong>Example.</strong> A $500,000 building is insured for $300,000 with an 80 percent clause. A $40,000 loss is not paid in full because the limit is short of $400,000.</p>
-<p><strong>Keywords.</strong> coinsurance, insurance to value, 80 percent</p>
-<a id="n-37"></a>
-<h2>37. Pro rata</h2>
-<p><strong>Word.</strong> Pro rata</p>
-<p><strong>Definition.</strong> A share in proportion to the whole. Two policies can share a loss in proportion to their limits. A cancellation refund can return premium in proportion to the days left.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/other-insurance-clause">IRMI, other insurance clause</a></p>
-<p><strong>Example.</strong> Limits of $150,000 and $450,000 share a $120,000 loss. The smaller policy pays one quarter, $30,000.</p>
-<p><strong>Keywords.</strong> pro rata, proportion, contribution</p>
-<a id="n-38"></a>
-<h2>38. Short-rate cancellation</h2>
-<p><strong>Word.</strong> Short-rate cancellation</p>
-<p><strong>Definition.</strong> A cancellation by the insured in which the return of unearned premium is reduced by a penalty. The refund is smaller than a pro rata refund. There is no single Texas penalty percentage.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/short-rate-cancellation">IRMI, short-rate cancellation</a></p>
-<p><strong>Example.</strong> The named insured cancels midterm. The refund is less than a day-by-day pro rata calculation because the form keeps a penalty.</p>
-<p><strong>Keywords.</strong> short rate, insured cancels, penalty</p>
-<a id="n-39"></a>
-<h2>39. Cancellation</h2>
-<p><strong>Word.</strong> Cancellation</p>
-<p><strong>Definition.</strong> Ending the policy before its expiration date. After the initial period, a Texas insurer may cancel only for reasons the Insurance Code allows, and it must give the required notice.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_551.104">Insurance Code §551.104</a></p>
-<p><strong>Example.</strong> The insured stops paying. The company ends the auto policy midterm for nonpayment and counts the statutory notice days.</p>
-<p><strong>Keywords.</strong> cancellation, midterm, nonpayment</p>
-<a id="n-40"></a>
-<h2>40. Nonrenewal</h2>
-<p><strong>Word.</strong> Nonrenewal</p>
-<p><strong>Definition.</strong> The insurer&#x27;s decision not to offer another term when the policy expires. It is not a midterm cancellation. For personal auto, Insurance Code §551.105 requires notice by the 60th day before expiration.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_551.105">Insurance Code §551.105</a></p>
-<p><strong>Example.</strong> An auto policy expires on June 30. The company that will not renew must mail notice no later than the 60th day before that date.</p>
-<p><strong>Keywords.</strong> nonrenewal, 60 days, expiration</p>
-<a id="n-41"></a>
-<h2>41. Waiver</h2>
-<p><strong>Word.</strong> Waiver</p>
-<p><strong>Definition.</strong> The intentional giving up of a known right, such as an insurer that knowingly drops a late-notice defense.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/waiver">IRMI, waiver</a></p>
-<p><strong>Example.</strong> The company knows notice was late, says it will not raise that defense, and adjusts the claim.</p>
-<p><strong>Keywords.</strong> waiver, give up a right</p>
-<a id="n-42"></a>
-<h2>42. Estoppel</h2>
-<p><strong>Word.</strong> Estoppel</p>
-<p><strong>Definition.</strong> A bar that stops a party from asserting a right because its own words or conduct led the other party to rely and to be harmed.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/estoppel">IRMI, estoppel</a></p>
-<p><strong>Example.</strong> An agent tells the insured a loss is covered. The insured relies on that and spends money. The company then tries to deny the same loss.</p>
-<p><strong>Keywords.</strong> estoppel, reliance</p>
-<a id="n-43"></a>
-<h2>43. Representation</h2>
-<p><strong>Word.</strong> Representation</p>
-<p><strong>Definition.</strong> A statement the applicant makes and believes is true. It is not a promise that must be exactly true the way a warranty is. A material misrepresentation is a false statement that would have changed the insurer&#x27;s decision.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_705.004">Insurance Code §705.004</a></p>
-<p><strong>Example.</strong> An applicant says a roof is five years old when it is twenty. The company would have declined or priced the risk differently.</p>
-<p><strong>Keywords.</strong> representation, misrepresentation, application</p>
-<a id="n-44"></a>
-<h2>44. Warranty</h2>
-<p><strong>Word.</strong> Warranty</p>
-<p><strong>Definition.</strong> A statement or promise in the insurance contract that must be strictly true. A breach can void the contract. A representation need only be substantially true.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/warranty">IRMI, warranty</a></p>
-<p><strong>Example.</strong> A policy requires a protective safeguard to be kept in place. The wording treats that promise as something that must be exactly kept.</p>
-<p><strong>Keywords.</strong> warranty, strict compliance</p>
-<a id="n-45"></a>
-<h2>45. Concealment</h2>
-<p><strong>Word.</strong> Concealment</p>
-<p><strong>Definition.</strong> Hiding a material fact that should have been disclosed. It can defeat coverage when the hidden fact would have mattered to the insurer.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/concealment">IRMI, concealment</a></p>
-<p><strong>Example.</strong> An applicant knows about a recent fire at the location and does not mention it when asked about losses.</p>
-<p><strong>Keywords.</strong> concealment, hidden fact</p>
-<a id="n-46"></a>
-<h2>46. Material misrepresentation</h2>
-<p><strong>Word.</strong> Material misrepresentation</p>
-<p><strong>Definition.</strong> A false statement of fact that would have changed whether the insurer issued the policy or the terms it offered. Insurance Code §705.004 sets when a misrepresentation in the application is a defense.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_705.004">Insurance Code §705.004</a></p>
-<p><strong>Example.</strong> The application understates the roof&#x27;s age, and the underwriter would have charged more or declined. An immaterial typo does not do that work.</p>
-<p><strong>Keywords.</strong> material misrepresentation, application, void</p>
-<a id="n-47"></a>
-<h2>47. Contract of adhesion</h2>
-<p><strong>Word.</strong> Contract of adhesion</p>
-<p><strong>Definition.</strong> A contract the insurer writes and the insured accepts as a whole. The buyer does not negotiate the sentences. Ambiguous wording is read against the drafter.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/contract-of-adhesion">IRMI, contract of adhesion</a></p>
-<p><strong>Example.</strong> The company drafted every exclusion. The buyer could take the form or leave it and did not bargain over the flood wording.</p>
-<p><strong>Keywords.</strong> adhesion, ambiguity, drafter</p>
-<a id="n-48"></a>
-<h2>48. Aleatory contract</h2>
-<p><strong>Word.</strong> Aleatory contract</p>
-<p><strong>Definition.</strong> A contract in which the dollars exchanged depend on a chance event. The insured may pay for years with no claim, or one loss may cost the insurer far more than the premium.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/aleatory-contract">IRMI, aleatory contract</a></p>
-<p><strong>Example.</strong> One policyholder pays three years of premium and has no claim. A neighbor pays one month and has a total fire loss.</p>
-<p><strong>Keywords.</strong> aleatory, chance, unequal exchange</p>
-<a id="n-49"></a>
-<h2>49. Unilateral contract</h2>
-<p><strong>Word.</strong> Unilateral contract</p>
-<p><strong>Definition.</strong> A contract in which only the insurer makes an enforceable promise to pay. The insured does not promise to keep paying future premiums. The insured simply pays to keep the contract in force.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/unilateral-contract">IRMI, unilateral contract</a></p>
-<p><strong>Example.</strong> After the policy is issued, the company is bound to pay covered losses. The customer can stop paying and walk away.</p>
-<p><strong>Keywords.</strong> unilateral, one promise</p>
-<a id="n-50"></a>
-<h2>50. Utmost good faith</h2>
-<p><strong>Word.</strong> Utmost good faith</p>
-<p><strong>Definition.</strong> The rule that each side of an insurance contract must deal honestly and disclose material facts. The older name is uberrimae fidei.</p>
-<p><strong>Cited source.</strong> <a href="https://en.wikipedia.org/wiki/Uberrimae_fidei">Wikipedia, uberrima fides</a></p>
-<p><strong>Example.</strong> An applicant hides a material fact the company could not discover, counting on the company not to ask. That breaks utmost good faith.</p>
-<p><strong>Keywords.</strong> utmost good faith, uberrimae fidei, disclosure</p>
-<a id="n-51"></a>
-<h2>51. Subrogation</h2>
-<p><strong>Word.</strong> Subrogation</p>
-<p><strong>Definition.</strong> The insurer&#x27;s right, after it pays the insured, to recover from the person who caused the loss. The insured must not spoil that right.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/subrogation">IRMI, subrogation</a></p>
-<p><strong>Example.</strong> The insurer pays its insured for a loss a negligent driver caused, then sues that driver in the insured&#x27;s place.</p>
-<p><strong>Keywords.</strong> subrogation, recovery, third party</p>
-<a id="n-52"></a>
-<h2>52. Salvage</h2>
-<p><strong>Word.</strong> Salvage</p>
-<p><strong>Definition.</strong> What is left of damaged property after a loss. If the insurer pays a total loss, it may take the salvage. If the insured keeps it, the payment is reduced by its value.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/salvage">IRMI, salvage</a></p>
-<p><strong>Example.</strong> A car is a total loss. The insurer pays the value and takes the wreck, or cuts the check if the owner keeps the wreck.</p>
-<p><strong>Keywords.</strong> salvage, total loss, wreck</p>
-<a id="n-53"></a>
-<h2>53. Appraisal</h2>
-<p><strong>Word.</strong> Appraisal</p>
-<p><strong>Definition.</strong> A policy process that sets the amount of the loss when the parties agree there is coverage and disagree about the dollars. It does not decide whether the policy covers the loss.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/appraisal">IRMI, appraisal</a></p>
-<p><strong>Example.</strong> The insured and the company agree the fire is covered and disagree about what the building is worth. They use appraisal, not a coverage trial.</p>
-<p><strong>Keywords.</strong> appraisal, amount of loss, umpire</p>
-<a id="n-54"></a>
-<h2>54. Umpire</h2>
-<p><strong>Word.</strong> Umpire</p>
-<p><strong>Definition.</strong> The third person chosen when the two appraisers cannot agree. An agreement of any two of the three sets the amount of the loss.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/appraisal">IRMI, appraisal</a></p>
-<p><strong>Example.</strong> Each side has picked an appraiser. The appraisers pick an umpire. Any two of the three can fix the dollar amount.</p>
-<p><strong>Keywords.</strong> umpire, appraisal, amount of loss</p>
-<a id="n-55"></a>
-<h2>55. Proof of loss</h2>
-<p><strong>Word.</strong> Proof of loss</p>
-<p><strong>Definition.</strong> The insured&#x27;s signed statement of when the loss happened, what caused it, who has an interest, and how much is claimed.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/proof-of-loss">IRMI, proof of loss</a></p>
-<p><strong>Example.</strong> The insurer asks for a sworn description of the fire and the amount claimed. That paper is the proof of loss, not the police report.</p>
-<p><strong>Keywords.</strong> proof of loss, sworn statement</p>
-<a id="n-56"></a>
-<h2>56. Negligence</h2>
-<p><strong>Word.</strong> Negligence</p>
-<p><strong>Definition.</strong> Failing to use the care a reasonably prudent person would use in the same situation. The usual elements are duty, breach, proximate cause, and damages.</p>
-<p><strong>Cited source.</strong> <a href="https://www.law.cornell.edu/wex/negligence">Cornell Wex, negligence</a></p>
-<p><strong>Example.</strong> A driver looks at a phone and drifts into the next lane. A careful driver in that situation would have watched the road.</p>
-<p><strong>Keywords.</strong> negligence, duty, breach, reasonable care</p>
-<a id="n-57"></a>
-<h2>57. Tort</h2>
-<p><strong>Word.</strong> Tort</p>
-<p><strong>Definition.</strong> A civil wrong, other than a breach of contract, for which the law gives a remedy. Negligence is one kind of tort.</p>
-<p><strong>Cited source.</strong> <a href="https://www.law.cornell.edu/wex/tort">Cornell Wex, tort</a></p>
-<p><strong>Example.</strong> A person is sued for a civil injury that is not a broken promise. The lawsuit is in tort.</p>
-<p><strong>Keywords.</strong> tort, civil wrong</p>
-<a id="n-58"></a>
-<h2>58. Proximate cause</h2>
-<p><strong>Word.</strong> Proximate cause</p>
-<p><strong>Definition.</strong> The cause that is both a cause in fact of the harm and a foreseeable result of the conduct. One test is whether a person of ordinary intelligence should have anticipated the danger.</p>
-<p><strong>Cited source.</strong> <a href="https://www.law.cornell.edu/wex/proximate_cause">Cornell Wex, proximate cause</a></p>
-<p><strong>Example.</strong> A jury is asked whether the harm was a foreseeable result of the conduct, not merely whether it happened later.</p>
-<p><strong>Keywords.</strong> proximate cause, foreseeability</p>
-<a id="n-59"></a>
-<h2>59. Proportionate responsibility</h2>
-<p><strong>Word.</strong> Proportionate responsibility</p>
-<p><strong>Definition.</strong> Texas&#x27;s comparative-fault rule. The claimant recovers nothing only if the claimant&#x27;s share of responsibility is greater than 50 percent. At 50 percent the claimant still recovers, reduced by that share.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._civ._practice_&amp;_remedies_code_section_33.001">Civil Practice and Remedies Code §33.001</a></p>
-<p><strong>Example.</strong> A jury finds the plaintiff 50 percent responsible. The plaintiff still recovers half. At 51 percent the plaintiff recovers nothing.</p>
-<p><strong>Keywords.</strong> proportionate responsibility, 51 percent bar, comparative</p>
-<a id="n-60"></a>
-<h2>60. Contributory negligence</h2>
-<p><strong>Word.</strong> Contributory negligence</p>
-<p><strong>Definition.</strong> The older rule that any negligence by the claimant bars all recovery. Texas does not use that rule. Texas uses proportionate responsibility.</p>
-<p><strong>Cited source.</strong> <a href="https://www.law.cornell.edu/wex/contributory_negligence">Cornell Wex, contributory negligence</a></p>
-<p><strong>Example.</strong> A note says 1 percent of fault by the plaintiff defeats the claim. That is contributory negligence, and it is not the Texas rule.</p>
-<p><strong>Keywords.</strong> contributory negligence, complete bar</p>
-<a id="n-61"></a>
-<h2>61. Assumption of risk</h2>
-<p><strong>Word.</strong> Assumption of risk</p>
-<p><strong>Definition.</strong> A defense that the claimant voluntarily and knowingly accepted a particular danger.</p>
-<p><strong>Cited source.</strong> <a href="https://www.law.cornell.edu/wex/assumption_of_risk">Cornell Wex, assumption of risk</a></p>
-<p><strong>Example.</strong> A person sees a clearly marked hazard, understands it, and chooses to proceed. The defendant raises that choice.</p>
-<p><strong>Keywords.</strong> assumption of risk, voluntary</p>
-<a id="n-62"></a>
-<h2>62. Gross negligence</h2>
-<p><strong>Word.</strong> Gross negligence</p>
-<p><strong>Definition.</strong> Under Civil Practice and Remedies Code §41.001, an act that objectively involves an extreme degree of risk, and that the actor undertakes with actual awareness and conscious indifference to the rights and safety of others.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._civ._practice_&amp;_remedies_code_section_41.001">Civil Practice and Remedies Code §41.001</a></p>
-<p><strong>Example.</strong> A defendant sees an extreme risk of serious harm, knows it, and goes ahead anyway with conscious indifference. Ordinary carelessness is not enough.</p>
-<p><strong>Keywords.</strong> gross negligence, conscious indifference, exemplary damages</p>
-<a id="n-63"></a>
-<h2>63. Vicarious liability</h2>
-<p><strong>Word.</strong> Vicarious liability</p>
-<p><strong>Definition.</strong> Responsibility for someone else&#x27;s tort, such as an employer for an employee&#x27;s negligence in the scope of the job.</p>
-<p><strong>Cited source.</strong> <a href="https://www.law.cornell.edu/wex/vicarious_liability">Cornell Wex, vicarious liability</a></p>
-<p><strong>Example.</strong> An employee negligently injures a customer while doing the job. The employer is sued for that employee&#x27;s conduct.</p>
-<p><strong>Keywords.</strong> vicarious liability, respondeat superior, employer</p>
-<a id="n-64"></a>
-<h2>64. Compensatory damages</h2>
-<p><strong>Word.</strong> Compensatory damages</p>
-<p><strong>Definition.</strong> Damages that compensate. Under §41.001 they are economic damages plus noneconomic damages, and they do not include exemplary damages.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._civ._practice_&amp;_remedies_code_section_41.001">Civil Practice and Remedies Code §41.001</a></p>
-<p><strong>Example.</strong> A claimant wants medical bills, lost wages, and pain and suffering. Those are compensatory. A sum meant only to punish is not.</p>
-<p><strong>Keywords.</strong> compensatory damages, actual damages</p>
-<a id="n-65"></a>
-<h2>65. Economic damages</h2>
-<p><strong>Word.</strong> Economic damages</p>
-<p><strong>Definition.</strong> Compensatory damages for actual pecuniary loss, such as medical bills and lost wages. Section 41.001 says they do not include exemplary or noneconomic damages.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._civ._practice_&amp;_remedies_code_section_41.001">Civil Practice and Remedies Code §41.001</a></p>
-<p><strong>Example.</strong> Hospital invoices and a record of missed paychecks are economic damages. Pain is not.</p>
-<p><strong>Keywords.</strong> economic damages, special damages, pecuniary</p>
-<a id="n-66"></a>
-<h2>66. Exemplary damages</h2>
-<p><strong>Word.</strong> Exemplary damages</p>
-<p><strong>Definition.</strong> Damages awarded to punish, not to compensate. Section 41.001 says exemplary damages include punitive damages and are neither economic nor noneconomic.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._civ._practice_&amp;_remedies_code_section_41.001">Civil Practice and Remedies Code §41.001</a></p>
-<p><strong>Example.</strong> A jury is asked for an extra sum whose only purpose is punishment, on top of the amount that pays the victim&#x27;s losses.</p>
-<p><strong>Keywords.</strong> exemplary damages, punitive damages</p>
-<a id="n-67"></a>
-<h2>67. Bodily injury</h2>
-<p><strong>Word.</strong> Bodily injury</p>
-<p><strong>Definition.</strong> Physical harm to a person, including sickness or disease, and often death, as the policy defines the term. It is not damage to a building or a car.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/bodily-injury">IRMI, bodily injury</a></p>
-<p><strong>Example.</strong> A guest breaks an arm. The claim is bodily injury. A dented fender in the same visit is property damage.</p>
-<p><strong>Keywords.</strong> bodily injury, BI, sickness</p>
-<a id="n-68"></a>
-<h2>68. Occurrence</h2>
-<p><strong>Word.</strong> Occurrence</p>
-<p><strong>Definition.</strong> In the commercial general liability form, an accident, including continuous or repeated exposure to substantially the same harmful conditions.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/occurrence">IRMI, occurrence</a></p>
-<p><strong>Example.</strong> People are hurt over several weeks by the same ongoing exposure. The claim is not one sudden blow, and the occurrence definition can still reach it.</p>
-<p><strong>Keywords.</strong> occurrence, accident, continuous exposure</p>
-<a id="n-69"></a>
-<h2>69. Claims-made policy</h2>
-<p><strong>Word.</strong> Claims-made policy</p>
-<p><strong>Definition.</strong> A liability policy that responds to a claim first made during the policy period. An occurrence policy instead looks at when the injury happened.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/claims-made-policy">IRMI, claims-made policy</a></p>
-<p><strong>Example.</strong> An injury happens in 2022. The claim is first made in 2024. A claims-made policy looks at 2024. An occurrence policy looks at 2022.</p>
-<p><strong>Keywords.</strong> claims-made, trigger, occurrence</p>
-<a id="n-70"></a>
-<h2>70. Retroactive date</h2>
-<p><strong>Word.</strong> Retroactive date</p>
-<p><strong>Definition.</strong> On a claims-made policy, the earliest date an injury may occur and still be covered. Injury before that date is not covered even if the claim is made later.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/retroactive-date">IRMI, retroactive date</a></p>
-<p><strong>Example.</strong> The retroactive date is January 1, 2020. The injury happened in 2019 and the claim is made in 2024. The claims-made policy does not cover it.</p>
-<p><strong>Keywords.</strong> retroactive date, prior acts, claims-made</p>
-<a id="n-71"></a>
-<h2>71. Extended reporting period</h2>
-<p><strong>Word.</strong> Extended reporting period</p>
-<p><strong>Definition.</strong> A tail that lets the insured report a claim after a claims-made policy ends, for injury that occurred after the retroactive date and before the policy ended.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/extended-reporting-period">IRMI, extended reporting period</a></p>
-<p><strong>Example.</strong> A claims-made policy expires. Six months later a claim arrives for an injury during the policy. The tail is what can still pick it up.</p>
-<p><strong>Keywords.</strong> extended reporting period, tail, ERP</p>
-<a id="n-72"></a>
-<h2>72. Supplementary payments</h2>
-<p><strong>Word.</strong> Supplementary payments</p>
-<p><strong>Definition.</strong> Amounts the liability policy pays in addition to the limit, such as defense costs and, on the current CGL form, loss of earnings up to $250 a day when the insurer asks the insured to attend.</p>
-<p><strong>Cited source.</strong> <a href="https://venueliability.com/Includes/MenueItems/USSIC%20Specimen%20Form.pdf">ISO CG 00 01 specimen</a></p>
-<p><strong>Example.</strong> The insurer asks the insured to attend four days of trial. Lost wages are $1,600. The form pays $250 a day, so $1,000, on top of the limit.</p>
-<p><strong>Keywords.</strong> supplementary payments, defense, 250 a day</p>
-<a id="n-73"></a>
-<h2>73. Aggregate limit</h2>
-<p><strong>Word.</strong> Aggregate limit</p>
-<p><strong>Definition.</strong> The most a liability policy will pay for all covered claims in the policy period. A CGL has a general aggregate and a separate products-completed operations aggregate.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/articles/expert-commentary/how-the-limits-apply-in-the-cgl-policy">IRMI, how the CGL limits apply</a></p>
-<p><strong>Example.</strong> Premises claims use up the general aggregate. A products claim draws on the other aggregate and does not reduce the first one.</p>
-<p><strong>Keywords.</strong> aggregate, products-completed operations, policy period</p>
-<a id="n-74"></a>
-<h2>74. Self-insured retention</h2>
-<p><strong>Word.</strong> Self-insured retention</p>
-<p><strong>Definition.</strong> The layer the insured pays on a loss before an umbrella or excess policy responds, often when underlying insurance does not cover that loss. There is no single Texas dollar amount for it.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/self-insured-retention">IRMI, self-insured retention</a></p>
-<p><strong>Example.</strong> An umbrella has no underlying policy for a particular claim. The insured pays the first layer, and the umbrella pays above that.</p>
-<p><strong>Keywords.</strong> self-insured retention, SIR, umbrella</p>
-<a id="n-75"></a>
-<h2>75. Umbrella liability policy</h2>
-<p><strong>Word.</strong> Umbrella liability policy</p>
-<p><strong>Definition.</strong> A policy that pays above scheduled underlying limits and can drop down, subject to a retention, when the underlying insurance does not cover the loss.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/umbrella-liability-policy">IRMI, umbrella liability policy</a></p>
-<p><strong>Example.</strong> A liability loss is larger than the CGL limit. A second policy scheduled above that limit pays the rest, up to its own limit.</p>
-<p><strong>Keywords.</strong> umbrella, excess, drop down</p>
-<a id="n-76"></a>
-<h2>76. Personal injury protection</h2>
-<p><strong>Word.</strong> Personal injury protection</p>
-<p><strong>Definition.</strong> Texas auto coverage that pays medical expenses and a percentage of lost income regardless of fault. It must be offered and can be rejected only in writing.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_1952.152">Insurance Code §1952.152</a></p>
-<p><strong>Example.</strong> An insured misses work and has medical bills after a crash that was not the insured&#x27;s fault. PIP can pay both. Medical payments do not replace income.</p>
-<p><strong>Keywords.</strong> PIP, no fault, lost income, rejection</p>
-<a id="n-77"></a>
-<h2>77. Uninsured motorist coverage</h2>
-<p><strong>Word.</strong> Uninsured motorist coverage</p>
-<p><strong>Definition.</strong> Coverage for the insured&#x27;s injuries, and property damage when it is purchased, caused by a driver with no liability insurance, not enough insurance, or an insurer that is insolvent.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_1952.101">Insurance Code §1952.101</a></p>
-<p><strong>Example.</strong> The at-fault driver&#x27;s insurer is insolvent before it pays. The insured looks to uninsured-motorist coverage. A spoken refusal of that coverage is not a valid rejection.</p>
-<p><strong>Keywords.</strong> uninsured motorist, UM, UIM, insolvent</p>
-<a id="n-78"></a>
-<h2>78. Collision</h2>
-<p><strong>Word.</strong> Collision</p>
-<p><strong>Definition.</strong> Coverage for the insured&#x27;s own auto when it hits another vehicle or object. It is subject to a deductible. It is not the coverage that pays the other driver&#x27;s injuries.</p>
-<p><strong>Cited source.</strong> <a href="https://taipa.org/wp-content/uploads/TEXAS-PERSONAL-AUTO-POLICY.pdf">Texas personal auto policy, TAIPA copy</a></p>
-<p><strong>Example.</strong> The insured hits a guardrail. The damage is to the insured&#x27;s own car. Collision, not liability, is the part that responds.</p>
-<p><strong>Keywords.</strong> collision, deductible, own auto</p>
-<a id="n-79"></a>
-<h2>79. Comprehensive coverage</h2>
-<p><strong>Word.</strong> Comprehensive coverage</p>
-<p><strong>Definition.</strong> Other-than-collision coverage for the insured&#x27;s own auto: theft, fire, vandalism, glass, and an animal strike. A stolen car is this coverage, not collision.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/pubs/consumer/cb020.html">TDI auto insurance guide</a></p>
-<p><strong>Example.</strong> A deer runs into the car. The loss is comprehensive. A stolen car that is not recovered is the same coverage.</p>
-<p><strong>Keywords.</strong> comprehensive, other than collision, theft, animal</p>
-<a id="n-80"></a>
-<h2>80. Split limits</h2>
-<p><strong>Word.</strong> Split limits</p>
-<p><strong>Definition.</strong> Three liability numbers: bodily injury for one person, bodily injury for one accident, and property damage for one accident. Texas minimum financial responsibility is 30/60/25.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._transp._code_section_601.072">Transportation Code §601.072</a></p>
-<p><strong>Example.</strong> A policy shows 30/60/25. One person&#x27;s injury claim is cut at $30,000. All injury claims together are cut at $60,000. Property damage is cut at $25,000.</p>
-<p><strong>Keywords.</strong> split limits, 30/60/25, per person</p>
-<a id="n-81"></a>
-<h2>81. Combined single limit</h2>
-<p><strong>Word.</strong> Combined single limit</p>
-<p><strong>Definition.</strong> One liability amount that applies to bodily injury and property damage from one accident together, instead of three split numbers.</p>
-<p><strong>Cited source.</strong> <a href="https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm">California DOI commercial guide</a></p>
-<p><strong>Example.</strong> A business auto quote shows $1,000,000 as one number for all injury and damage from one crash. That guide&#x27;s description is general. It is not a Texas minimum.</p>
-<p><strong>Keywords.</strong> combined single limit, CSL</p>
-<a id="n-82"></a>
-<h2>82. Named insured</h2>
-<p><strong>Word.</strong> Named insured</p>
-<p><strong>Definition.</strong> The person or organization listed on the declarations. In the personal auto policy, &#x27;you&#x27; and &#x27;your&#x27; mean that person.</p>
-<p><strong>Cited source.</strong> <a href="https://taipa.org/wp-content/uploads/TEXAS-PERSONAL-AUTO-POLICY.pdf">Texas personal auto policy, TAIPA copy</a></p>
-<p><strong>Example.</strong> The declarations name one person. The form&#x27;s word &#x27;you&#x27; points at that person, not at every permissive driver.</p>
-<p><strong>Keywords.</strong> named insured, you, your</p>
-<a id="n-83"></a>
-<h2>83. Additional living expense</h2>
-<p><strong>Word.</strong> Additional living expense</p>
-<p><strong>Definition.</strong> The extra cost to live elsewhere while a residence is being repaired after a covered loss. It is the increase over normal living costs, and the policy caps it.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary</a></p>
-<p><strong>Example.</strong> A family cannot sleep in the house after a covered fire and rents a temporary place. The coverage pays the increase, not the mortgage.</p>
-<p><strong>Keywords.</strong> additional living expense, ALE, loss of use</p>
-<a id="n-84"></a>
-<h2>84. Vacancy</h2>
-<p><strong>Word.</strong> Vacancy</p>
-<p><strong>Definition.</strong> A building that lacks the people or contents needed for its customary use. After a stated number of days, often 60, vandalism and some other perils drop off. TDI says liability coverage often stays.</p>
-<p><strong>Cited source.</strong> <a href="https://www.tdi.texas.gov/pubs/consumer/cb025.html">TDI home insurance guide</a></p>
-<p><strong>Example.</strong> A house has been empty for 70 days and vandals break in. Property coverage for that vandalism is gone. A later visitor&#x27;s injury is a separate liability question.</p>
-<p><strong>Keywords.</strong> vacancy, 60 days, vandalism</p>
-<a id="n-85"></a>
-<h2>85. Business income</h2>
-<p><strong>Word.</strong> Business income</p>
-<p><strong>Definition.</strong> Coverage for lost income when a covered cause of loss physically damages property at the described premises and operations are suspended.</p>
-<p><strong>Cited source.</strong> <a href="https://www.iiat.org/uploads/files/general/InfoCentral/Commercial-Property/cp0030.pdf">ISO CP 00 30 specimen</a></p>
-<p><strong>Example.</strong> A covered fire closes a store. Lost sales from that shutdown can be business income. A drop in sales from a rumor, with no physical damage, is not.</p>
-<p><strong>Keywords.</strong> business income, business interruption, suspension</p>
-<a id="n-86"></a>
-<h2>86. Extra expense</h2>
-<p><strong>Word.</strong> Extra expense</p>
-<p><strong>Definition.</strong> The added cost to keep operating after a covered loss, such as rent for a temporary location. It is not the lost profit itself.</p>
-<p><strong>Cited source.</strong> <a href="https://www.iiat.org/uploads/files/general/InfoCentral/Commercial-Property/cp0030.pdf">ISO CP 00 30 specimen</a></p>
-<p><strong>Example.</strong> A shop rents a temporary space so it can stay open after a covered fire. Extra expense pays that added rent.</p>
-<p><strong>Keywords.</strong> extra expense, temporary location</p>
-<a id="n-87"></a>
-<h2>87. Premium audit</h2>
-<p><strong>Word.</strong> Premium audit</p>
-<p><strong>Definition.</strong> An examination of the insured&#x27;s books and records to compute the final premium. It is not a walk-through of the premises. Inspection is a different condition.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/premium-audit">IRMI, premium audit</a></p>
-<p><strong>Example.</strong> At the end of the year the insurer asks for payroll records to adjust a liability premium. That request is the audit.</p>
-<p><strong>Keywords.</strong> premium audit, books and records, payroll</p>
-<a id="n-88"></a>
-<h2>88. Admitted insurer</h2>
-<p><strong>Word.</strong> Admitted insurer</p>
-<p><strong>Definition.</strong> An insurer that holds a certificate of authority to transact insurance in Texas. A non-admitted insurer does not.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/admitted-insurer">IRMI, admitted insurer</a></p>
-<p><strong>Example.</strong> One company has a Texas certificate of authority. Another does not, and a surplus-lines agent is the regulated way to reach it.</p>
-<p><strong>Keywords.</strong> admitted, authorized, certificate of authority</p>
-<a id="n-89"></a>
-<h2>89. Surplus lines</h2>
-<p><strong>Word.</strong> Surplus lines</p>
-<p><strong>Definition.</strong> Coverage placed with an eligible non-admitted insurer through a licensed surplus-lines agent when admitted insurers will not write it. Those policies are not backed by the Texas guaranty association.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_981.002">Insurance Code §981.002</a></p>
-<p><strong>Example.</strong> An unusual risk is declined by admitted companies. A licensed surplus-lines agent places it with an eligible non-admitted insurer.</p>
-<p><strong>Keywords.</strong> surplus lines, non-admitted, stamping office</p>
-<a id="n-90"></a>
-<h2>90. Domestic insurer</h2>
-<p><strong>Word.</strong> Domestic insurer</p>
-<p><strong>Definition.</strong> An insurer organized under Texas law. Its home state is Texas.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/domestic-insurer">IRMI, domestic insurer</a></p>
-<p><strong>Example.</strong> A company chartered in Texas and writing business here is domestic. A company chartered in Ohio is not.</p>
-<p><strong>Keywords.</strong> domestic insurer, Texas charter</p>
-<a id="n-91"></a>
-<h2>91. Foreign insurer</h2>
-<p><strong>Word.</strong> Foreign insurer</p>
-<p><strong>Definition.</strong> An insurer organized under the laws of another U.S. state and admitted in Texas. It is not a company chartered in another country.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/foreign-insurer">IRMI, foreign insurer</a></p>
-<p><strong>Example.</strong> A company chartered in Ohio and licensed in Texas is a foreign insurer.</p>
-<p><strong>Keywords.</strong> foreign insurer, another state</p>
-<a id="n-92"></a>
-<h2>92. Alien insurer</h2>
-<p><strong>Word.</strong> Alien insurer</p>
-<p><strong>Definition.</strong> An insurer organized under the laws of a country other than the United States.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/alien-insurer">IRMI, alien insurer</a></p>
-<p><strong>Example.</strong> A company chartered in another country and admitted in Texas is an alien insurer. A company chartered in Ohio is foreign, not alien.</p>
-<p><strong>Keywords.</strong> alien insurer, another country</p>
-<a id="n-93"></a>
-<h2>93. Reinsurance</h2>
-<p><strong>Word.</strong> Reinsurance</p>
-<p><strong>Definition.</strong> Insurance bought by an insurer. The ceding company pays a premium so a reinsurer takes part of the risk.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/reinsurance">IRMI, reinsurance</a></p>
-<p><strong>Example.</strong> A primary company keeps part of a large property risk and pays another company to take the rest. The buyer of that protection is the ceding company.</p>
-<p><strong>Keywords.</strong> reinsurance, ceding company, reinsurer</p>
-<a id="n-94"></a>
-<h2>94. Twisting</h2>
-<p><strong>Word.</strong> Twisting</p>
-<p><strong>Definition.</strong> Misrepresenting a policy, or making an incomplete comparison, to push a person to drop existing insurance and buy a new policy.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/twisting">IRMI, twisting</a></p>
-<p><strong>Example.</strong> An agent talks a customer into dropping a sound policy by misstating what the new policy covers.</p>
-<p><strong>Keywords.</strong> twisting, replacement, misrepresentation</p>
-<a id="n-95"></a>
-<h2>95. Rebating</h2>
-<p><strong>Word.</strong> Rebating</p>
-<p><strong>Definition.</strong> Giving part of the premium or the commission, or something else of value, as an inducement to buy the policy, when the statute does not allow it.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/rebating">IRMI, rebating</a></p>
-<p><strong>Example.</strong> An agent offers to hand the buyer part of the commission if the buyer purchases the policy.</p>
-<p><strong>Keywords.</strong> rebating, inducement, commission</p>
-<a id="n-96"></a>
-<h2>96. Reservation of rights</h2>
-<p><strong>Word.</strong> Reservation of rights</p>
-<p><strong>Definition.</strong> A letter in which the insurer investigates or defends while telling the insured which coverage questions remain open. Insurance Code §541.060 treats the failure to affirm, deny, or reserve rights within a reasonable time as an unfair practice.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_541.060">Insurance Code §541.060</a></p>
-<p><strong>Example.</strong> The company is not ready to accept or deny coverage. It sends a letter that preserves its defenses while it keeps investigating.</p>
-<p><strong>Keywords.</strong> reservation of rights, coverage question</p>
-<a id="n-97"></a>
-<h2>97. Average weekly wage</h2>
-<p><strong>Word.</strong> Average weekly wage</p>
-<p><strong>Definition.</strong> For Texas workers&#x27; compensation, the wages earned in the 13 consecutive weeks immediately before the injury, divided by 13, when the employee worked those weeks.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.041">Labor Code §408.041</a></p>
-<p><strong>Example.</strong> Wages in the 13 weeks before the injury total $15,600. The average weekly wage is $1,200. A 12-week average is not the statute.</p>
-<p><strong>Keywords.</strong> average weekly wage, AWW, 13 weeks</p>
-<a id="n-98"></a>
-<h2>98. Temporary income benefits</h2>
-<p><strong>Word.</strong> Temporary income benefits</p>
-<p><strong>Definition.</strong> Weekly workers&#x27; compensation benefits for disability before maximum medical improvement. The usual amount is 70 percent of the wage loss. For the first 26 weeks it is 75 percent if the employee earns less than $10 an hour.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.103">Labor Code §408.103</a></p>
-<p><strong>Example.</strong> Average weekly wage is $1,000 and there are no wages after the injury. The employee earned more than $10 an hour. The weekly benefit is $700, before the statutory cap.</p>
-<p><strong>Keywords.</strong> temporary income benefits, TIBs, 70 percent</p>
-<a id="n-99"></a>
-<h2>99. Impairment income benefits</h2>
-<p><strong>Word.</strong> Impairment income benefits</p>
-<p><strong>Definition.</strong> Benefits that start the day after maximum medical improvement. The weekly amount is 70 percent of the average weekly wage. They last three weeks for each percentage point of impairment.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.126">Labor Code §408.126</a></p>
-<p><strong>Example.</strong> The average weekly wage is $1,000 and the rating is 10 percent. The weekly benefit is $700 and it is paid for 30 weeks.</p>
-<p><strong>Keywords.</strong> impairment income benefits, IIBs, impairment rating</p>
-<a id="n-100"></a>
-<h2>100. Supplemental income benefits</h2>
-<p><strong>Word.</strong> Supplemental income benefits</p>
-<p><strong>Definition.</strong> Benefits after impairment income benefits, for an employee with an impairment rating of at least 15 percent who meets the wage and work-search tests. The weekly amount is 80 percent of the gap between 80 percent of the average weekly wage and wages actually earned.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.144">Labor Code §408.144</a></p>
-<p><strong>Example.</strong> Average weekly wage is $1,000 and the employee earned $200 that week. The benefit is 80 percent of $600, which is $480.</p>
-<p><strong>Keywords.</strong> supplemental income benefits, SIBs, 15 percent</p>
-<a id="n-101"></a>
-<h2>101. Lifetime income benefits</h2>
-<p><strong>Word.</strong> Lifetime income benefits</p>
-<p><strong>Definition.</strong> Benefits paid until death for the catastrophic injuries listed in Labor Code §408.161. The weekly amount starts at 75 percent of the average weekly wage and then rises 3 percent a year.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.161">Labor Code §408.161</a></p>
-<p><strong>Example.</strong> A worker loses both hands in a compensable injury. Lifetime income benefits can continue until death, starting at 75 percent of the average weekly wage.</p>
-<p><strong>Keywords.</strong> lifetime income benefits, LIBs, catastrophic</p>
-<a id="n-102"></a>
-<h2>102. Maximum medical improvement</h2>
-<p><strong>Word.</strong> Maximum medical improvement</p>
-<p><strong>Definition.</strong> The earlier of the point at which further material recovery can no longer reasonably be expected, or 104 weeks after income benefits began. Impairment income benefits start the day after this date.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_401.011">Labor Code §401.011</a></p>
-<p><strong>Example.</strong> A doctor decides the injury will not materially improve further. Temporary income benefits stop, and impairment income benefits can start the next day.</p>
-<p><strong>Keywords.</strong> maximum medical improvement, MMI, 104 weeks</p>
-<a id="n-103"></a>
-<h2>103. Exclusive remedy</h2>
-<p><strong>Word.</strong> Exclusive remedy</p>
-<p><strong>Definition.</strong> For a subscribing employer, workers&#x27; compensation is the employee&#x27;s only claim against the employer for a work injury, with a narrow exception for exemplary damages in a death caused by an intentional act or gross negligence.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.001">Labor Code §408.001</a></p>
-<p><strong>Example.</strong> An employee of a subscriber is hurt on the job and tries to sue the employer in ordinary negligence for the same injury. The act is the exclusive remedy.</p>
-<p><strong>Keywords.</strong> exclusive remedy, subscriber, employer</p>
-<a id="n-104"></a>
-<h2>104. Subsequent Injury Fund</h2>
-<p><strong>Word.</strong> Subsequent Injury Fund</p>
-<p><strong>Definition.</strong> A Labor Code fund that pays certain benefits, including death benefits when no eligible beneficiary survives.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_403.006">Labor Code §403.006</a></p>
-<p><strong>Example.</strong> An employee dies with no eligible beneficiary. The death benefits are paid to the Subsequent Injury Fund, not to the employer.</p>
-<p><strong>Keywords.</strong> Subsequent Injury Fund, no beneficiary</p>
-<a id="n-105"></a>
-<h2>105. Surety</h2>
-<p><strong>Word.</strong> Surety</p>
-<p><strong>Definition.</strong> The party that guarantees the principal&#x27;s promise to the obligee. A surety bond has three parties. It is not a two-party insurance policy.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/surety-bond">IRMI, surety bond</a></p>
-<p><strong>Example.</strong> A bonding company promises the project owner that it will answer if the contractor does not perform. The bonding company is the surety.</p>
-<p><strong>Keywords.</strong> surety, bond, three parties</p>
-<a id="n-106"></a>
-<h2>106. Principal</h2>
-<p><strong>Word.</strong> Principal</p>
-<p><strong>Definition.</strong> On a bond, the party who promises to do the work or pay the obligation. On a construction bond, that is the contractor.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/principal">IRMI, principal</a></p>
-<p><strong>Example.</strong> The contractor promises to finish the building. The owner is protected. The contractor is the principal.</p>
-<p><strong>Keywords.</strong> principal, contractor, obligor</p>
-<a id="n-107"></a>
-<h2>107. Obligee</h2>
-<p><strong>Word.</strong> Obligee</p>
-<p><strong>Definition.</strong> On a bond, the party who is protected if the principal does not perform. On a performance bond, that is the project owner.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/obligee">IRMI, obligee</a></p>
-<p><strong>Example.</strong> The city that hired the contractor is paid if the contractor walks off. The city is the obligee.</p>
-<p><strong>Keywords.</strong> obligee, owner, protected party</p>
-<a id="n-108"></a>
-<h2>108. Performance bond</h2>
-<p><strong>Word.</strong> Performance bond</p>
-<p><strong>Definition.</strong> A bond that assures the owner the contractor will complete the work according to the contract. On many Texas public works, it is required when the contract is over $100,000.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._gov&#x27;t_code_section_2253.021">Government Code §2253.021</a></p>
-<p><strong>Example.</strong> A contractor starts a public building and then abandons it. The owner looks to the performance bond.</p>
-<p><strong>Keywords.</strong> performance bond, completion, public works</p>
-<a id="n-109"></a>
-<h2>109. Payment bond</h2>
-<p><strong>Word.</strong> Payment bond</p>
-<p><strong>Definition.</strong> A bond that assures the contractor will pay subcontractors, laborers, and suppliers. On a non-municipal Texas public work over $25,000, the statute requires one.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._gov&#x27;t_code_section_2253.021">Government Code §2253.021</a></p>
-<p><strong>Example.</strong> A subcontractor on a $40,000 non-municipal public job is unpaid. The payment bond is the statute&#x27;s required protection at that amount.</p>
-<p><strong>Keywords.</strong> payment bond, subcontractors, public works</p>
-<a id="n-110"></a>
-<h2>110. Burglary</h2>
-<p><strong>Word.</strong> Burglary</p>
-<p><strong>Definition.</strong> Under Penal Code §30.02, entering a building not then open to the public, without consent, with intent to commit a felony, theft, or an assault. A closed store entered overnight fits.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._penal_code_section_30.02">Penal Code §30.02</a></p>
-<p><strong>Example.</strong> Someone breaks into a jewelry store at night, when it is closed, and takes watches. That is burglary, not a daytime snatch from a person.</p>
-<p><strong>Keywords.</strong> burglary, breaking and entering, closed premises</p>
-<a id="n-111"></a>
-<h2>111. Robbery</h2>
-<p><strong>Word.</strong> Robbery</p>
-<p><strong>Definition.</strong> Under Penal Code §29.02, theft plus assault, or placing another in fear of imminent bodily injury, in the course of committing theft.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._penal_code_section_29.02">Penal Code §29.02</a></p>
-<p><strong>Example.</strong> A person points a gun at a cashier and takes the day&#x27;s receipts. People are present and threatened. That is robbery.</p>
-<p><strong>Keywords.</strong> robbery, theft by threat</p>
-<a id="n-112"></a>
-<h2>112. Theft</h2>
-<p><strong>Word.</strong> Theft</p>
-<p><strong>Definition.</strong> Under Penal Code §31.03, unlawfully appropriating property with intent to deprive the owner. Section 31.02 folds older taking offenses into theft.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._penal_code_section_31.03">Penal Code §31.03</a></p>
-<p><strong>Example.</strong> A person takes property without consent and means to keep it. No one is threatened and no closed building is broken into.</p>
-<p><strong>Keywords.</strong> theft, appropriation, deprive</p>
-<a id="n-113"></a>
-<h2>113. Flood</h2>
-<p><strong>Word.</strong> Flood</p>
-<p><strong>Definition.</strong> Under the National Flood Insurance Program, a general and temporary inundation of two or more properties, or of one property plus the street, from overflow or unusual runoff. A homeowners policy does not cover it. A single burst washing-machine hose is not this flood.</p>
-<p><strong>Cited source.</strong> <a href="https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/appendix-Appendix%20A(1">NFIP, 44 CFR 61 Appendix A(1)</a>%20to%20Part%2061)</p>
-<p><strong>Example.</strong> River water covers the insured building and the property next door. That can be a flood. Water from a broken supply line in one laundry room is not.</p>
-<p><strong>Keywords.</strong> flood, NFIP, homeowners exclusion</p>
-<a id="n-114"></a>
-<h2>114. Friendly fire</h2>
-<p><strong>Word.</strong> Friendly fire</p>
-<p><strong>Definition.</strong> A fire that stays where it is supposed to be, such as a fire in a fireplace. Damage from a fire that stays in bounds is not the hostile fire a fire policy covers.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/friendly-fire">IRMI, friendly fire</a></p>
-<p><strong>Example.</strong> A log burns inside a fireplace and never leaves it. Soot from that contained fire is a friendly-fire question.</p>
-<p><strong>Keywords.</strong> friendly fire, fireplace</p>
-<a id="n-115"></a>
-<h2>115. Hostile fire</h2>
-<p><strong>Word.</strong> Hostile fire</p>
-<p><strong>Definition.</strong> A fire that escapes its intended place or becomes uncontrollable. Standard fire coverage is aimed at hostile fire.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/hostile-fire">IRMI, hostile fire</a></p>
-<p><strong>Example.</strong> A fireplace fire jumps the hearth and burns the room. That escaped fire is hostile.</p>
-<p><strong>Keywords.</strong> hostile fire, escaped fire</p>
-<a id="n-116"></a>
-<h2>116. Insurable risk</h2>
-<p><strong>Word.</strong> Insurable risk</p>
-<p><strong>Definition.</strong> A risk an insurer can price: generally accidental, definite, and measurable, with enough similar exposures to predict losses. An intentional loss is not insurable.</p>
-<p><strong>Cited source.</strong> <a href="https://www.mikeruss.org/onlinecourses/pdfs/1.pdf">Mike Russ prelicensing text, chapter 1 (general-concept only)</a></p>
-<p><strong>Example.</strong> An insurer will price accidental fires across many similar buildings. It will not price a loss the insured plans to cause. The textbook is a California course, not Texas law.</p>
-<p><strong>Keywords.</strong> insurable risk, accidental, predictable</p>
-<a id="n-117"></a>
-<h2>117. Loss ratio</h2>
-<p><strong>Word.</strong> Loss ratio</p>
-<p><strong>Definition.</strong> Incurred losses and loss-adjustment expense divided by earned premium, expressed as a percentage.</p>
-<p><strong>Cited source.</strong> <a href="https://www.irmi.com/term/insurance-definitions/loss-ratio">IRMI, loss ratio</a></p>
-<p><strong>Example.</strong> A company compares what it paid and reserved for claims with the premium it earned in the same period. That percentage is the loss ratio.</p>
-<p><strong>Keywords.</strong> loss ratio, incurred losses, earned premium</p>
-<a id="n-118"></a>
-<h2>118. Guaranty association</h2>
-<p><strong>Word.</strong> Guaranty association</p>
-<p><strong>Definition.</strong> The Texas Property and Casualty Insurance Guaranty Association pays covered claims of insolvent member insurers, within statutory caps: unearned premium up to $25,000, other covered claims up to $300,000, and workers&#x27; compensation in full.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_462.213">Insurance Code §462.213</a></p>
-<p><strong>Example.</strong> An admitted insurer fails. A policyholder&#x27;s unearned premium and a separate workers&#x27; compensation claim are presented to the association. Surplus-lines policies are not in this fund.</p>
-<p><strong>Keywords.</strong> guaranty association, insolvency, TPCIGA</p>
-<a id="n-119"></a>
-<h2>119. Claimant</h2>
-<p><strong>Word.</strong> Claimant</p>
-<p><strong>Definition.</strong> A person who asserts a right to be paid. For the prompt-payment statute, Insurance Code §542.051 defines a claimant as a person making a claim.</p>
-<p><strong>Cited source.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_542.051">Insurance Code §542.051</a></p>
-<p><strong>Example.</strong> A person submits a demand for policy benefits. That person is the claimant. The company is not.</p>
-<p><strong>Keywords.</strong> claimant, claim, prompt payment</p>
-<a id="n-120"></a>
-<h2>120. Bailee</h2>
-<p><strong>Word.</strong> Bailee</p>
-<p><strong>Definition.</strong> A person who holds someone else&#x27;s property. A no-benefit-to-bailee condition says a paid custodian does not get the benefit of the owner&#x27;s insurance.</p>
-<p><strong>Cited source.</strong> <a href="https://www.iiat.org/uploads/files/general/InfoCentral/Homeowners/ho0003.pdf">ISO HO 00 03 specimen</a></p>
-<p><strong>Example.</strong> A storage company that was paid to hold the insured&#x27;s goods tries to collect under the insured&#x27;s homeowners policy after a warehouse fire. The bailee condition is the obstacle.</p>
-<p><strong>Keywords.</strong> bailee, no benefit to bailee, custody</p>
-<h1>Part B. Packaged calculators</h1>
-<p>These are entries 121–140 of the combined study index. Vocabulary entries 1–120 are in <a href="INDEX.md">INDEX.md</a> when that file is present. Each formula is in a fenced block so it can be copied as a unit.</p>
-<p>Rules below are the ones stated in the linked statute, regulation, or glossary. Where a form or an insurer&#x27;s table supplies a number the public source does not fix, the entry says so instead of inventing a figure.</p>
-<a id="n-121"></a>
-<h2>121. Coinsurance penalty</h2>
-<p><strong>Name.</strong> Coinsurance penalty</p>
-<p><strong>Common name.</strong> Did-not-insure-to-value penalty; the 80% clause</p>
-<p><strong>Keywords.</strong> coinsurance, insurance to value, penalty, limit, deductible, property</p>
-<p><strong>Article.</strong> <a href="https://www.irmi.com/term/insurance-definitions/coinsurance">IRMI, coinsurance provision</a></p>
-<p><strong>Calculation.</strong> IRMI states the insured recovers no more than the loss multiplied by (insurance carried ÷ insurance required), less the deductible. Insurance required is the property&#x27;s value on the date of loss multiplied by the coinsurance percentage. The unpaid part of the loss is the coinsurance penalty. Many commercial forms use 80 percent. If carried insurance is at least the required amount, the ratio is not a penalty: pay the loss minus the deductible, up to the limit.</p>
-<div class="calc"><pre><code>insurance_required = value_on_date_of_loss * coinsurance_percent
-ratio = min(1, insurance_carried / insurance_required)
-recovery_before_deductible = loss * ratio
-payment = max(0, recovery_before_deductible - deductible)
-payment = min(payment, insurance_carried)
-penalty = loss - payment - deductible   # the part the ratio took away, when ratio &lt; 1</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Value $500,000, 80 percent clause, limit $300,000, loss $40,000, deductible $1,000.</p>
-<div class="calc"><pre><code>insurance_required = 500000 * 0.80 = 400000
-ratio = 300000 / 400000 = 0.75
-recovery_before_deductible = 40000 * 0.75 = 30000
-payment = 30000 - 1000 = 29000</code></pre><button type="button" class="copy">Copy</button></div>
-<p>The penalty is the $10,000 the ratio removed ($40,000 − $30,000). The insured also pays the $1,000 deductible.</p>
-<p>A specific form can apply the deductible before the ratio. Read that form&#x27;s loss-settlement clause. IRMI&#x27;s glossary order is ratio first, then deductible.</p>
-<a id="n-122"></a>
-<h2>122. Actual cash value</h2>
-<p><strong>Name.</strong> Actual cash value</p>
-<p><strong>Common name.</strong> ACV</p>
-<p><strong>Keywords.</strong> actual cash value, replacement cost, depreciation, ACV, RCV</p>
-<p><strong>Article.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary, actual cash value and depreciation</a></p>
-<p><strong>Calculation.</strong> TDI describes actual cash value as replacement cost reduced by depreciation. Depreciation is the loss in value from wear and age.</p>
-<div class="calc"><pre><code>ACV = replacement_cost - depreciation
-payment = min(max(0, ACV - deductible), limit)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. A roof costs $12,000 to replace today. Depreciation for age and wear is $4,500. The deductible is $1,000 and the limit is high enough to pay the loss.</p>
-<div class="calc"><pre><code>ACV = 12000 - 4500 = 7500
-payment = 7500 - 1000 = 6500</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-123"></a>
-<h2>123. Pro rata other-insurance contribution</h2>
-<p><strong>Name.</strong> Pro rata other-insurance contribution</p>
-<p><strong>Common name.</strong> Pro rata sharing; contribution by limits</p>
-<p><strong>Keywords.</strong> pro rata, other insurance, contribution, two policies, limits</p>
-<p><strong>Article.</strong> <a href="https://www.irmi.com/term/insurance-definitions/other-insurance-clause">IRMI, other insurance clause</a></p>
-<p><strong>Calculation.</strong> When two policies cover the same loss and both say they share pro rata, each pays in the proportion its limit bears to the total limits. This is the standard limit-ratio share. A policy can instead say it is excess. Use the clause in the form.</p>
-<div class="calc"><pre><code>share = this_policy_limit / (this_policy_limit + other_policy_limit)
-payment = min(this_policy_limit, share * loss_after_deductibles)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Policy A limit $150,000. Policy B limit $450,000. Covered loss $120,000. No deductible left to apply.</p>
-<div class="calc"><pre><code>A_share = 150000 / (150000 + 450000) = 0.25
-A_payment = 0.25 * 120000 = 30000
-B_payment = 0.75 * 120000 = 90000</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-124"></a>
-<h2>124. Excess other-insurance contribution</h2>
-<p><strong>Name.</strong> Excess other-insurance contribution</p>
-<p><strong>Common name.</strong> Excess clause; the policy that pays second</p>
-<p><strong>Keywords.</strong> excess, other insurance, primary, umbrella, exhausted limit</p>
-<p><strong>Article.</strong> <a href="https://www.irmi.com/term/insurance-definitions/other-insurance-clause">IRMI, other insurance clause</a></p>
-<p><strong>Calculation.</strong> If the form says it is excess over other valid insurance, it pays only after the primary policy&#x27;s limit is used up, and then only up to its own limit.</p>
-<div class="calc"><pre><code>primary_payment = min(primary_limit, loss)
-excess_payment = min(excess_limit, max(0, loss - primary_payment))</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Primary limit $100,000. Excess limit $1,000,000. Loss $250,000.</p>
-<div class="calc"><pre><code>primary_payment = min(100000, 250000) = 100000
-excess_payment = min(1000000, 250000 - 100000) = 150000</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-125"></a>
-<h2>125. Deductible application</h2>
-<p><strong>Name.</strong> Deductible application</p>
-<p><strong>Common name.</strong> The part the insured pays first</p>
-<p><strong>Keywords.</strong> deductible, loss, payment, limit</p>
-<p><strong>Article.</strong> <a href="https://www.tdi.texas.gov/consumer/home-insurance-glossary.html">TDI home insurance glossary, deductible</a></p>
-<p><strong>Calculation.</strong> TDI describes the deductible as the part of the claim the insured pays. The insurer pays the covered loss minus that amount, and not more than the limit. The payment is never negative.</p>
-<div class="calc"><pre><code>payment = min(limit, max(0, covered_loss - deductible))
-insured_out_of_pocket = covered_loss - payment</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Covered loss $4,000. Deductible $1,000. Limit $50,000.</p>
-<div class="calc"><pre><code>payment = min(50000, max(0, 4000 - 1000)) = 3000
-insured_out_of_pocket = 1000</code></pre><button type="button" class="copy">Copy</button></div>
-<p>If the loss is $600 and the deductible is $1,000, the payment is $0.</p>
-<a id="n-126"></a>
-<h2>126. Texas average weekly wage</h2>
-<p><strong>Name.</strong> Average weekly wage</p>
-<p><strong>Common name.</strong> AWW</p>
-<p><strong>Keywords.</strong> average weekly wage, 13 weeks, workers compensation, Labor Code 408.041</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.041">Labor Code §408.041</a></p>
-<p><strong>Calculation.</strong> For an employee who worked at least 13 weeks before the injury, the average weekly wage is the wages earned in the 13 consecutive weeks immediately before the injury, divided by 13. If the employee worked fewer than 13 weeks, the statute uses the usual wage of a similar employee. This index does not restate those alternate methods. Do not use a 12-week average.</p>
-<div class="calc"><pre><code>AWW = wages_in_13_weeks_before_injury / 13</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Wages in the 13 weeks before the injury total $15,600.</p>
-<div class="calc"><pre><code>AWW = 15600 / 13 = 1200</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-127"></a>
-<h2>127. Temporary income benefits</h2>
-<p><strong>Name.</strong> Temporary income benefits</p>
-<p><strong>Common name.</strong> TIBs</p>
-<p><strong>Keywords.</strong> temporary income benefits, TIBs, 70 percent, 75 percent, post-injury earnings, Labor Code 408.103</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.103">Labor Code §408.103</a></p>
-<p><strong>Calculation.</strong> The weekly benefit is 70 percent of (average weekly wage minus earnings after the injury). For the first 26 weeks, the rate is 75 percent of that same difference if the employee earns less than $10 an hour. The 75 percent benefit may not exceed the employee&#x27;s actual earnings for the previous year. Both amounts are subject to the maximum and minimum weekly benefits in §§408.061 and 408.062. If the employer offers a bona fide job the employee can do, post-injury earnings are the wage of that job.</p>
-<div class="calc"><pre><code>wage_loss = max(0, AWW - weekly_earnings_after_injury)
-if hourly_wage &lt; 10 and week_number &lt;= 26:
-    TIB = 0.75 * wage_loss
-    TIB = min(TIB, prior_year_actual_earnings / 52)
-else:
-    TIB = 0.70 * wage_loss
-TIB = min(max_weekly_for_TIBs, max(min_weekly, TIB))</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. AWW $1,000. No wages after the injury. The employee earned more than $10 an hour. Ignore the weekly cap for this illustration.</p>
-<div class="calc"><pre><code>TIB = 0.70 * (1000 - 0) = 700</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Same facts, but the employee earned $8 an hour and this is week 10.</p>
-<div class="calc"><pre><code>TIB = 0.75 * 1000 = 750</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-128"></a>
-<h2>128. Impairment income benefits</h2>
-<p><strong>Name.</strong> Impairment income benefits</p>
-<p><strong>Common name.</strong> IIBs</p>
-<p><strong>Keywords.</strong> impairment income benefits, IIBs, 70 percent, three weeks, impairment rating, Labor Code 408.121, 408.126</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.126">Labor Code §408.126</a> (weekly amount) and <a href="https://texas.public.law/statutes/tex._labor_code_section_408.121">§408.121</a> (how long they last)</p>
-<p><strong>Calculation.</strong> The weekly amount is 70 percent of the average weekly wage, subject to the maximum and minimum. They last three weeks for each percentage point of the impairment rating, and they stop earlier if the employee dies. They start the day after maximum medical improvement.</p>
-<div class="calc"><pre><code>weekly_IIB = 0.70 * AWW
-weekly_IIB = min(max_weekly_for_IIBs, max(min_weekly, weekly_IIB))
-weeks_paid = 3 * impairment_rating_percentage</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. AWW $1,000. Impairment rating 10 percent. Caps ignored.</p>
-<div class="calc"><pre><code>weekly_IIB = 0.70 * 1000 = 700
-weeks_paid = 3 * 10 = 30
-total = 700 * 30 = 21000</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-129"></a>
-<h2>129. Supplemental income benefits</h2>
-<p><strong>Name.</strong> Supplemental income benefits</p>
-<p><strong>Common name.</strong> SIBs</p>
-<p><strong>Keywords.</strong> supplemental income benefits, SIBs, 80 percent, Labor Code 408.144</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.144">Labor Code §408.144</a></p>
-<p><strong>Calculation.</strong> For a week, the benefit is 80 percent of the difference between 80 percent of the average weekly wage and the wages the employee earned that week. It is calculated quarterly and paid monthly. It cannot exceed the supplemental-income maximum in §408.061. Eligibility (an impairment rating of at least 15 percent, and the work and wage tests in §408.142) is separate from this arithmetic.</p>
-<div class="calc"><pre><code>SIB = 0.80 * max(0, (0.80 * AWW) - wages_earned_that_week)
-SIB = min(max_weekly_for_SIBs, SIB)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. AWW $1,000. Wages earned that week $200.</p>
-<div class="calc"><pre><code>SIB = 0.80 * ((0.80 * 1000) - 200)
-    = 0.80 * (800 - 200)
-    = 0.80 * 600
-    = 480</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-130"></a>
-<h2>130. Death benefits</h2>
-<p><strong>Name.</strong> Death benefits</p>
-<p><strong>Common name.</strong> Workers&#x27; compensation death benefits</p>
-<p><strong>Keywords.</strong> death benefits, 75 percent, average weekly wage, beneficiary, Labor Code 408.181</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.181">Labor Code §408.181</a></p>
-<p><strong>Calculation.</strong> The weekly death benefit is 75 percent of the employee&#x27;s average weekly wage, subject to the death-benefit maximum in §408.061 (100 percent of the state average weekly wage). Who receives it, and for how long, is in §§408.182 and 408.183. Those duration rules are not a single formula.</p>
-<div class="calc"><pre><code>weekly_death_benefit = 0.75 * AWW
-weekly_death_benefit = min(state_average_weekly_wage, weekly_death_benefit)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. AWW $1,000. The state average weekly wage is higher than $750, so the cap does not cut the benefit.</p>
-<div class="calc"><pre><code>weekly_death_benefit = 0.75 * 1000 = 750</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-131"></a>
-<h2>131. Burial benefits</h2>
-<p><strong>Name.</strong> Burial benefits</p>
-<p><strong>Common name.</strong> Funeral benefits</p>
-<p><strong>Keywords.</strong> burial, funeral, 10000, Labor Code 408.186</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.186">Labor Code §408.186</a></p>
-<p><strong>Calculation.</strong> The carrier pays the person who paid the burial costs the lesser of the actual reasonable burial expenses or $10,000. If the employee died away from the usual place of employment, the carrier also pays the reasonable cost of transporting the body, not more than the cost of transporting it to that usual place.</p>
-<div class="calc"><pre><code>burial_payment = min(actual_reasonable_burial_cost, 10000)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Reasonable burial cost $12,400.</p>
-<div class="calc"><pre><code>burial_payment = min(12400, 10000) = 10000</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-132"></a>
-<h2>132. Lifetime income benefits</h2>
-<p><strong>Name.</strong> Lifetime income benefits</p>
-<p><strong>Common name.</strong> LIBs</p>
-<p><strong>Keywords.</strong> lifetime income benefits, LIBs, 75 percent, three percent, Labor Code 408.161</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.161">Labor Code §408.161</a></p>
-<p><strong>Calculation.</strong> The weekly amount is 75 percent of the average weekly wage, subject to the lifetime-benefit maximum in §408.061 when payments start. Benefits being paid then increase 3 percent a year, and that annual increase applies even though §408.061 would otherwise cap them. They are paid for the injuries listed in §408.161(a), until death.</p>
-<div class="calc"><pre><code>weekly_LIB_year_1 = min(state_average_weekly_wage, 0.75 * AWW)
-weekly_LIB_after_k_increases = weekly_LIB_year_1 * (1.03 ** k)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. AWW $1,000. The first-year cap is above $750. After one annual increase:</p>
-<div class="calc"><pre><code>year_1 = 0.75 * 1000 = 750
-year_2 = 750 * 1.03 = 772.50</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-133"></a>
-<h2>133. Weekly benefit floor and ceiling</h2>
-<p><strong>Name.</strong> Minimum and maximum weekly income benefits</p>
-<p><strong>Common name.</strong> The SAWW caps</p>
-<p><strong>Keywords.</strong> state average weekly wage, minimum, maximum, SAWW, Labor Code 408.061, 408.062</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.061">Labor Code §408.061</a> and <a href="https://texas.public.law/statutes/tex._labor_code_section_408.062">§408.062</a></p>
-<p><strong>Calculation.</strong> The minimum weekly income benefit is 15 percent of the state average weekly wage, rounded to the nearest dollar. The maximum depends on the benefit. Temporary income and death and lifetime benefits cannot exceed 100 percent of the state average weekly wage. Impairment and supplemental benefits cannot exceed 70 percent. The figure in effect on the date of injury applies for the whole time the benefit is payable. The division publishes the dollar caps each year. This formula does not invent that dollar.</p>
-<div class="calc"><pre><code>minimum_weekly = round(0.15 * state_average_weekly_wage)
-max_TIB_or_death_or_LIB = round(1.00 * state_average_weekly_wage)
-max_IIB_or_SIB = round(0.70 * state_average_weekly_wage)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. State average weekly wage $1,000, used only to show the percents. Use the division&#x27;s published wage for a real file.</p>
-<div class="calc"><pre><code>minimum_weekly = round(0.15 * 1000) = 150
-max_TIB = round(1000) = 1000
-max_IIB = round(0.70 * 1000) = 700</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-134"></a>
-<h2>134. Proportionate responsibility recovery</h2>
-<p><strong>Name.</strong> Proportionate responsibility</p>
-<p><strong>Common name.</strong> The 51 percent bar; comparative responsibility</p>
-<p><strong>Keywords.</strong> proportionate responsibility, 51 percent, 50 percent, comparative, Civil Practice and Remedies Code 33.001, 33.012</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._civ._practice_&amp;_remedies_code_section_33.001">Civil Practice and Remedies Code §33.001</a> and <a href="https://texas.public.law/statutes/tex._civ._practice_&amp;_remedies_code_section_33.012">§33.012</a></p>
-<p><strong>Calculation.</strong> The claimant recovers nothing if the claimant&#x27;s percentage of responsibility is greater than 50 percent. At 50 percent the claimant still recovers. If the claimant is not barred, the court reduces the damages by the claimant&#x27;s percentage. Settlements with other persons are then subtracted in dollars under §33.012(b).</p>
-<div class="calc"><pre><code>if claimant_percent &gt; 50:
-    recovery = 0
-else:
-    recovery = damages * (1 - claimant_percent / 100)
-    recovery = max(0, recovery - settlement_dollars)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Damages $100,000. No settlement.</p>
-<div class="calc"><pre><code>at 50 percent: 100000 * (1 - 0.50) = 50000
-at 51 percent: 0
-at 20 percent: 100000 * 0.80 = 80000</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-135"></a>
-<h2>135. Split-limits allocation</h2>
-<p><strong>Name.</strong> Split limits</p>
-<p><strong>Common name.</strong> 30/60/25</p>
-<p><strong>Keywords.</strong> split limits, bodily injury, property damage, per person, per accident, Transportation Code 601.072</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._transp._code_section_601.072">Transportation Code §601.072</a></p>
-<p><strong>Calculation.</strong> Texas minimum financial responsibility, written as split limits, is $30,000 bodily injury for one person, $60,000 bodily injury for one accident, and $25,000 property damage for one accident. Each person&#x27;s bodily-injury payment is capped by the per-person limit. The sum of bodily-injury payments is capped by the per-accident limit. Property damage is capped by its own limit. The statute sets those minimums. It does not spell out how to divide the accident cap among several people when their capped claims still exceed it. That division is in the policy.</p>
-<div class="calc"><pre><code>BI_for_one_person = min(that_person_damages, per_person_limit)
-BI_for_the_accident = min(sum_of_each_person, per_accident_limit)
-PD = min(property_damage, property_damage_limit)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Limits 30/60/25. One injured person has $40,000 of bodily injury. Property damage is $10,000.</p>
-<div class="calc"><pre><code>BI = min(40000, 30000) = 30000
-PD = min(10000, 25000) = 10000</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Two injured people, $40,000 each. Each is cut to $30,000 by the per-person limit. The sum is $60,000, which equals the accident cap, so each stays at $30,000.</p>
-<a id="n-136"></a>
-<h2>136. Pro rata cancellation refund</h2>
-<p><strong>Name.</strong> Pro rata cancellation</p>
-<p><strong>Common name.</strong> Pro rata refund; the company&#x27;s cancellation refund</p>
-<p><strong>Keywords.</strong> pro rata, cancellation, unearned premium, refund</p>
-<p><strong>Article.</strong> <a href="https://www.irmi.com/term/insurance-definitions/pro-rata-cancellation">IRMI, pro rata cancellation</a></p>
-<p><strong>Calculation.</strong> IRMI describes a pro rata return as the unearned premium for the days left in the policy, with no extra penalty. Insurer cancellation of a standard fire policy is returned this way. Count the term the policy actually uses. A one-year term is often 365 days. Do not assume 360 unless the form says so.</p>
-<div class="calc"><pre><code>unearned_premium = full_premium * days_remaining / days_in_term
-refund = unearned_premium</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Annual premium $1,200. Term 365 days. The insurer cancels with 292 days left.</p>
-<div class="calc"><pre><code>refund = 1200 * 292 / 365 = 960</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-137"></a>
-<h2>137. Short-rate cancellation refund</h2>
-<p><strong>Name.</strong> Short-rate cancellation</p>
-<p><strong>Common name.</strong> The penalty when the insured cancels</p>
-<p><strong>Keywords.</strong> short rate, cancellation, unearned premium, penalty, insured cancels</p>
-<p><strong>Article.</strong> <a href="https://www.irmi.com/term/insurance-definitions/short-rate-cancellation">IRMI, short-rate cancellation</a></p>
-<p><strong>Calculation.</strong> IRMI describes short-rate cancellation as a return of unearned premium minus a penalty for the insurer&#x27;s expense, used when the insured cancels. The refund is smaller than a pro rata refund. There is no single Texas statute that sets one penalty percentage for every policy. The percentage or table is in the policy or the insurer&#x27;s filing. Do not memorize a universal 10 percent or 90 percent factor.</p>
-<div class="calc"><pre><code>pro_rata_unearned = full_premium * days_remaining / days_in_term
-refund = pro_rata_unearned - short_rate_penalty</code></pre><button type="button" class="copy">Copy</button></div>
-<p><strong>Unverified.</strong> The dollar or percentage amount of `short_rate_penalty` is not a statewide constant. Read the policy&#x27;s cancellation clause.</p>
-<a id="n-138"></a>
-<h2>138. CGL supplementary loss of earnings</h2>
-<p><strong>Name.</strong> Supplementary payments, loss of earnings</p>
-<p><strong>Common name.</strong> The $250 a day CGL attendance payment</p>
-<p><strong>Keywords.</strong> supplementary payments, loss of earnings, 250, CGL, CG 00 01, bail bond</p>
-<p><strong>Article.</strong> <a href="https://venueliability.com/Includes/MenueItems/USSIC%20Specimen%20Form.pdf">ISO CG 00 01 specimen, supplementary payments</a></p>
-<p><strong>Calculation.</strong> On the current ISO commercial general liability coverage form, supplementary payments include loss of earnings, up to $250 a day, when the insurer asks the insured to attend a trial or hearing. The same form&#x27;s bail-bond supplementary payment is up to $250, which is a one-time cap, not a daily rate. An older form used $100 a day for earnings. These amounts are in addition to the limit.</p>
-<div class="calc"><pre><code>earnings_payment = min(250 * days_attended_at_insurer_request, actual_lost_earnings)
-bail_bond_payment = min(250, actual_bail_bond_premium)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. The insurer asks the insured to attend four days of trial. Lost wages are $1,600.</p>
-<div class="calc"><pre><code>earnings_payment = min(250 * 4, 1600) = min(1000, 1600) = 1000</code></pre><button type="button" class="copy">Copy</button></div>
-<a id="n-139"></a>
-<h2>139. Prompt-payment interest</h2>
-<p><strong>Name.</strong> Prompt-payment damages</p>
-<p><strong>Common name.</strong> The 18 percent penalty; Insurance Code chapter 542 interest</p>
-<p><strong>Keywords.</strong> prompt payment, 18 percent, 542.060, 542A, attorney fees, late claim</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._ins._code_section_542.060">Insurance Code §542.060</a></p>
-<p><strong>Calculation.</strong> If the insurer is liable for the claim and misses the prompt-payment subchapter, it owes the claim plus interest as damages, and reasonable attorney&#x27;s fees. For a claim that is not under chapter 542A, the interest is 18 percent a year. For a property-damage claim under chapter 542A, the interest is simple interest at 5 percentage points plus the judgment-interest rate in Finance Code §304.003, and it starts on the date the claim was required to be paid. That judgment rate changes. It is not a fixed number in §542.060.</p>
-<div class="calc"><pre><code># Claims other than chapter 542A property claims
-interest = claim_amount * 0.18 * (days_late / 365)
+  <header class="app-header">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">f</span><div><h1 id="app-title">Fieldnotes</h1><small>Texas adjuster study desk</small></div></div>
+    <span class="local-badge">Progress stays on this device</span>
+    <button id="back-btn" class="btn btn-ghost hidden">← Back to decks</button>
+  </header>
+  <nav class="tx-nav" aria-label="Main navigation">
+    <button data-nav="overview" class="active">Study desk</button><button data-nav="guide">Study guide</button><button data-nav="practice">Flashcards & quizzes</button><button data-nav="cheat">Cheat sheet</button><button data-nav="content">Add content</button>
+  </nav>
 
-# Chapter 542A property claims
-rate = 0.05 + finance_code_304_003_rate
-interest = claim_amount * rate * (days_late / 365)</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. A $10,000 liability claim, not a 542A property claim, is paid 90 days late.</p>
-<div class="calc"><pre><code>interest = 10000 * 0.18 * (90 / 365) = 443.84</code></pre><button type="button" class="copy">Copy</button></div>
-<p><strong>Unverified as a fixed number.</strong> The chapter 542A add-on rate. Section 542.060(c) points at Finance Code §304.003, which the commissioner resets. Look up the rate in effect on the date of judgment. Do not use 18 percent for a 542A property claim.</p>
-<a id="n-140"></a>
-<h2>140. Income-benefit waiting period</h2>
-<p><strong>Name.</strong> Accrual of income benefits</p>
-<p><strong>Common name.</strong> The seven-day wait; the two-week retroactive rule</p>
-<p><strong>Keywords.</strong> waiting period, temporary income benefits, eight day, two weeks, Labor Code 408.082</p>
-<p><strong>Article.</strong> <a href="https://texas.public.law/statutes/tex._labor_code_section_408.082">Labor Code §408.082</a></p>
-<p><strong>Calculation.</strong> No income benefits are paid unless the disability lasts at least one week. If it lasts longer than one week, weekly income benefits start to accrue on the eighth day. If it lasts two weeks or longer after it begins, compensation is computed from the date the disability began, so the first week is paid too. If the disability does not start on the injury date, count from the date the disability began. Medical benefits are not delayed by this section. The old four-week retroactive rule is not the statute. The example assumes disability starts on the injury date.</p>
-<div class="calc"><pre><code>if disability_days &lt; 7:
-    days_paid = 0
-elif disability_days &lt; 14:
-    days_paid = max(0, disability_days - 7)
-else:
-    days_paid = disability_days
-weekly_benefit_for_those_days = (days_paid / 7) * weekly_TIB</code></pre><button type="button" class="copy">Copy</button></div>
-<p>Worked example. Weekly TIB $700. Disability starts the day of the injury.</p>
-<div class="calc"><pre><code>disabled 6 days:  days_paid = 0
-disabled 8 days:  days_paid = 1,    benefit = 700 * 1/7 = 100
-disabled 10 days: days_paid = 3,    benefit = 700 * 3/7 = 300
-disabled 14 days: days_paid = 14,   benefit = 700 * 14/7 = 1400</code></pre><button type="button" class="copy">Copy</button></div>
-</main>
-<script>
-document.querySelectorAll(".copy").forEach(function (btn) {
-  btn.addEventListener("click", function () {
-    var text = btn.parentElement.querySelector("code").innerText;
-    navigator.clipboard.writeText(text).then(function () {
-      btn.textContent = "Copied";
-      btn.classList.add("done");
-      setTimeout(function () {
-        btn.textContent = "Copy";
-        btn.classList.remove("done");
-      }, 1500);
-    });
-  });
-});
-</script>
+  <section class="tx-page" data-panel="overview" aria-label="Study desk">
+    <div class="hero"><div><div class="eyebrow">InsTX-ALAdj16 · All lines adjuster</div><h2>Know the policy.<br><em>Remember the details.</em></h2><p class="lede">Your compact desk for Texas insurance exam prep. Read the guide, recall the rules, then test what sticks.</p><div class="action-row"><button class="btn btn-primary" data-goto="guide">Open study guide →</button><button id="open-flashcards" class="btn btn-ghost">Study flashcards</button></div><p class="hero-note">Topic scope reviewed against a September 1, 2026 outline<br>Independent study material. Original prompts; not actual exam questions.</p></div>
+    <aside class="today-card"><div class="eyebrow">A focused study session</div><h3>A little, every day.</h3><div class="step"><span>1</span><p><strong>Read one section</strong><small>Understand the rule and its exceptions.</small></p></div><div class="step"><span>2</span><p><strong>Recall before you reveal</strong><small>Review due cards, then grade your recall.</small></p></div><div class="step"><span>3</span><p><strong>Put it into practice</strong><small>Review missed questions with explanations.</small></p></div></aside></div>
+    <div class="stats-strip"><div class="mini-stat"><strong id="tx-count">—</strong><span>Flashcards in your library</span></div><div class="mini-stat"><strong id="tx-reviewed">0</strong><span>Cards reviewed</span></div><div class="mini-stat"><strong id="tx-due">—</strong><span>Ready to review</span></div><div class="mini-stat"><strong id="tx-read">0</strong><span>Guide sections read</span></div><div class="mini-stat"><strong id="tx-score">—</strong><span>Last outline mix score</span></div></div>
+    <div class="section-heading"><div><h2>Your exam, in three parts.</h2><p>Give the largest domains most of your study time.</p></div><button data-goto="cheat" class="text-button">Quick reference ↗</button></div><div id="domain-overview" class="domain-grid"></div><p class="footnote">* Item counts are calculated from the outline's 40% / 40% / 20% weights and 150 scoreable questions. Subtopic counts are not specified.</p>
+    <div class="section-heading"><div><h2>Check your baseline.</h2><p>50 unique questions: 20 products, 20 concepts, 10 Texas law. A practice sample from a starter bank.</p></div></div><div class="action-row"><button id="start-mix" class="btn btn-primary">Start 50-question practice →</button><button id="start-timed" class="btn btn-ghost">Timed · 50 minutes</button></div><p class="footnote">Practice shows explanations after each answer. Timed mode shows feedback at the end. Timers continue while you browse other tabs in this app.</p><p id="mix-status" class="content-status" role="status"></p>
+    <div class="footer-bar"><span>READ → RECALL → PRACTICE → REPEAT</span><span>Outline source: provided handbook, PDF pages 39–41</span></div>
+  </section>
+
+  <section class="tx-page hidden" data-panel="guide" aria-label="Study guide">
+    <div class="page-head"><div><div class="eyebrow">Learn the reasoning</div><h2 class="page-title">The study guide.</h2><p class="lede">Coverage patterns, core concepts, and Texas rules. Open a section and explain each answer in your own words.</p></div><a class="btn btn-ghost" href="downloads/texas-adjuster-study-guide.pdf" download>↓ Download guide PDF</a></div>
+    <div class="tx-note">General policy descriptions use common forms as a study model. The actual policy, endorsements, and applicable law control. The starter guide does not replace a complete exam course.</div>
+    <div class="filters"><input id="guide-search" type="search" placeholder="Search a topic, term, or code reference…" aria-label="Search study guide"><select id="guide-domain" aria-label="Filter study domain"><option value="">All three domains</option value="products">Products & coverages</option><option value="concepts">Terms & concepts</option><option value="texas">Texas law & workers comp</option></select></div><div class="section-heading"><span id="guide-results" class="footnote"></span><div><button id="expand-guide" class="text-button">Expand all</button> · <button id="collapse-guide" class="text-button">Collapse all</button></div></div><div id="guide-body"></div>
+    <details class="content-box"><summary>Outline reference map & source notes</summary><p>The reference map records the topic scope and known citation ambiguities from a non-distributed outline. See the notes below.</p><div class="reference-scroll"><table class="reference-table"><thead><tr><th>Outline</th><th>Topic</th><th>Printed reference</th></tr></thead><tbody id="reference-body"></tbody></table></div><ul id="content-notes"></ul><h3>Sources</h3><ul class="source-list" id="source-list"></ul></details>
+  </section>
+
+  <section class="tx-page hidden" data-panel="cheat" aria-label="Cheat sheet">
+    <div class="page-head"><div><div class="eyebrow">Keep the essentials close</div><h2 class="page-title">The quick reference.</h2><p class="lede">Formulas, distinctions, and the clocks worth memorizing. A study aid for use before the exam.</p></div><a class="btn btn-ghost" href="downloads/texas-adjuster-cheat-sheet.pdf" download>↓ Download cheat sheet PDF</a></div><div id="cheat-body" class="cheat-grid"></div><p class="footnote">Based on a non-distributed outline reference and linked Texas sources, checked October 28, 2026. Policy terms and statutory exceptions apply. Sources and the full reference map are in the study guide.</p>
+  </section>
+
+  <section class="tx-page hidden" data-panel="content" aria-label="Add study content">
+    <div class="eyebrow">Grow your library</div><h2 class="page-title">Make room for more.</h2><p class="lede">Add your own questions, bring in a flashcard export, or edit cards as you study.</p>
+    <div class="content-grid"><div class="content-box"><h3>Import a question bank</h3><p>Use your question / options / correctIndex schema. Include <strong>domain</strong> (products, concepts, or texas) and a rule reference. Preview checks the whole file before adding anything.</p><input id="bank-file" type="file" accept=".json,application/json" aria-label="Select question bank JSON"><textarea id="bank-text" aria-label="Paste question bank JSON" placeholder='[{"id":"MY_RULE_01","domain":"texas","subtopic":"Claims","question":"…","options":["A","B","C","D"],"correctIndex":0,"explanation":"Why A is correct","ruleRef":"TIC …"}]' spellcheck="false"></textarea><div class="action-row"><button id="preview-bank" class="btn btn-ghost">Preview & validate</button><button id="apply-bank" class="btn btn-primary" disabled>Add to library</button></div><p id="bank-status" class="content-status" role="status" aria-live="polite"></p><a href="data/question-template.json" download>Download a question template</a></div>
+    <div><div class="content-box"><h3>Bring your flashcards</h3><p>In Flashcards & quizzes, use <strong>Import</strong> for JSON, CSV, or TSV. A two-column term / definition export works; a header of <strong>Front, Back, Category</strong> makes mapping clear.</p><p>Use exports you have permission to reuse. Keep the source and verify legal rules. Imported definitions become flashcards; they do not automatically become reliable multiple-choice questions.</p><button class="btn btn-ghost" data-goto="practice">Open your library →</button></div><div class="content-box"><h3>Keep a copy</h3><p>Your edits and progress live in this browser. Export a backup to move devices or recover after clearing browser data. Import the backup from the library.</p><button id="download-backup" class="btn btn-ghost">↓ Export library & progress</button><p><a href="data/question-bank.json" download>Starter question bank</a> · <a href="data/flashcards.tsv" download>Starter flashcards (TSV)</a></p></div><div class="content-box"><h3>Extend the guide</h3><p>The editable content is in <strong>build_content.py</strong>. Add a guide section and its cards there, then regenerate the exports. The included README explains the workflow and where each file belongs.</p></div></div></div>
+  </section>
+
+  <main id="main" data-panel="practice" class="hidden">
+    <div class="tx-note">Your flashcard and quiz library. Open a deck to study or edit cards. Open a practice test to review its questions or change its settings.</div>
+
+    <!-- ============ DECK LIST VIEW ============ -->
+    <section id="deck-view">
+      <div id="backup-hint" class="backup-hint hidden">
+        <span id="backup-hint-text"></span>
+        <div class="backup-hint-actions">
+          <button id="backup-now-btn" class="btn btn-primary btn-small">⬇ Export now</button>
+          <button id="backup-later-btn" class="btn btn-ghost btn-small">Later</button>
+        </div>
+      </div>
+
+      <div id="progress-summary" class="progress-summary">
+        <div class="progress-stat">
+          <span class="progress-label">🔥 Current Streak</span>
+          <strong id="current-streak">0 days</strong>
+        </div>
+        <div class="progress-stat">
+          <span class="progress-label">🏆 Best Streak</span>
+          <strong id="best-streak">0 days</strong>
+        </div>
+        <div class="progress-stat">
+          <span class="progress-label">Last Study Date</span>
+          <strong id="last-study-date">Not yet</strong>
+        </div>
+      </div>
+
+      <div id="recent-activity" class="activity-panel">
+        <h3>Recent Activity</h3>
+        <ul id="recent-activity-list" class="activity-list"></ul>
+        <p id="no-activity-msg" class="empty-msg">No study activity yet.</p>
+      </div>
+
+      <div class="toolbar">
+        <h2>My Decks</h2>
+        <div class="toolbar-actions">
+          <button id="import-btn" class="btn btn-ghost">⬆ Import</button>
+          <button id="csv-help-btn" class="btn btn-ghost">❓ CSV Help</button>
+          <button id="export-all-btn" class="btn btn-ghost">⬇ Export All</button>
+          <button id="new-deck-btn" class="btn btn-primary">+ New Deck</button>
+        </div>
+      </div>
+      <input type="file" id="import-file" accept=".json,application/json,.csv,text/csv,.tsv" class="hidden">
+
+      <form id="new-deck-form" class="inline-form hidden">
+        <input type="text" id="new-deck-name" placeholder="Deck name (e.g. Spanish Vocabulary)" maxlength="60" required>
+        <button type="submit" class="btn btn-primary">Create</button>
+        <button type="button" id="cancel-deck-btn" class="btn btn-ghost">Cancel</button>
+      </form>
+
+      <div id="deck-list" class="deck-grid"></div>
+      <p id="no-decks-msg" class="empty-msg hidden">No decks yet. Create your first deck to get started!</p>
+
+      <div class="toolbar section-toolbar">
+        <h2>My Practice Tests</h2>
+        <button id="new-test-btn" class="btn btn-primary">+ New Test</button>
+      </div>
+
+      <form id="new-test-form" class="inline-form hidden">
+        <input type="text" id="new-test-name" placeholder="Test name (e.g. Biology Midterm)" maxlength="60" required>
+        <button type="submit" class="btn btn-primary">Create</button>
+        <button type="button" id="cancel-test-btn" class="btn btn-ghost">Cancel</button>
+      </form>
+
+      <div id="test-list" class="deck-grid"></div>
+      <p id="no-tests-msg" class="empty-msg hidden">No practice tests yet. Create one to quiz yourself!</p>
+    </section>
+
+    <!-- ============ DECK DETAIL / CARD EDITOR VIEW ============ -->
+    <section id="cards-view" class="hidden">
+      <div class="toolbar">
+        <h2 id="deck-title"></h2>
+        <div class="toolbar-actions">
+          <button id="study-btn" class="btn btn-primary">▶ Study</button>
+          <button id="study-starred-btn" class="btn btn-ghost hidden">★ Study Starred</button>
+          <button id="review-due-btn" class="btn btn-ghost">Review Due (0)</button>
+          <button id="deck-to-test-btn" class="btn btn-ghost">⚡ Make Test</button>
+          <button id="append-csv-btn" class="btn btn-ghost">Append CSV</button>
+          <button id="export-deck-btn" class="btn btn-ghost">⬇ Export</button>
+          <button id="export-deck-csv-btn" class="btn btn-ghost">⬇ CSV</button>
+          <button id="rename-deck-btn" class="btn btn-ghost">Rename</button>
+          <button id="delete-deck-btn" class="btn btn-danger">Delete Deck</button>
+        </div>
+      </div>
+      <input type="file" id="append-csv-file" accept=".csv,text/csv,.tsv" class="hidden">
+
+      <div id="deck-stats" class="stats-row deck-stats">
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-total">0</span>
+          <span class="stat-label">Cards</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-due">0</span>
+          <span class="stat-label">Due</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-reviewed">0</span>
+          <span class="stat-label">Reviewed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-never">0</span>
+          <span class="stat-label">Never Reviewed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-avg">0</span>
+          <span class="stat-label">Avg Reviews/Card</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="deck-stat-recent">Never</span>
+          <span class="stat-label">Most Recent Review</span>
+        </div>
+      </div>
+
+      <div class="deck-color-panel">
+        <span class="deck-color-label">Deck color</span>
+        <div class="deck-color-controls">
+          <div id="deck-color-swatches" class="color-swatch-row"></div>
+          <form id="deck-hex-form" class="deck-hex-form" autocomplete="off">
+            <input type="text" id="deck-hex-input" class="hex-color-input" placeholder="#6366f1" maxlength="7" pattern="#?[0-9a-fA-F]{6}" aria-label="Deck color hex code">
+            <button type="submit" class="btn btn-ghost btn-small">Apply Hex</button>
+          </form>
+        </div>
+      </div>
+
+      <form id="card-form" class="card-form">
+        <h3 id="card-form-title">Add a card</h3>
+        <div class="card-form-fields">
+          <textarea id="card-front" placeholder="Front (question / term)" rows="3" required></textarea>
+          <textarea id="card-back" placeholder="Back (answer / definition)" rows="3" required></textarea>
+        </div>
+        <div class="card-form-extra">
+          <input type="text" id="card-category" list="category-list" placeholder="🏷 Category (optional, e.g. Verbs, Chapter 3)" maxlength="40">
+          <datalist id="category-list"></datalist>
+        </div>
+        <div class="card-form-actions">
+          <button type="submit" class="btn btn-primary" id="card-save-btn">Add Card</button>
+          <button type="button" class="btn btn-ghost hidden" id="card-cancel-btn">Cancel Edit</button>
+        </div>
+      </form>
+
+      <div class="search-row">
+        <input type="search" id="card-search" class="search-input" placeholder="🔍 Search cards — front or back text…">
+        <select id="category-filter" class="category-select hidden"></select>
+        <label class="toggle-inline star-filter">
+          <input type="checkbox" id="star-filter">
+          ★ only
+        </label>
+      </div>
+
+      <h3 id="card-count"></h3>
+      <ul id="card-list" class="card-list"></ul>
+      <p id="no-cards-msg" class="empty-msg hidden">This deck has no cards yet. Add one above!</p>
+    </section>
+
+    <!-- ============ STUDY VIEW ============ -->
+    <section id="study-view" class="hidden">
+      <div class="toolbar">
+        <h2 id="study-deck-title"></h2>
+        <div class="toolbar-actions">
+          <button id="study-star-btn" class="btn btn-ghost">☆ Star</button>
+          <button id="shuffle-btn" class="btn btn-ghost">🔀 Shuffle</button>
+          <button id="exit-study-btn" class="btn btn-ghost">✕ Exit</button>
+        </div>
+      </div>
+
+      <div class="pomodoro-row">
+        <label class="toggle-inline">
+          <input type="checkbox" id="pomodoro-toggle">
+          🍅 Pomodoro
+        </label>
+        <span id="pomodoro-config" class="timer-config hidden">
+          <input type="number" id="pomo-focus-min" min="1" max="120" step="1" value="25"> min focus /
+          <input type="number" id="pomo-break-min" min="1" max="60" step="1" value="5"> min break
+        </span>
+        <span id="pomodoro-status" class="quiz-timer hidden"></span>
+      </div>
+
+      <p id="study-progress" class="study-progress"></p>
+      <p id="study-srs-info" class="srs-info"></p>
+
+      <div id="break-overlay" class="break-overlay hidden">
+        <p class="break-emoji">☕</p>
+        <p id="break-remaining" class="quiz-score-line"></p>
+        <p class="break-sub">Break time — stand up, stretch, rest your eyes.</p>
+        <button id="skip-break-btn" class="btn btn-primary">Skip Break</button>
+      </div>
+
+      <div class="flashcard-container">
+        <div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="Flip card">
+          <div class="flashcard-inner">
+            <div class="flashcard-face flashcard-front">
+              <span class="face-label">FRONT</span>
+              <p id="study-front"></p>
+            </div>
+            <div class="flashcard-face flashcard-back">
+              <span class="face-label">BACK</span>
+              <p id="study-back"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="hint">Click the card or press <kbd>Space</kbd> to flip · <kbd>←</kbd> <kbd>→</kbd> to navigate</p>
+
+      <div id="srs-grade-row" class="srs-grade-row hidden" aria-label="Grade your recall">
+        <button type="button" class="btn btn-danger" data-srs-grade="again">Again</button>
+        <button type="button" class="btn btn-ghost" data-srs-grade="hard">Hard</button>
+        <button type="button" class="btn btn-primary" data-srs-grade="good">Good</button>
+        <button type="button" class="btn btn-ghost" data-srs-grade="easy">Easy</button>
+      </div>
+
+      <div class="study-nav">
+        <button id="prev-card-btn" class="btn btn-ghost">← Previous</button>
+        <button id="flip-btn" class="btn btn-primary">Flip</button>
+        <button id="next-card-btn" class="btn btn-ghost">Next →</button>
+      </div>
+    </section>
+
+    <!-- ============ TEST EDITOR VIEW ============ -->
+    <section id="test-view" class="hidden">
+      <div class="toolbar">
+        <h2 id="test-title"></h2>
+        <div class="toolbar-actions">
+          <button id="take-test-btn" class="btn btn-primary">▶ Take Test</button>
+          <button id="export-test-btn" class="btn btn-ghost">⬇ Export</button>
+          <button id="rename-test-btn" class="btn btn-ghost">Rename</button>
+          <button id="delete-test-btn" class="btn btn-danger">Delete Test</button>
+        </div>
+      </div>
+
+      <div class="test-color-panel">
+        <span class="test-color-label">Test color</span>
+        <div class="test-color-controls">
+          <div id="test-color-swatches" class="color-swatch-row"></div>
+          <form id="test-hex-form" class="test-hex-form" autocomplete="off">
+            <input type="text" id="test-hex-input" class="hex-color-input" placeholder="#6366f1" maxlength="7" pattern="#?[0-9a-fA-F]{6}" aria-label="Test color hex code">
+            <button type="submit" class="btn btn-ghost btn-small">Apply Hex</button>
+          </form>
+        </div>
+      </div>
+
+      <div id="test-stats" class="stats-row hidden">
+        <div class="stat">
+          <span class="stat-value" id="stat-attempts"></span>
+          <span class="stat-label">Attempts</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-best"></span>
+          <span class="stat-label">Best</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-average"></span>
+          <span class="stat-label">Average Attempt</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-accuracy"></span>
+          <span class="stat-label">True Accuracy</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-questions-answered"></span>
+          <span class="stat-label">Questions Answered</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-last"></span>
+          <span class="stat-label">Last</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-last-taken"></span>
+          <span class="stat-label">Last taken</span>
+        </div>
+      </div>
+
+      <label class="toggle-row">
+        <input type="checkbox" id="shuffle-questions-toggle">
+        Shuffle question order each attempt
+      </label>
+
+      <label class="toggle-row">
+        <input type="checkbox" id="exam-toggle">
+        Exam mode — answers are revealed only after finishing
+      </label>
+
+      <div class="toggle-row timer-row">
+        <label class="toggle-inline">
+          <input type="checkbox" id="timer-toggle">
+          Timed test
+        </label>
+        <span id="timer-config" class="timer-config hidden">
+          <input type="number" id="timer-minutes" min="1" max="180" step="1" value="5">
+          minute time limit — unanswered questions count as wrong
+        </span>
+      </div>
+
+      <div class="toggle-row timer-row">
+        <label class="toggle-inline">
+          <input type="checkbox" id="limit-toggle">
+          Random subset per attempt
+        </label>
+        <span id="limit-config" class="timer-config hidden">
+          <input type="number" id="limit-count" min="1" step="1" value="25">
+          <span id="limit-pool-note"></span>
+        </span>
+      </div>
+
+      <form id="question-form" class="card-form">
+        <h3 id="question-form-title">Add a question</h3>
+        <textarea id="question-prompt" placeholder="Question (e.g. Which planet is closest to the sun?)" rows="2" required></textarea>
+        <div class="choice-rows">
+          <label class="choice-edit-row">
+            <input type="radio" name="correct-choice" value="0" checked>
+            <input type="text" class="choice-input" placeholder="Choice 1">
+          </label>
+          <label class="choice-edit-row">
+            <input type="radio" name="correct-choice" value="1">
+            <input type="text" class="choice-input" placeholder="Choice 2">
+          </label>
+          <label class="choice-edit-row">
+            <input type="radio" name="correct-choice" value="2">
+            <input type="text" class="choice-input" placeholder="Choice 3 (optional)">
+          </label>
+          <label class="choice-edit-row">
+            <input type="radio" name="correct-choice" value="3">
+            <input type="text" class="choice-input" placeholder="Choice 4 (optional)">
+          </label>
+        </div>
+        <p class="form-hint">Fill in at least 2 choices and select the radio button next to the correct answer.</p>
+        <div class="card-form-actions">
+          <button type="submit" class="btn btn-primary" id="question-save-btn">Add Question</button>
+          <button type="button" class="btn btn-ghost hidden" id="question-cancel-btn">Cancel Edit</button>
+        </div>
+      </form>
+
+      <input type="search" id="question-search" class="search-input" placeholder="🔍 Search questions — prompt or choices…">
+
+      <h3 id="question-count"></h3>
+      <ul id="question-list" class="card-list"></ul>
+      <p id="no-questions-msg" class="empty-msg hidden">No questions yet. Add one above!</p>
+    </section>
+
+    <!-- ============ QUIZ (TAKE TEST) VIEW ============ -->
+    <section id="quiz-view" class="hidden">
+      <div class="toolbar">
+        <h2 id="quiz-title"></h2>
+        <div class="toolbar-actions">
+          <span id="quiz-timer" class="quiz-timer hidden">0:00</span>
+          <button id="exit-quiz-btn" class="btn btn-ghost">✕ Exit</button>
+        </div>
+      </div>
+
+      <div id="quiz-question-area">
+        <p id="quiz-progress" class="study-progress"></p>
+        <div class="quiz-card">
+          <p id="quiz-prompt"></p>
+        </div>
+        <div id="quiz-choices" class="quiz-choices"></div>
+        <div id="quiz-explanation" class="quiz-explanation hidden" aria-live="polite"></div>
+        <div class="study-nav">
+          <button id="quiz-next-btn" class="btn btn-primary hidden">Next →</button>
+        </div>
+        <p class="hint">Press <kbd>1</kbd>–<kbd>4</kbd> to answer · <kbd>Enter</kbd> for next</p>
+      </div>
+
+      <div id="quiz-results" class="quiz-results hidden">
+        <div class="quiz-card">
+          <p id="quiz-score-line" class="quiz-score-line"></p>
+          <p id="quiz-score-detail" class="quiz-score-detail"></p>
+          <p id="quiz-stats-line" class="quiz-stats-line"></p>
+        </div>
+
+        <div id="missed-review" class="missed-review hidden">
+          <h3 id="missed-review-title"></h3>
+          <ul id="missed-list"></ul>
+        </div>
+
+        <div class="study-nav">
+          <button id="retake-quiz-btn" class="btn btn-primary">↻ Retake Test</button>
+          <button id="retake-missed-btn" class="btn btn-ghost hidden">↻ Retake Missed</button>
+          <button id="quiz-done-btn" class="btn btn-ghost">Done</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CSV HELP VIEW ============ -->
+    <section id="csv-help-view" class="hidden">
+      <div class="toolbar">
+        <h2>CSV Import Guide</h2>
+        <button id="csv-help-back-btn" class="btn btn-ghost">← Back</button>
+      </div>
+
+      <div class="help-actions">
+        <button id="download-basic-template-btn" class="btn btn-primary">Download Basic Template</button>
+        <button id="download-category-template-btn" class="btn btn-ghost">Download Category Template</button>
+      </div>
+
+      <article class="help-guide">
+        <section class="help-section">
+          <h3>Basic Format</h3>
+          <pre><code>Front,Back
+Hello,Hola
+Goodbye,Adiós</code></pre>
+          <p>The first row is the header row. <strong>Front</strong> is the question or term. <strong>Back</strong> is the answer or definition.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Categories</h3>
+          <pre><code>Front,Back,Category
+Hello,Hola,Greetings
+Water,Agua,Food
+Mother,Madre,Family</code></pre>
+          <p>The <strong>Category</strong> column is optional. Categories are created automatically, and cards can be filtered and studied by category.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Questions or Answers That Contain Commas</h3>
+          <p class="example-label">Bad</p>
+          <pre><code>Front,Back
+What is DNS?,Domain Name System, translates names to IPs</code></pre>
+          <p class="example-label">Good</p>
+          <pre><code>Front,Back
+"What is DNS?","Domain Name System, translates names to IPs"</code></pre>
+          <p>Fields containing commas must be wrapped in double quotes.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Quotes Inside Text</h3>
+          <pre><code>Front,Back
+"What did he say?","He said ""Hello"""</code></pre>
+          <p>Imports as:</p>
+          <pre><code>What did he say?
+He said "Hello"</code></pre>
+          <p>CSV escapes quotes by doubling them.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Multi-Line Cards</h3>
+          <pre><code>Front,Back
+"What is DHCP?","Dynamic Host Configuration Protocol
+
+Automatically assigns IP addresses."</code></pre>
+          <p>Quoted fields may contain line breaks.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Duplicate Detection</h3>
+          <p>Duplicate cards are skipped automatically. FlashCards compares the <strong>Front</strong> and <strong>Back</strong> text, ignoring whitespace and capitalization differences.</p>
+          <pre><code>Hello / Hola
+hello / hola</code></pre>
+          <p>These are treated as duplicates.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Append CSV</h3>
+          <p><strong>Import</strong> creates a new deck. <strong>Append CSV</strong> adds cards to the currently open deck. Existing cards are not duplicated.</p>
+        </section>
+
+        <section class="help-section">
+          <h3>Using Excel</h3>
+          <ol>
+            <li>Column A = Front</li>
+            <li>Column B = Back</li>
+            <li>Column C = Category (optional)</li>
+            <li>Save As → CSV</li>
+          </ol>
+        </section>
+
+        <section class="help-section">
+          <h3>Using Google Sheets</h3>
+          <ol>
+            <li>Create columns for Front, Back, and optional Category.</li>
+            <li>Fill in one card per row.</li>
+            <li>File → Download → CSV</li>
+          </ol>
+        </section>
+
+        <section class="help-section">
+          <div class="help-section-heading">
+            <h3>Generate FlashCards CSV with AI</h3>
+            <button id="copy-ai-prompt-btn" class="btn btn-ghost btn-small">Copy Prompt</button>
+          </div>
+          <pre><code id="ai-csv-prompt">Generate a CSV for FlashCards using the format:
+
+Front,Back,Category
+
+Requirements:
+- Use valid CSV
+- Quote fields when necessary
+- Include category names
+- Output only CSV
+
+Example:
+
+Front,Back,Category
+Hello,Hola,Greetings</code></pre>
+        </section>
+      </article>
+    </section>
+
+  </main>
+
+  <div id="undo-toast" class="undo-toast hidden" role="status" aria-live="polite" aria-atomic="true">
+    <span id="undo-toast-msg"></span>
+    <button id="undo-toast-btn" class="btn btn-primary btn-small">Undo</button>
+  </div>
+
+  <div id="import-preview-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="import-preview-title">
+    <div class="modal-panel">
+      <h2 id="import-preview-title">Import Preview</h2>
+      <div class="preview-stats">
+        <div>
+          <span class="preview-label">Rows Found</span>
+          <strong id="preview-rows">0</strong>
+        </div>
+        <div>
+          <span class="preview-label">New Cards</span>
+          <strong id="preview-new-cards">0</strong>
+        </div>
+        <div>
+          <span class="preview-label">Duplicates</span>
+          <strong id="preview-duplicates">0</strong>
+        </div>
+      </div>
+      <div id="preview-categories-wrap" class="preview-categories hidden">
+        <h3>Categories Detected</h3>
+        <ul id="preview-categories"></ul>
+      </div>
+      <p id="preview-note" class="preview-note"></p>
+      <div class="modal-actions">
+        <button id="confirm-import-btn" class="btn btn-primary">Import</button>
+        <button id="cancel-import-btn" class="btn btn-ghost">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="bank.js"></script>
+  <script src="tx-core.js"></script>
+  <script src="app.js"></script>
+  <script src="tx.js"></script>
 </body>
 </html>

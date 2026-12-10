@@ -1,0 +1,22 @@
+# Local build and packaging output
+tmp/
+__pycache__/
+*.zip
+
+# Do not publish third-party course materials, source extracts, or paid decks.
+# Keep only original material and material with a documented redistribution right.
+source/
+borrowed-materials/
+third-party-course-materials/
+private-course-imports/
+course-materials/
+study-materials/borrowed/
+study-materials/imported/
+flashcards/imported/
+decks/imported/
+data/borrowed/
+data/imports/
+data/*-borrowed.json
+data/*-imported.json
+*.apkg
+*.anki2
